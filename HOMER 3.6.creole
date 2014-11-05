@@ -251,5 +251,5 @@ Please use the above config as reference/example to get started
 = SUPPORT =
 
 Stuck setup? 
-Already checked the [https://code.google.com/p/homer/wiki/FAQ FAQ] and still unsure on the next step? No shame! 
-Drop by our mailing-list or contact us at support@sipcapture.org
+Already checked the available material and still unsure on the next step? No shame! 
+Drop by our [mailing-list](http://groups.google.com/group/homer-discuss) for live advice, or contact us at support@sipcapture.org
