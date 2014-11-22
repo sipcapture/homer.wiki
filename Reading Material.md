@@ -1,0 +1,17 @@
+#### PAST PRESENTATIONS:
+
+[KamailioWorld 2013 - HOMER 3.5 Presentation (PDF)](https://homer.googlecode.com/files/13-Alexandr.Dubovikov-Homer-SIP-Capture.pdf)
+
+[KamailioWorld 2014 - HOMER 3.6 & SIPGREP2 Presentation (PDF)](http://www.kamailio.org/events/2014-KamailioWorld/day2/21-Alexandr.Dubovikov-Homer-Shooting.pdf)
+
+#### HEP
+
+[HEP: Protocol & Definition](http://hep.sipcapture.org/)
+
+#### MISCELLANEOUS:
+
+[Voip-Forum: Using Kamailio and Homer to analyze SIP traffic](http://www.voip-forum.com/opensource/2013-02/kamailio-homer/)
+
+[Voz2Voice: Instalación y configuración de Homer SIP Capture Server](https://www.voztovoice.org/?q=node/670)
+
+[Cloudshark: Homer Integration](https://appliance.cloudshark.org/blog/homer-sip-capture-server-integrates-with-cloudshark/)
