@@ -21,4 +21,41 @@ The *"packet-trace"* command on the Net-Net SBC can now duplicate all packets se
 #packet-trace start Access:0 192.168.30.5 5060 5060
 ```
 
-If you access and network side present different CALL-ID breaking call-flow correlation, use HMR to inject a X-CID: header containing the Call-ID from A-leg into INVITE in your B-leg.
+If you access and network side present different CALL-ID breaking call-flow correlation, use HMR to inject a X-CID: header containing the Call-ID from A-leg into INVITE in your B-leg;
+
+A Fictional Example:
+
+```
+sip-manipulation
+        name                           xCID
+        description                    Create_XCID
+        split-headers
+        join-headers
+        header-rule
+                name                           XCIDstore
+                header-name                    Call-ID
+                action                         store
+                comparison-type                pattern-rule
+                msg-type                       out-of-dialog
+                methods                        INVITE
+                match-value                    .*
+                new-value
+	header-rule
+		name                   	       DeleteXCID
+		header-name            	       X-CID
+		action                 	       delete
+		comparison-type        	       pattern-rule
+		msg-type               	       request
+		methods                	       INVITE
+		match-value            	       .*
+		new-value
+        header-rule
+                name                           addXCID
+                header-name                    X-CID
+                action                         add
+                comparison-type                boolean
+                msg-type                       out-of-dialog
+                methods                        INVITE
+                match-value                    !$XCIDstore
+                new-value                      $XCIDstore.$0
+```
