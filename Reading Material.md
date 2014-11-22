@@ -10,6 +10,11 @@
 
 #### MISCELLANEOUS:
 
+[Sipwise: Homer and NGCP](https://github.com/lmangani/ngcp-scripts/wiki/HOMER-SPCE)
+
+[2600hz: Homer and Kazoo](https://2600hz.atlassian.net/wiki/display/docs/Homer+and+Kazoo)
+
+[SipFoundry: Homer and SipXecs](http://wiki.sipfoundry.org/display/sipXecs/Homer+FAQ)
 [Voip-Forum: Using Kamailio and Homer to analyze SIP traffic](http://www.voip-forum.com/opensource/2013-02/kamailio-homer/)
 
 [Voz2Voice: Instalación y configuración de Homer SIP Capture Server](https://www.voztovoice.org/?q=node/670)
