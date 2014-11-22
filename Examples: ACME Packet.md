@@ -1,6 +1,6 @@
 # ORACLE/ACME Packet & Homer
 
-ACME's *"packet-trace"* command can capture RFC 2003 *(IP to IP encapsulated)* SIP signaling on the Net-Net SBC and natively mirror it to your Homer SIP Capture server. 
+ORACLE / ACME ACLI provides a *"packet-trace"* command which can capture [RFC2003](https://tools.ietf.org/html/rfc2003) *(IP Encapsulation within IP)* SIP signaling on the Net-Net SBC and natively mirror it to your Homer SIP Capture server. 
 
 To configure, we need to create a capture receiver:
 ```
@@ -11,7 +11,9 @@ capture-receiver
         last-modified-by    engineer@192.168.30.1
         last-modified-date  2011-10-10 00:00:01
 ```
-or
+
+or alternatively:
+
 ```
 packet-trace-config < state | address | network-interface | select| no | show | done | exit>
 ```
