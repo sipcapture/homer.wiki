@@ -4,4 +4,18 @@ __WIKI WILL RETURN SHORTLY!__
 
 Thanks for your patience as we migrate and refresh content into github!
 
+
 *HOMER Dev Team*
+
+
+-----------
+
+
+If you're new aboard, you might be interested in our past presentations:
+
+[KamailioWorld 2013 - HOMER 3.5 Presentation (PDF)](https://homer.googlecode.com/files/13-Alexandr.Dubovikov-Homer-SIP-Capture.pdf)
+
+[KamailioWorld 2014 - HOMER 3.6 & SIPGREP2 Presentation (PDF)](http://www.kamailio.org/events/2014-KamailioWorld/day2/21-Alexandr.Dubovikov-Homer-Shooting.pdf)
+
+
+
