@@ -2,6 +2,7 @@
 
 ### ![](http://i.imm.io/sEcH.png) CaptAgent4 Sample Configuration 
 
+
 ```
 <?xml version="1.0"?>
 
