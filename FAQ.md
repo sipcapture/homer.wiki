@@ -9,10 +9,12 @@ Most likely someone raised and solved the same issue before - Enter *HOMER'S FAQ
 
 
 
+
+
+![](http://sipcapture.org/data/images/H.png)
+###  WEBHOMER 
+
 ----
-
-
-## ![](http://sipcapture.org/data/images/H.png) WEBHOMER
 
 * **I receive a fatal error while trying to clone GIT repository**
 
@@ -170,8 +172,8 @@ UI Elements are drag & drop, and can be moved to the desired position with sessi
 
 ----
 
-
-### ![](http://sipcapture.org/data/images/H.png) HOMER/SIPCAPTURE
+![](http://sipcapture.org/data/images/H.png) 
+### HOMER/SIPCAPTURE
 
 ----
 * **I see the following error in syslog:**
