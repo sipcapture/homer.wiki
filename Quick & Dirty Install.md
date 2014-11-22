@@ -1,6 +1,6 @@
 Looking for a quick and easy way to Install and test HOMER?
 
-Try using our automated installers for Debian/Ubuntu and CentOS:
+Try using our *(beta)* automated installers for Debian/Ubuntu and CentOS:
 
 
 ### Homer Installer
