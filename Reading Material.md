@@ -1,22 +1,23 @@
 #### PAST PRESENTATIONS:
 
-[KamailioWorld 2013 - HOMER 3.5 Presentation (PDF)](https://homer.googlecode.com/files/13-Alexandr.Dubovikov-Homer-SIP-Capture.pdf)
+* [KamailioWorld 2013 - HOMER 3.5 Presentation (PDF)](https://homer.googlecode.com/files/13-Alexandr.Dubovikov-Homer-SIP-Capture.pdf)
 
-[KamailioWorld 2014 - HOMER 3.6 & SIPGREP2 Presentation (PDF)](http://www.kamailio.org/events/2014-KamailioWorld/day2/21-Alexandr.Dubovikov-Homer-Shooting.pdf)
+* [KamailioWorld 2014 - HOMER 3.6 & SIPGREP2 Presentation (PDF)](http://www.kamailio.org/events/2014-KamailioWorld/day2/21-Alexandr.Dubovikov-Homer-Shooting.pdf)
 
 #### HEP
 
-[HEP: Protocol & Definition](http://hep.sipcapture.org/)
+* [HEP: Protocol & Definition](http://hep.sipcapture.org/)
 
 #### MISCELLANEOUS:
 
-[Sipwise: Homer and NGCP](https://github.com/lmangani/ngcp-scripts/wiki/HOMER-SPCE)
+* [Sipwise: Homer and NGCP](https://github.com/lmangani/ngcp-scripts/wiki/HOMER-SPCE)
 
-[2600hz: Homer and Kazoo](https://2600hz.atlassian.net/wiki/display/docs/Homer+and+Kazoo)
+* [2600hz: Homer and Kazoo](https://2600hz.atlassian.net/wiki/display/docs/Homer+and+Kazoo)
 
-[SipFoundry: Homer and SipXecs](http://wiki.sipfoundry.org/display/sipXecs/Homer+FAQ)
-[Voip-Forum: Using Kamailio and Homer to analyze SIP traffic](http://www.voip-forum.com/opensource/2013-02/kamailio-homer/)
+* [SipFoundry: Homer and SipXecs](http://wiki.sipfoundry.org/display/sipXecs/Homer+FAQ)
 
-[Voz2Voice: Instalación y configuración de Homer SIP Capture Server](https://www.voztovoice.org/?q=node/670)
+* [Voip-Forum: Using Kamailio and Homer to analyze SIP traffic](http://www.voip-forum.com/opensource/2013-02/kamailio-homer/)
 
-[Cloudshark: Homer Integration](https://appliance.cloudshark.org/blog/homer-sip-capture-server-integrates-with-cloudshark/)
+* [Voz2Voice: Instalación y configuración de Homer SIP Capture Server](https://www.voztovoice.org/?q=node/670)
+
+* [Cloudshark: Homer Integration](https://appliance.cloudshark.org/blog/homer-sip-capture-server-integrates-with-cloudshark/)
