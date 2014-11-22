@@ -15,3 +15,4 @@ Examples
 
 Extras
    * [[Reading Material & Links|Reading-Material]]
+   * [[Authentication Options|webHomer-authentication]]
