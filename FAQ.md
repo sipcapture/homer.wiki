@@ -17,7 +17,7 @@ Most likely someone raised and solved the same issue before - Enter *HOMER'S FAQ
 
 * **I receive a fatal error while trying to clone GIT repository**
 
-**A:** Please update your GIT client to the latest version (ie: 1.7.2.5) and try again
+Please update your GIT client to the latest version (ie: 1.7.2.5) and try again
 
 ----
 * **My PHP has suhosin patch and I don't see any results in webhomer**
