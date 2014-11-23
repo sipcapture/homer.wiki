@@ -80,14 +80,14 @@ If your system uses other custom IPs or Interfaces, follow the same logic above 
 
 #### WEBHOMER CFLOW: B2BUA Call Correlation
 In order for HOMER to correlate call legs forked by the SPCE B2BUA, set the following in **webhomer/preferences.php**:
-
+```
       /* BLEG DETECTION */
       define('BLEGDETECT', 1); /* always detect BLEG leg in CFLOW/PCAP*/
       define('BLEGCID', "b2b"); /* options: x-cid, b2b */
       define('BLEGTAIL', "_b2b-1"); /* session-ID correlation suffix for SPCE b2b mode */
-
+```
 
 ----
 
 #### WEBHOMER: SECURITY CONSIDERATIONS
-webHomer *(and HOMER in general)* is designed to be deployed on a private, well protected network segment and it's not intended to be facing public access nor security focused. Please make sure you protect/firewall/ACL your capture setup properly!
+webHomer *(and HOMER in general)* is designed to be deployed on a private, well protected network segment and it's not intended to be bare facing public access. Please make sure you protect/firewall/ACL your capture setup properly!
