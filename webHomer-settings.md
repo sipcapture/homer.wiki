@@ -4,12 +4,12 @@
 
 There are a few settings and tweaks you might want to setup in the ADMIN section.
 
-### WEBHOMER: USERS 
+#### WEBHOMER: USERS 
 Remove the default user and add your own accounts *(permission/levels in preferences.php)*
 
 -----
 
-### WEBHOMER: DB NODES
+#### WEBHOMER: DB NODES
 Homer can function using one or more database nodes
 
 Make sure the node name value defined in your Kamailio capture node script is correctly reflected in ADMIN > DB Nodes with a properly configured entry.
@@ -32,10 +32,10 @@ Basic example with 1 Node and 2 Capture Agents:
 
 ----
 
-### WEBHOMER: ALIASES IP -> HOSTNAME
+#### WEBHOMER: ALIASES IP -> HOSTNAME
 This feature is used in Call-Flow generators to convert IP addresses to Hostnames, and more importantly to correlate traffic to gateways with multiple iterfaces (public/private) or networks (ipv4/ipv6)
 
-##### Example:
+###### Example:
 ```
     Soft-Switch Public IP: AA.BB.CC.DD
     Soft-Switch Private IP: EE.FF.GG.HH
@@ -57,7 +57,7 @@ In Homer add several ALIASES with the exact same NAME:
     STATUS: 1
 ```
 
-### WEBHOMER CFLOW: Internal/External HOSTS Correlation
+#### WEBHOMER CFLOW: Internal/External HOSTS Correlation
 In order for HOMER to identify and correlated messages between internal Hosts using IP:PORT schema, change the following in **webhomer/preferences.php**:
 
        define('CFLOW_HPORT', 2); /* Column/Host Mode = Plain: 0, +Port: 1, Auto-Select: 2 */
@@ -78,10 +78,16 @@ If your system uses other custom IPs or Interfaces, follow the same logic above 
 
 ----
 
-### WEBHOMER CFLOW: B2BUA Call Correlation
+#### WEBHOMER CFLOW: B2BUA Call Correlation
 In order for HOMER to correlate call legs forked by the SPCE B2BUA, set the following in **webhomer/preferences.php**:
 
       /* BLEG DETECTION */
       define('BLEGDETECT', 1); /* always detect BLEG leg in CFLOW/PCAP*/
       define('BLEGCID', "b2b"); /* options: x-cid, b2b */
       define('BLEGTAIL', "_b2b-1"); /* session-ID correlation suffix for SPCE b2b mode */
+
+
+----
+
+#### WEBHOMER: SECURITY CONSIDERATIONS
+webHomer *(and HOMER in general)* is designed to be deployed on a private, well protected network segment and it's not intended to be facing public access nor security focused. Please make sure you protect/firewall/ACL your capture setup properly!
