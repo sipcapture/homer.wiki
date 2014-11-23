@@ -5,7 +5,7 @@ Main
 * [[Latest Version|Homer-3.6]]
 * [[webHomer Configuration| webHomer-settings]]
 * [[webHomer Authentication|webHomer-authentication]]
-* [[FAQ & Troubleshooting]]
+* [[FAQ & Troubleshooting|FAQ]]
 
 Agent Examples
   * [[CaptAgent|Examples:-Captagent4]]
