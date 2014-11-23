@@ -7,7 +7,10 @@ Welcome to the <b>SIPCAPTURE WIKI</b>!
 
 <br><br>
 
-Please look for and find help topics using the right sidebar --------------->
+Please look for and find help topics using the right sidebar
+<br><br>
+
+<img src="http://i.imgur.com/vt686Lu.jpg">
 
 </p>
 
