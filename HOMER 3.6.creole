@@ -2,7 +2,9 @@
 
 = HOMER 3.6 =
 
-For an introduction to 3.6 and its features please read our presentation available for download at: http://www.kamailio.org/events/2014-KamailioWorld/day2/21-Alexandr.Dubovikov-Homer-Shooting.pdf
+For an introduction to 3.6 and its features please read our KamailioWorld [[http://www.kamailio.org/events/2014-KamailioWorld/day2/21-Alexandr.Dubovikov-Homer-Shooting.pdf|presentation]] 
+
+
 
 
 = Upgrading/Installing HOMER 3.6+ =
