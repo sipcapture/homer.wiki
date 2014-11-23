@@ -46,7 +46,7 @@ In order to run Homer 3.6+ some features of Kamailio (currently 4.2) are require
 
 == Apache: mod_rewrite ==
 
-webHomer 3.6+ uses the new api _(REST)_, in order for this to work you *MUST* activate mod_rewrite _(if the rewrite_module is not enabled in httpd.conf API 3.6 will not work)_ 
+webHomer 3.6+ uses the new api *(REST)*, in order for this to work you *MUST* activate mod_rewrite *(if the rewrite_module is not enabled in httpd.conf API 3.6 will not work)* 
 
 i.e. Debian/Ubuntu:
 
@@ -67,9 +67,9 @@ AllowOverride all
 http://httpd.apache.org/docs/2.2/mod/core.html#allowoverride
 
 
-Apache's aliases use might prevent _mod_rewrite_ from adding new paths. 
+Apache's aliases use might prevent *mod_rewrite* from adding new paths. 
 
-In such case, you should edit _'api/.htaccess'_ file 
+In such case, you should edit *'api/.htaccess'* file 
 and change Rewrite rule:
 
 {{{
@@ -82,7 +82,7 @@ RewriteRule ^(.*)$ /your_api_path/index.php [L]
 
 The following apache2 configuration snippet provides for webHomer needs in a vhost forcing https.
 
-Example: _/etc/apache2/sites-enabled/homer.yourdomain.org_
+Example: */etc/apache2/sites-enabled/homer.yourdomain.org*
 
 {{{
 <VirtualHost *:80>
@@ -175,7 +175,7 @@ To avoid 'Timeout error' on searches try disable warnings log in STDOUTPUT in ph
 
 == MySQL Tables ==
 
-since H3.5 we switched from MyISAM to InnoDB with barracuda support.
+Beginning with HOMER 3.5 we switched from MyISAM to InnoDB with barracuda support.
 
 {{{
 #$engine = "MyISAM";
@@ -232,8 +232,8 @@ https://code.google.com/p/homer/source/browse/scripts/rotate.sh
 
 
 === Statistic Tables ===
-webHomer 3.6+ now use new statistics tables and performs all calculations within Kamailio, and no longer requires/uses external script _statistic.pl_
-You can import the following structure to your existing homer database _(by default: homer_db)_, for example:
+webHomer 3.6+ now use new statistics tables and performs all calculations within Kamailio, and no longer requires/uses external script *statistic.pl*
+You can import the following structure to your existing homer database *(by default: homer_db)*, for example:
 
 {{{
 mysql -u "$sqluser" -p"$sqlpassword" homer_db < webhomer/sql/statistics.sql
