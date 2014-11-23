@@ -138,9 +138,9 @@ Example: _/etc/apache2/sites-enabled/homer.yourdomain.org_
 ----
 == webHomer: url configuration ==
 
-In order for webHomer 3.6+ to work with the new API, please always make sure your virtualhost mapping is correctly reflected in your webHomer configuration.php  _(ie when using: /webhomer/api VS. /api )_
+In order for webHomer 3.6+ to work with the new API, please always make sure your virtualhost mapping is correctly reflected in your webHomer configuration.php  *(ie: when using: /webhomer/api VS. /api )*
 
-If you are mapping your virtualhost root for HOMER *inside* the /webhomer folder _(ie: http://webhomer.yourdomain.org) _ as in the vhost example above, please refer to the following snippet:
+If you are mapping your virtualhost root for HOMER *inside* the /webhomer folder *(ie: http://webhomer.yourdomain.org)* as in the vhost example above, please refer to the following snippet:
 
 {{{
 define('PCAPDIR',"/var/vhosts/homer.yourdomain.org/htdocs/tmp/");
