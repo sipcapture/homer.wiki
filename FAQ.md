@@ -45,6 +45,7 @@ You probably have plenty data with a too large partitioning step rotation and ar
 
 ----
 * **On searches I get "Timeout error" but all data seems in place**
+
 Try disable warnings log in STDOUTPUT in php.ini by using error_reporting() or using the following command:
 ```
  php_flag display_errors off
