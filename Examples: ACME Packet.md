@@ -42,15 +42,15 @@ sip-manipulation
                 methods                        INVITE
                 match-value                    .*
                 new-value
-	header-rule
-		name                   	       DeleteXCID
-		header-name            	       X-CID
-		action                 	       delete
-		comparison-type        	       pattern-rule
-		msg-type               	       request
-		methods                	       INVITE
-		match-value            	       .*
-		new-value
+        header-rule
+                name                   	       DeleteXCID
+                header-name            	       X-CID
+                action                 	       delete
+                comparison-type        	       pattern-rule
+                msg-type               	       request
+                methods                	       INVITE
+                match-value            	       .*
+                new-value
         header-rule
                 name                           addXCID
                 header-name                    X-CID
