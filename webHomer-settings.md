@@ -1,11 +1,13 @@
 [![HOMER](https://camo.githubusercontent.com/c287bf83f8d5969635b5bed047a3e70854bc1840/687474703a2f2f736970636170747572652e6f72672f646174612f696d616765732f736970636170747572655f6865616465722e706e67)](http://sipcapture.org)
 
 
-Before you can start using HOMER, a few things need to be configured.
+Before you can start using HOMER, a few important parameters need to be configured.
 
 ## webHomer: Base Settings
 
 webHomer ships with two example configuration files (*configuration_example.php* and *preferences_example.php*) that need to be filled in by the administrator and renamed before use. 
+
+#### WEBHOMER: DATABASE 
 
 Insert the minimum DB access details in *"configuration.php"*:
 
@@ -34,9 +36,11 @@ define(HOMER_DB, "homer_db");
 define(HOMER_TABLE, "sip_capture");
 ```
 
+#### WEBHOMER: PATH SETTINGS 
+
 The application also needs a temporary folder to store its generated files. Configure full write permissions to the */tmp* folder inside webHomer root and configure the following parameters accordingly in *"configuration.php"*:
 
-**PCAPDIR** - this directory will be used to store temporary pcap files and call flow SVG/HTMLs. Must be absolute path and must reflect the location of the webhomer folder from GIT. **THIS FOLDER MUST BE WRITEABLE!**
+**PCAPDIR** - this directory will be used to store temporary pcap files and call flow SVG/HTMLs. Must be absolute path and must reflect the location of the webhomer folder from GIT. *THIS FOLDER MUST BE WRITEABLE!*
 
 **WEBPCAPLOC** - web location of PCAPDIR. *(If the URL for your PCAPDIR is http://domain.com/webhomer/tmp, then this should be set to /webhomer/tmp).*
 
