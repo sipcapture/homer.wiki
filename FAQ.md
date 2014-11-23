@@ -15,9 +15,9 @@ Most likely someone raised and solved the same issue before - Enter <b>HOMER'S F
 </p>
 
 
+----
 
-
-###  WEBHOMER 
+###  WEBHOMER FAQ
 
 ----
 
@@ -178,7 +178,7 @@ UI Elements are drag & drop, and can be moved to the desired position with sessi
 
 ----
 
-### HOMER/SIPCAPTURE
+### HOMER/SIPCAPTURE FAQ
 
 ----
 * **I see the following error in syslog:**
