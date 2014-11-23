@@ -4,8 +4,10 @@ Main
 * [[FAQ]]
 * [[Quick Install|Quick & Dirty Install]]
 * [[Latest Version|Homer-3.6]]
+* [[webHomer Configuration| webHomer-settings]]
+* [[webHomer Authentication|webHomer-authentication]]
 
-Examples
+Agent Examples
   * [[CaptAgent|Examples:-Captagent4]]
   * [[ACME SBC|Examples:-ACME-Packet]]
   * [[Kamailio|Examples:-Kamailio]]
@@ -15,4 +17,3 @@ Examples
 
 Extras
    * [[Reading Material & Links|Reading-Material]]
-   * [[Authentication Options|webHomer-authentication]]
