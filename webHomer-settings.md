@@ -1,8 +1,59 @@
 [![HOMER](https://camo.githubusercontent.com/c287bf83f8d5969635b5bed047a3e70854bc1840/687474703a2f2f736970636170747572652e6f72672f646174612f696d616765732f736970636170747572655f6865616465722e706e67)](http://sipcapture.org)
 
-## webHomer: Settings
 
-There are a few settings and tweaks you might want to setup in the ADMIN section.
+Before you can start using HOMER, a few things need to be configured.
+
+## webHomer: Base Settings
+
+webHomer ships with two example configuration files (*configuration_example.php* and *preferences_example.php*) that need to be filled in by the administrator and renamed before use. 
+
+Insert the minimum DB access details in *"configuration.php"*:
+
+```
+/* Access db of homer users */
+define(HOST, "localhost");
+define(USER, "root");
+define(PW, "password");
+define(DB, "homer_users");
+```
+
+Also define username and password for HOMER SIP Capture DB. This user must be defined in all your nodes DB. Don't forget to insert all your database nodes into homer_nodes table. 
+
+Configure the proper details in *"configuration.php"*:
+
+```
+/* Homer connection 
+*  this user must have the same password for all Homer nodes
+*  please define all your nodes in homer_nodes table
+*/
+
+define(HOMER_HOST, "localhost"); /* DEFAULT. Don't forget insert this host to your DB nodes table */
+define(HOMER_USER, "homer_users");
+define(HOMER_PW, "homer_password");
+define(HOMER_DB, "homer_db");
+define(HOMER_TABLE, "sip_capture");
+```
+
+The application also needs a temporary folder to store its generated files. Configure full write permissions to the */tmp* folder inside webHomer root and configure the following parameters accordingly in *"configuration.php"*:
+
+**PCAPDIR** - this directory will be used to store temporary pcap files and call flow SVG/HTMLs. Must be absolute path and must reflect the location of the webhomer folder from GIT. **THIS FOLDER MUST BE WRITEABLE!**
+
+**WEBPCAPLOC** - web location of PCAPDIR. *(If the URL for your PCAPDIR is http://domain.com/webhomer/tmp, then this should be set to /webhomer/tmp).*
+
+```
+/* Settings 
+*
+*/
+
+/* here */
+define(PCAPDIR,"/var/www/webhomer/tmp/");
+define(WEBPCAPLOC,"/webhomer/tmp/");
+define(APILOC,"/webhomer/api/");
+```
+
+A number of customizable, non critical parameters such as timezones and modules, and user interface preferences are set separately in *"preferences.php"* - rename the example file and set your preferences accordingly.
+
+----
 
 #### WEBHOMER: USERS 
 Remove the default user and add your own accounts *(permission/levels in preferences.php)*
@@ -31,6 +82,8 @@ Basic example with 1 Node and 2 Capture Agents:
 ```
 
 ----
+
+## webHomer: Correlation Settings
 
 #### WEBHOMER: ALIASES IP -> HOSTNAME
 This feature is used in Call-Flow generators to convert IP addresses to Hostnames, and more importantly to correlate traffic to gateways with multiple iterfaces (public/private) or networks (ipv4/ipv6)
