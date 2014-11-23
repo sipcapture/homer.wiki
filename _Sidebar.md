@@ -1,11 +1,11 @@
 Main
 
 * [[Home]] 
-* [[FAQ]]
 * [[Quick Install|Quick & Dirty Install]]
 * [[Latest Version|Homer-3.6]]
 * [[webHomer Configuration| webHomer-settings]]
 * [[webHomer Authentication|webHomer-authentication]]
+* [[FAQ & Troubleshooting]]
 
 Agent Examples
   * [[CaptAgent|Examples:-Captagent4]]
