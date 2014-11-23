@@ -36,26 +36,33 @@ define(HOMER_DB, "homer_db");
 define(HOMER_TABLE, "sip_capture");
 ```
 
-#### WEBHOMER: PATH SETTINGS 
+#### WEBHOMER: WEB & PATH SETTINGS 
 
-The application also needs a temporary folder to store its generated files. Configure full write permissions to the */tmp* folder inside webHomer root and configure the following parameters accordingly in *"configuration.php"*:
+In order to work, webHomer's webservice needs to be properly setup; A few key parameters in *"configuration.php"*:
 
-**PCAPDIR** - this directory will be used to store temporary pcap files and call flow SVG/HTMLs. Must be absolute path and must reflect the location of the webhomer folder from GIT. *THIS FOLDER MUST BE WRITEABLE!*
+**PCAPDIR** - Expects a Filesystem Path.
+This directory will be used to store temporary pcap files and call flow SVG/HTMLs. Must be absolute path and must reflect the location of the webhomer folder from GIT. *THIS FOLDER MUST BE WRITEABLE!*
+```
+define(PCAPDIR,"/var/www/webhomer/tmp/");
+```
+The application will use this temporary folder to store its generated files. Do not forget to configure full write permissions to the selected */tmp* folder!
 
-**WEBPCAPLOC** - web location of PCAPDIR. *(If the URL for your PCAPDIR is http://domain.com/webhomer/tmp, then this should be set to /webhomer/tmp).*
+**WEBPCAPLOC** - Expects a Web Path.
+This parameters determines the web location of PCAPDIR. *(If the URL for your PCAPDIR is http://domain.com/webhomer/tmp, then this should be set to /webhomer/tmp).*
 
 ```
-/* Settings 
-*
-*/
-
-/* here */
-define(PCAPDIR,"/var/www/webhomer/tmp/");
 define(WEBPCAPLOC,"/webhomer/tmp/");
+```
+
+**APILOC** - Expects a Web Path.
+This parameters determined the web location of the HOMER API. Please set according to your host/virtualhost path in 
+
+```
 define(APILOC,"/webhomer/api/");
 ```
 
-A number of customizable, non critical parameters such as timezones and modules, and user interface preferences are set separately in *"preferences.php"* - rename the example file and set your preferences accordingly.
+
+A number of other customizable, non critical parameters such as timezones and modules, and user interface preferences are set separately in *"preferences.php"* - rename the example file and set your preferences accordingly.
 
 ----
 
