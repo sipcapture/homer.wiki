@@ -33,6 +33,9 @@ disable_tcp=yes
 /* IP and port for HEP capturing) */
 listen=udp:10.0.0.1:9060
 
+/* enable it only in mirroring scenario, not for HEP! */
+/* #!define SIPCAPTURE_MIRRORING_PORT */
+
 mpath="/usr/local/lib64/kamailio/modules_k/:/usr/local/lib64/kamailio/modules/"
 
 loadmodule "pv.so"
@@ -47,6 +50,7 @@ modparam("sipcapture", "capture_on", 1)
 modparam("sipcapture", "table_name", "sip_capture")
 modparam("sipcapture", "hep_capture_on", 1)
 
+#!ifdef SIPCAPTURE_MIRRORING_PORT
 /* IP to listen. Port/Portrange apply only on mirroring port capturing */
 modparam("sipcapture", "raw_socket_listen", "192.168.254.1:5060-5080")
 /* Name of interface to bind on raw socket */
@@ -55,6 +59,8 @@ modparam("sipcapture", "raw_interface", "eth1")
 modparam("sipcapture", "raw_moni_capture_on", 1)
 /* children for raw socket */
 modparam("sipcapture", "raw_sock_children", 4)
+#endif
+
 /* insert delayed */
 #modparam("sipcapture", "db_insert_mode", 1)
 /* Linux only */
