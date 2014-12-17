@@ -59,15 +59,18 @@ modparam("sipcapture", "raw_interface", "eth1")
 modparam("sipcapture", "raw_moni_capture_on", 1)
 /* children for raw socket */
 modparam("sipcapture", "raw_sock_children", 4)
-#endif
 
-/* insert delayed */
-#modparam("sipcapture", "db_insert_mode", 1)
 /* Linux only */
 /* Promiscious mode RAW socket. Mirroring port. */
 modparam("sipcapture", "promiscious_on", 1)
 /* activate BPF */
 modparam("sipcapture", "raw_moni_bpf_on", 1)
+
+#endif
+
+/* insert delayed */
+#modparam("sipcapture", "db_insert_mode", 1)
+
 
 # Main SIP request routing logic
 # - processing of any incoming SIP request starts with this route
