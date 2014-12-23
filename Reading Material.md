@@ -10,6 +10,8 @@
 
 ##### HEP/EEP:
 
+* [Kamailio: SIPCAPTURE Module](http://kamailio.org/docs/modules/stable/modules/sipcapture.html)
+
 * [HEP/EEP: Encapsulation Protocol Specs & Definitions](http://hep.sipcapture.org/)
 
 --------
