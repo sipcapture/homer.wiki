@@ -1,7 +1,6 @@
 Main
 
 * [[Home]] 
-* [[Homer ABC|Basics]]
 * [[Quick Install|Quick & Dirty Install]]
 * [[Latest Version|Homer-3.6]]
 * [[webHomer Configuration| webHomer-settings]]
