@@ -450,3 +450,10 @@ To enable HEP support in siptrace/opensips 1.7.1 do the following:
 ```		
 	# make modules=modules/siptrace modules
 ```		
+
+### Q: I see errors related to API calls (404 Not Found)
+
+please be sure that you have activated mod_rewrite and added AllowOverride  All to your Directory section:
+
+https://github.com/sipcapture/homer/wiki/webHomer-settings#apache-mod_rewrite
+
