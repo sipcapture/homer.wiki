@@ -3,6 +3,89 @@
 
 Before you can start using HOMER, a few important parameters need to be configured.
 
+#### APACHE: mod_rewrite
+
+webHomer 3.5+ uses the new api (REST), in order for this to work you MUST activate mod_rewrite (if the rewrite_module is not enabled in httpd.conf API will not work)
+
+i.e. Debian/Ubuntu:
+
+```
+sudo a2enmod rewrite
+
+```
+and in your apache's config, Document should have
+
+
+```
+AllowOverride all
+
+```
+http://httpd.apache.org/docs/2.2/mod/core.html#allowoverride
+
+Apache's aliases use might prevent mod_rewrite from adding new paths.
+
+In such case, you should edit 'api/.htaccess' file and change Rewrite rule:
+
+```
+RewriteRule ^(.*)$ /your_api_path/index.php [L]
+
+```
+
+#### APACHE: Virtual Host
+
+The following apache2 configuration snippet provides for webHomer needs in a vhost forcing https.
+
+Example: /etc/apache2/sites-enabled/homer.yourdomain.org
+
+```
+<VirtualHost *:80>
+        ServerAdmin admin@yourdomain.org
+        ServerName  homer.yourdomain.org
+
+        Redirect permanent / https://homer.yourdomain.org/
+        # Logfiles
+        ErrorLog  /var/vhosts/homer.yourdomain.org/logs/error.log
+        CustomLog /var/vhosts/homer.yourdomain.org/logs/access.log combined
+</VirtualHost>
+
+<VirtualHost *:443>
+        ServerAdmin admin@yourdomain.org
+        ServerName  homer.yourdomain.org
+
+        # Indexes + Directory Root.
+        DirectoryIndex index.php index.html index.htm
+        DocumentRoot /var/vhosts/homer.yourdomain.org/htdocs/
+
+        <Directory />
+                Options FollowSymLinks
+                AllowOverride None
+        </Directory>
+        <Directory /var/vhosts/homer.yourdomain.org/htdocs/>
+                Options Indexes FollowSymLinks MultiViews
+                AllowOverride all
+                Order allow,deny
+                allow from all
+        </Directory>
+
+        # CGI Directory
+        ScriptAlias /cgi-bin/ /var/vhosts/homer.yourdomain.org/cgi-bin/
+        <Location "/var/vhosts/homer.yourdomain.org/cgi-bin">
+                Options +ExecCGI -MultiViews
+                Order allow,deny
+                Allow from all
+        </Location>
+
+        <IfModule mod_ssl.c>
+                SSLEngine on
+                SSLCertificateFile /etc/apache2/apache.pem
+        </IfModule>
+
+        # Logfiles
+        ErrorLog  /var/vhosts/homer.yourdomain.org/logs/error_ssl.log
+        CustomLog /var/vhosts/homer.yourdomain.org/logs/access_ssl.log combined
+</VirtualHost>
+```
+
 ## webHomer: Base Settings
 
 webHomer ships with two example configuration files (*configuration_example.php* and *preferences_example.php*) that need to be filled in by the administrator and renamed before use. 
