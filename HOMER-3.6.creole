@@ -225,7 +225,7 @@ https://github.com/sipcapture/homer/blob/master/sql/create_sipcapture_version_4.
 
 https://github.com/sipcapture/homer/blob/master/sql/create_rtcp_version_1.sql
 
-Table Rotation Script"
+===Table Rotation Script===
 
 You need to setup crontab script or mySQL event to create a new partition for the next day/hour and drop the old partitons - choose according to your partitioning method day/hour.
 
@@ -244,7 +244,6 @@ Set crontab to run at midnight, or adjust to your needs:
 #* 0 * * * /usr/local/bin/partrotate_unixtimestamp.pl 2>&1> /dev/null
 # new version
 * 0 * * * /usr/local/bin/rotate.sh 2>&1> /dev/null
-
 
 You can also use partrotate_unixtimestamp.pl with shell script to rotate multiple tables:
 
