@@ -233,17 +233,27 @@ Copy the required Perl script and rotate.sh to a path reachable dir (/usr/local/
 partrotate_unixtimestamp.pl
 rotate.sh
 
+{{{
+
+cp partrotate_unixtimestamp.pl rotate.sh /usr/local/bin/
 chmod +x /usr/local/bin/partrotate_unixtimestamp.pl
 chmod +x /usr/local/bin/rotate.sh
 
+}}}
+
 Edit the above scripts with the correct db credentials
 Set crontab to run at midnight, or adjust to your needs:
+
+{{{
+
 #  h  dom mon dow   command
 # Homer Table Rotation
 # old version
 #* 0 * * * /usr/local/bin/partrotate_unixtimestamp.pl 2>&1> /dev/null
-# new version
+# new version with multipe tables. Edit rotate.sh!!!
 * 0 * * * /usr/local/bin/rotate.sh 2>&1> /dev/null
+
+}}}
 
 You can also use partrotate_unixtimestamp.pl with shell script to rotate multiple tables:
 
@@ -265,7 +275,6 @@ mysql -u "$sqluser" -p"$sqlpassword" homer_db < statistics.sql
       https://github.com/sipcapture/homer/blob/master/sql/statistics.sql
 
   * new kamailio.cfg:
-
       https://github.com/sipcapture/homer/blob/master/configs/kamailio.cfg
 
 
