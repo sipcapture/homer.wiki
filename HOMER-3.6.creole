@@ -18,7 +18,7 @@ webHomer 3.6+ introduces several changes and new functionality - in order to sup
 Make sure you're using the webHomer 3.6 Dev Branch:
 
 {{{
- git clone https://code.google.com/p/homer/
+ git clone https://github.com/sipcapture/homer.git
  cd homer
  cp -r webhomer /path/to/www/webhomer
 
@@ -219,33 +219,55 @@ _Note: the above example is suitable for servers with min. 8 GB RAM_
 ===SQL Schema===
 You can find the new SQL schema here (#4):
 
-https://code.google.com/p/homer/source/browse/sql/create_sipcapture_version_4.sql
+https://github.com/sipcapture/homer/blob/master/sql/create_sipcapture_version_4.sql
+
+===RTCP and Logs Schema===
+
+https://github.com/sipcapture/homer/blob/master/sql/create_rtcp_version_1.sql
+
+Table Rotation Script"
+
+You need to setup crontab script or mySQL event to create a new partition for the next day/hour and drop the old partitons - choose according to your partitioning method day/hour.
+
+Copy the required Perl script and rotate.sh to a path reachable dir (/usr/local/bin) and add the required permissions:
+partrotate_unixtimestamp.pl
+rotate.sh
+
+chmod +x /usr/local/bin/partrotate_unixtimestamp.pl
+chmod +x /usr/local/bin/rotate.sh
+
+Edit the above scripts with the correct db credentials
+Set crontab to run at midnight, or adjust to your needs:
+#  h  dom mon dow   command
+# Homer Table Rotation
+# old version
+#* 0 * * * /usr/local/bin/partrotate_unixtimestamp.pl 2>&1> /dev/null
+# new version
+* 0 * * * /usr/local/bin/rotate.sh 2>&1> /dev/null
 
 
 You can also use partrotate_unixtimestamp.pl with shell script to rotate multiple tables:
 
-https://code.google.com/p/homer/source/browse/scripts/partrotate_unixtimestamp.pl
+https://github.com/sipcapture/homer/blob/master/scripts/partrotate_unixtimestamp.pl
 
 and
 
-https://code.google.com/p/homer/source/browse/scripts/rotate.sh
-
+https://github.com/sipcapture/homer/blob/master/scripts/rotate.sh
 
 === Statistic Tables ===
 webHomer 3.6+ now use new statistics tables and performs all calculations within Kamailio, and no longer requires/uses external script *statistic.pl*
 You can import the following structure to your existing homer database *(by default: homer_db)*, for example:
 
 {{{
-mysql -u "$sqluser" -p"$sqlpassword" homer_db < webhomer/sql/statistics.sql
+mysql -u "$sqluser" -p"$sqlpassword" homer_db < statistics.sql
 }}}
 
   * new statistic table:
-   https://code.google.com/p/homer/source/browse/sql/statistics.sql
+      https://github.com/sipcapture/homer/blob/master/sql/statistics.sql
 
   * new kamailio.cfg:
 
-https://code.google.com/p/homer/source/browse/configs/kamailio.cfg
-
+      https://github.com/sipcapture/homer/blob/master/configs/kamailio.cfg
 
 
 Please use the above config as reference/example to get started
