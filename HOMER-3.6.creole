@@ -277,6 +277,12 @@ mysql -u "$sqluser" -p"$sqlpassword" homer_db < statistics.sql
   * new kamailio.cfg:
       https://github.com/sipcapture/homer/blob/master/configs/kamailio.cfg
 
+=== Alarms ===
+In webHomer 3.6+ you can configure alarm threshold using alarm_config table. The values will be automatically loaded into kamailio.cfg each 5 minutes (check TIMER loop)
+ 
+The example of alarms thresholds:
+https://github.com/sipcapture/homer/blob/master/sql/alarm_config_example.sql
+
 
 Please use the above config as reference/example to get started
 
