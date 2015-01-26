@@ -257,13 +257,17 @@ Set crontab to run at midnight, or adjust to your needs:
 
 You can also use partrotate_unixtimestamp.pl with shell script to rotate multiple tables:
 
-Single table: sip_capture, 1 hour step, 10 days keep data
+{{{
+#Single table: sip_capture, 1 hour step, 10 days keep data
 https://github.com/sipcapture/homer/blob/master/scripts/partrotate_unixtimestamp.pl sip_capture 1 10
+}}}
 
-and
+or
 
-Multiple table:
+{{{
+#Multiple table:
 https://github.com/sipcapture/homer/blob/master/scripts/rotate.sh
+}}}
 
 === Statistic Tables ===
 webHomer 3.6+ now use new statistics tables and performs all calculations within Kamailio, and no longer requires/uses external script *statistic.pl*
