@@ -2,6 +2,13 @@
 
 HEPipe (pronounced HEP-pipe) is an application for logging arbitrary data (ie: logs, cdrs, debug lines) to a HEP/EEP capture server such as HOMER or PCAPTURE
 
+### Usage
+```
+#### HEPipe HEADER PARAMS: 
+timesec;timeusec;correlationid;source_ip;source_port;destination_ip;destinaton_port;payload in json OR string
+```
+
+
 ### ![](http://i.imm.io/sEcH.png) HEPIPE Sample Configuration for HOMER5
 
 
