@@ -1,5 +1,21 @@
 {{https://camo.githubusercontent.com/c287bf83f8d5969635b5bed047a3e70854bc1840/687474703a2f2f736970636170747572652e6f72672f646174612f696d616765732f736970636170747572655f6865616465722e706e67|Logo}}
 
+= HOMER 5 =
+
+Homer 5 is currently in Beta stage! The project is now composed of separate elements:
+ * [homer-api](https://github.com/sipcapture/homer-api): API Server and Backend Component
+ * [homer-ui](https://github.com/sipcapture/homer-ui):  User-Interface and Frontend Component
+
+Detailed information is available in our [Development Branch](https://github.com/sipcapture/homer/tree/homer5)
+
+For installation instructions follow this link: [HOMER 5 Setup Guide](https://github.com/sipcapture/homer/blob/homer5/INSTALL.md)
+
+An automated installer is upcoming ;) 
+
+*This repository still provides Homer 3.x branch until full switchover*
+
+------------
+
 = HOMER 3.6 =
 
 For an introduction to 3.6 and its features please read our [[KamailioWorld presentation|http://www.kamailio.org/events/2014-KamailioWorld/day2/21-Alexandr.Dubovikov-Homer-Shooting.pdf]] 
