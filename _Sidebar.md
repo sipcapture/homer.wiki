@@ -14,6 +14,7 @@ Agent Examples
   * [[OpenSIPS|Examples:-OpenSIPS]]
   * [[FreeSwitch|Examples:-FreeSwitch]]
   * [[nProbe|Examples:-nProbe]]
+  * [[HEPipe|Examples:-hepipe]]
 
 Extras
    * [[Reading Material & Links|Reading-Material]]
