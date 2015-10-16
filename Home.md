@@ -16,6 +16,16 @@ Please look for and find help topics using the right sidebar
 
 ----------
 
+### Looking for latest HOMER 5? READ THIS!
+
+Homer 5 is currently in final Beta stage! The project is now composed of two separate elements:
+ * [homer-api](https://github.com/sipcapture/homer-api): API Server and Backend Component
+ * [homer-ui](https://github.com/sipcapture/homer-ui):  User-Interface and Frontend Component
+
+Detailed information is available in our [Development Branch](https://github.com/sipcapture/homer/tree/homer5)
+
+For installation instructions follow this link: [HOMER 5 Setup Guide](https://github.com/sipcapture/homer/blob/homer5/INSTALL.md)
+
 
 
 
