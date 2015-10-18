@@ -1,4 +1,4 @@
-Main
+Homer 3.x
 
 * [[Home]] 
 * [[Quick Install|Quick & Dirty Install]]
