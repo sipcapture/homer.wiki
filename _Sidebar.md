@@ -1,4 +1,4 @@
-Homer 3.x
+Homer 5.x
 
 * [[Home]] 
 * [[How-to Install|Quick & Dirty Install]]
