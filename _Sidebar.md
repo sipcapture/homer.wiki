@@ -1,9 +1,9 @@
 Homer 3.x
 
 * [[Home]] 
-* [[Quick Install|Quick & Dirty Install]]
-* [[webHomer Configuration| webHomer-settings]]
-* [[webHomer Authentication|webHomer-authentication]]
+* [[How-to Install|Quick & Dirty Install]]
+* [[webHomer Configuration (old)| webHomer-settings]]
+* [[webHomer Authentication (old)|webHomer-authentication]]
 * [[FAQ & Troubleshooting|FAQ]]
 
 Agent Examples
