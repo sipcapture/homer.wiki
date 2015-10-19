@@ -2,7 +2,6 @@ Homer 3.x
 
 * [[Home]] 
 * [[Quick Install|Quick & Dirty Install]]
-* [[Latest Version|Homer-3.6]]
 * [[webHomer Configuration| webHomer-settings]]
 * [[webHomer Authentication|webHomer-authentication]]
 * [[FAQ & Troubleshooting|FAQ]]
