@@ -32,5 +32,4 @@ Powered at the core by [SIPCAPTURE](http://kamailio.org/docs/modules/stable/modu
 | HOMER                       | CAPTAGENT                           | HEP                |
 |-----------------------------|-------------------------------------|--------------------|
 | <img src="http://i.imgur.com/elTbfwz.png" width="150"> | <img src="http://i.imgur.com/EtvZgun.png" width="150"> | <img src="http://i.imgur.com/FfI28Qv.png" width="150"> |
-| Get Homer | Get CaptAgent | Discover HEP |
-| http://github.com/sipcapture/homer| https://github.com/sipcapture/captangent|https://github.com/sipcapture/hep|
+| [Get Homer](http://github.com/sipcapture/homer) | [Get CaptAgent](https://github.com/sipcapture/captangent) | [Discover HEP](https://github.com/sipcapture/hep) |
