@@ -6,7 +6,7 @@
 Use the right menu to browse our help topics, examples and guides
 
 
-## SIPCAPTURE Projects
+#### SIPCAPTURE Projects
 
 | HOMER                       | CAPTAGENT                           | HEP                |
 |-----------------------------|-------------------------------------|--------------------|
