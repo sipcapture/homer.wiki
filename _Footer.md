@@ -1,1 +1,1 @@
-######(C) 2014 QXIP BV
+######(C) 2008-2015 [QXIP BV](http://qxip.net)
