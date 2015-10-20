@@ -1,6 +1,6 @@
 Homer 5.x
 
-* [[Home]] 
+* [[Wiki Home|Home]] 
 * [[How-to Install|Quick & Dirty Install]]
 * [[webHomer Configuration (old)| webHomer-settings]]
 * [[webHomer Authentication (old)|webHomer-authentication]]
