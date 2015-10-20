@@ -3,11 +3,11 @@
 # HOMER 5 
 This documents outlines the installation process for SIPCAPTURE HOMER version 5.x
 
-![H5](http://i.imgur.com/G5LF1Wl.png)
-
 ## Installation
 
-**Packages are coming! If you don't know what you are doing, check back next week - the Manual setup procedure requires ability to carefully read, understanding of our elements and some basic system skills**
+**HOMER 5 is currently RC! DEB/RPM Packages are coming next!** 
+
+The Manual setup procedure requires ability to carefully read instructions, basic understanding of our software elements and some basic system skills in order to be executed**
 
 -------------
 
