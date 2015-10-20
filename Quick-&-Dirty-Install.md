@@ -15,14 +15,15 @@ The Manual setup procedure requires ability to carefully read instructions, basi
 All projects required to build HOMER can be downloaded as submodules from our master repository
 ```
 $ cd /usr/src
-$ git clone https://github.com/sipcapture/homer.git
+$ git clone https://github.com/sipcapture/homer.git -b homer5 homer
 $ cd homer
-$ git submodule update --init --recursive
-```
-
-To force syncronizing all projects to the latest submodules use the following command:
-```
-git submodule foreach git reset --hard origin/master
+$ git submodule init
+$ git submodule update
+$ cd captagent
+$ git checkout captagent6
+$ cd ../kamailio
+$ git checkout 4.3
+$ cd ..
 ```
 
 _... to be continued! work in progress..._
