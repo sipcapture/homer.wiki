@@ -47,14 +47,14 @@ _... to be continued! work in progress..._
 	- InfluxDB
 	- ElasticSearch
 
-## Locations
+#### Locations
 
 * $WEB: Homer web folder
 * $GIT: Git source clone folder
 
-## Components
+#### Components
 
-#### HOMER:
+##### HOMER:
 
 * Clone repository of [Homer-API](https://github.com/sipcapture/homer-api)
 	 
@@ -64,7 +64,7 @@ _... to be continued! work in progress..._
 	 
 	 ```# git clone https://github.com/sipcapture/homer-ui.git```
 
-#### HTTP Server:
+##### HTTP Server:
 * Create a folder for HOMER vhost _($WEB)_
 * Configure Apache2 (or nginx) for HOMER vhost _(see $GIT/homer-api/examples/web/)_
 * Enable mod rewrite (please check if you set AllowOverride All for api dir. https://github.com/sipcapture/homer/wiki/webHomer-settings#apache-mod_rewrite)
@@ -74,7 +74,7 @@ _... to be continued! work in progress..._
 	* Copy HOMER-API/api directory to vhost directory  _($WEB/api)_
 
 
-#### MYSQL:
+##### MYSQL:
 * Create MySQL databases:
 	* create database homer_data _( < $GIT/homer-api/sql/schema_capture.sql)_
 	* create database homer_configuration _( < $GIT/homer-api/sql/schema_configuration.sql)_
@@ -102,7 +102,7 @@ _... to be continued! work in progress..._
 
 	N.B. please run rotate.sh manual before send traffic to homer. The script should create capture tables also for current day.
 	
-#### KAMAILIO:
+##### KAMAILIO:
 * Clone and Install Kamailio
 
 		# git clone --depth 1 https://github.com/kamailio/kamailio kamailio
@@ -120,12 +120,12 @@ _... to be continued! work in progress..._
 
 -----------------
 
-### Login to Homer-UI
+#### Login to Homer-UI
 
 * Login to Homer-UI using default user
 	* admin / test123 _(see $GIT/homer-api/sql/schema_configuration.sql)_
 
-### Configure Homer-UI
+#### Configure Homer-UI
 
 * Import the Example _Admin Dashboard_ and customize Nodes, Users, Aliases
 	* _homer-api/examples/dashboards/_1430318378410.json_
@@ -134,7 +134,7 @@ _... to be continued! work in progress..._
 
 * Configure Admin > Nodes to point to your MySQL instance(s) w/ actual authentication details
 
-### Enjoy Homer5!
+#### Enjoy Homer5!
 
 Where is everything? Things moved around in Homer 5 - Here's a quick visual reference:
 
@@ -148,6 +148,7 @@ For community updates, user discussion and experience exchange please join our u
 [![HomerFlow](http://i.imgur.com/U7UBI.png)](http://sipcapture.org)
 
 ##### HOMER's [Captagent](http://github.com/sipcapture/captagent) is now also available on [Github](http://github.com/sipcapture/captagent)
+
 
 ### Developers
 Contributors and Contributions to our project are always welcome! If you intend to participate and help us improve HOMER by sending patches, we kindly ask you to sign a standard [CLA (Contributor License Agreement)](http://cla.qxip.net) which enables us to distribute your code alongside the project without restrictions present or future. It doesn’t require you to assign to us any copyright you have, the ownership of which remains in full with you. Developers can coordinate with the existing team via the [homer-dev](http://groups.google.com/group/homer-dev) mailing list. If you'd like to join our internal team and volounteer to help with the project's many needs, feel free to contact us anytime!
