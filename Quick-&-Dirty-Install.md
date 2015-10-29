@@ -1,36 +1,89 @@
 ![Logo](http://sipcapture.org/data/images/sipcapture_header.png)
 
-# HOMER 5 
-This documents outlines the installation process for SIPCAPTURE HOMER version 5.x
+# __HOMER 5__ _RC1_
+This document provides guidance, packages and details to get HOMER 5 installed on a *Vanilla* system.
 
-## Installation
+> ##### If you use HOMER in production or for business, please kindly consider [supporting the project with a donation](https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=donation%40sipcapture%2eorg&lc=US&item_name=SIPCAPTURE&no_note=0&currency_code=EUR&bn=PP%2dDonationsBF%3abtn_donateCC_LG%2egif%3aNonHostedGuest).
 
-**HOMER 5 is currently RC! DEB/RPM Packages are coming next!** 
 
-The Manual setup procedure requires ability to carefully read instructions, basic understanding of our software elements and some basic system skills in order to be executed**
+<br/>
+
+## ![](http://i.imgur.com/UnrNUnZ.png) Automated Installation _(easy)_
+Ready Packages are provided as DEB _(Debian7/8, Ubuntu)_ and RPM _(CentOS6/7, RHEL)_ 
+
+*NOTE: This RC is a work in progress. Packages might not be available yet or at all times!*
+
+First, pick an install script for your platform - it will detect your platform and architecture, install the gpg key that we use for repo signing and setup the repo accordingly. Once set, proceed to install the Homer bundle meta-packet for your OS distribution. 
+
+
+##### DEB: 
+###### Debian 7/8, Ubuntu Server 14.04
+<pre>
+curl -s https://packagecloud.io/install/repositories/qxip/homer/script.deb.sh | sudo bash
+sudo apt-get install -y {coming soon!}
+</pre>
+
+
+##### RPM: 
+###### CentOS 6/7, RHEL 6/7
+<pre>
+curl -s https://packagecloud.io/install/repositories/qxip/homer/script.rpm.sh | sudo bash
+sudo yum install {coming soon!}
+</pre>
+
+<img src="http://i.imgur.com/w0BpOpM.png?1"/> If package installation succeeded, _you're done_! <br/>
+* Skip directly to [Using Homer 5](https://github.com/sipcapture/homer/wiki/Using-Homer-5)
+
+<br/>
+
+## ![](http://i.imgur.com/UnrNUnZ.png) Build Custom Packages _(advanced)_
+
+If needed, HOMER packages can be manually built for each supported platform as follows:
+##### RPM Build
+```
+cd /usr/src/
+sudo yum install -y git epel-release @Development
+git clone -b homer5 https://github.com/sipcapture/homer.git
+cd homer
+git submodule init
+git submodule update
+autoreconf -if
+mkdir -p build
+cd build
+../configure --enable-rpm
+make setup.sh
+export PATH=/usr/local/bin:/usr/local/sbin:/bin:/sbin:/usr/bin:/usr/sbin:/root/bin
+sudo ./setup.sh
+```
+###### CentOS 7
+```
+make centos-7-x86_64.homer.rpm
+```
+###### CentOS 6
+```
+make centos-6-x86_64.homer.rpm
+```
+-------------
+##### DEB Build
+```
+coming soon
+```
 
 -------------
 
-### Automated Setup
+###  ![](http://i.imgur.com/UnrNUnZ.png) Manual Setup from Source _(advanced)_
+
+**Warning!** The Manual Setup procedure requires ability to carefully read and interpret technical instructions, possession of linux skills, basic understanding of our solution and software elements in order to be executed, and goodwill - If you are not sure, please use one of our ready packages instead.
+
+##### ![](http://i.imgur.com/utpYKik.png) GIT Setup
 All projects required to build HOMER can be downloaded as submodules from our master repository
 ```
-$ cd /usr/src
-$ git clone https://github.com/sipcapture/homer.git -b homer5 homer
+$ git clone -b homer5 https://github.com/sipcapture/homer.git
 $ cd homer
 $ git submodule init
 $ git submodule update
-$ cd captagent
-$ git checkout captagent6
-$ cd ../kamailio
-$ git checkout 4.3
-$ cd ..
 ```
-
-_... to be continued! work in progress..._
-
 -------------
-
-### Manual Setup
 
 * Sytem Requirements:
 	- Apache2 or nginx 
@@ -141,8 +194,8 @@ Where is everything? Things moved around in Homer 5 - Here's a quick visual refe
 
 ![H5_dash](http://i.imgur.com/CT1BBGD.png)
 
-### Need Support?
-For support, installations, customizations or commercial requests please contact: support@sipcapture.org
+## Professional Support
+For remote support, installations, customization or commercial requests please contact: support@sipcapture.org
 
 For community updates, user discussion and experience exchange please join our users   [Mailing-List](https://groups.google.com/forum/#!forum/homer-discuss)
 
@@ -151,7 +204,7 @@ For community updates, user discussion and experience exchange please join our u
 ##### HOMER's [Captagent](http://github.com/sipcapture/captagent) is now also available on [Github](http://github.com/sipcapture/captagent)
 
 
-### Developers
+## Developers and Contributors
 Contributors and Contributions to our project are always welcome! If you intend to participate and help us improve HOMER by sending patches, we kindly ask you to sign a standard [CLA (Contributor License Agreement)](http://cla.qxip.net) which enables us to distribute your code alongside the project without restrictions present or future. It doesn’t require you to assign to us any copyright you have, the ownership of which remains in full with you. Developers can coordinate with the existing team via the [homer-dev](http://groups.google.com/group/homer-dev) mailing list. If you'd like to join our internal team and volounteer to help with the project's many needs, feel free to contact us anytime!
 
 
