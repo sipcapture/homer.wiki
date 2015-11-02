@@ -41,8 +41,8 @@ sudo yum install {coming soon!}
 If needed, HOMER packages can be manually built for each supported platform as follows:
 ##### RPM Build
 ```
-cd /usr/src/
 sudo yum install -y git epel-release @Development
+cd /usr/src/
 git clone -b homer5 https://github.com/sipcapture/homer.git
 cd homer
 git submodule init
@@ -66,7 +66,23 @@ make centos-6-x86_64.homer.rpm
 -------------
 ##### DEB Build
 ```
-coming soon
+sudo apt-get install git build-essential autoconf -y
+cd /usr/src/
+git clone -b homer5 https://github.com/sipcapture/homer.git
+cd homer
+git submodule init
+git submodule update
+autoreconf -if
+mkdir -p build
+cd build
+../configure --enable-deb
+make setup.sh
+export PATH=/usr/local/bin:/usr/local/sbin:/bin:/sbin:/usr/bin:/usr/sbin:/root/bin
+sudo ./setup.sh
+```
+###### Debian 8 (Jessie)
+```
+make debian-jessie-x86_64.homer.deb
 ```
 
 -------------
