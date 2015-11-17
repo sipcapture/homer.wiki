@@ -15,8 +15,23 @@ Ready Packages are provided as DEB _(Debian7/8, Ubuntu)_ and RPM _(CentOS6/7, RH
 
 First, pick an install script for your platform - it will detect your platform and architecture, install the gpg key that we use for repo signing and setup the repo accordingly. Once set, proceed to install the Homer bundle meta-packet for your OS distribution. 
 
+#### RPM: 
+###### CentOS 6/7, RHEL 6/7
+* Add our repository:
+<pre>
+curl -s https://packagecloud.io/install/repositories/qxip/homer/script.rpm.sh | sudo bash
+</pre>
+* Enable EPEL + MySQL Community:
+<pre>
+sudo yum install -y epel-release https://dev.mysql.com/get/mysql57-community-release-el7-7.noarch.rpm</pre>
+</pre>
+* Choose your flavour: <br><br>
+    * HOMER + httpd: <pre>sudo yum install homer-httpd</pre>
+    * HOMER + nginx: <pre>sudo yum install homer-nginx</pre>
 
-##### DEB: 
+------------------
+
+#### DEB: 
 ###### Debian 7/8, Ubuntu Server 14.04
 <pre>
 curl -s https://packagecloud.io/install/repositories/qxip/homer/script.deb.sh | sudo bash
@@ -24,12 +39,6 @@ sudo apt-get install -y {coming soon!}
 </pre>
 
 
-##### RPM: 
-###### CentOS 6/7, RHEL 6/7
-<pre>
-curl -s https://packagecloud.io/install/repositories/qxip/homer/script.rpm.sh | sudo bash
-sudo yum install {coming soon!}
-</pre>
 
 <img src="http://i.imgur.com/w0BpOpM.png?1"/> If package installation succeeded, _you're done_! <br/>
 * Skip directly to [Using Homer 5](https://github.com/sipcapture/homer/wiki/Using-Homer-5)
