@@ -26,8 +26,8 @@ curl -s https://packagecloud.io/install/repositories/qxip/homer/script.rpm.sh | 
 sudo yum install -y epel-release https://dev.mysql.com/get/mysql57-community-release-el7-7.noarch.rpm</pre>
 </pre>
 * Choose your flavour: <br><br>
-    * HOMER + httpd: <pre>sudo yum install homer-httpd</pre>
     * HOMER + nginx: <pre>sudo yum install homer-nginx</pre>
+    * HOMER + httpd: <pre>sudo yum install homer-httpd</pre>
 
 ------------------
 
