@@ -6,15 +6,20 @@ Homer 5.x
 * [[webHomer Authentication (old)|webHomer-authentication]]
 * [[FAQ & Troubleshooting|FAQ]]
 
-Agent Examples
+Agent Examples (SIP):
   * [[CaptAgent|Examples:-Captagent4]]
-  * [[ACME SBC|Examples:-ACME-Packet]]
   * [[Kamailio|Examples:-Kamailio]]
   * [[OpenSIPS|Examples:-OpenSIPS]]
   * [[FreeSwitch|Examples:-FreeSwitch]]
-  * [[nProbe|Examples:-nProbe]]
-  * [[HEPipe|Examples:-hepipe]]
+  * [[ACME SBC|Examples:-ACME-Packet]]
   * [[sngrep|Examples:-sngrep]]
+
+Agent Examples: (RTP)
+  * [[RTPAgent|Examples:-rtpagent]]
+  * [[nProbe|Examples:-nProbe]]
+
+Agent Examples: (LOGS)
+  * [[HEPipe|Examples:-hepipe]]
   * [[hepipe.js|Examples:-hepipe.js]]
 
 Extras
