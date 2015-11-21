@@ -27,7 +27,7 @@ output = stunnel.log
 client = no
 accept = 9061
 ; address of your Kamailio/OpenSIPS HEP Socket
-connect = 127.0.0.1:9061
+connect = 127.0.0.1:9060
 </pre>
 
 * start ```stunnel```
