@@ -4,7 +4,9 @@
 Asterisk 12+ ships with _res_hep_rtcp_. The module subscribes to Stasis and receives RTCP information back from the message bus, which it encodes into HEPv3 packets and sends to the res_hep module for transmission. Using this module, someone with a Homer server can get live call quality monitoring for all channels in their Asterisk 12+ systems.
 
 ## Enable
-To enable the functionality, just load the module alongsize the [res_hep] module
+To enable the functionality, just load the module alongside the [[res_hep|Examples:-Asterisk]] module
+
+------------
 
 The module supports sender (SR) and receiver (RR) reports:
 
