@@ -15,7 +15,7 @@ cd /etc/stunnel
 openssl req -x509 -nodes -days 365 -newkey rsa:1024 -keyout stunnel.pem -out stunnel.pem
 ```
 
-### Edit ```stunnel.conf``` with the following lines:
+##### Edit ```stunnel.conf``` with the following lines:
 <pre>
 cert = /etc/stunnel/stunnel.pem
 setuid = nobody
@@ -39,7 +39,7 @@ connect = 127.0.0.1:9061
 ```cd /etc/stunnel```
 ```openssl req -x509 -nodes -days 365 -newkey rsa:1024 -keyout stunnel.pem -out stunnel.pem```
 
-### Edit ```stunnel.conf``` with the following lines:
+##### Edit ```stunnel.conf``` with the following lines:
 <pre>
 cert =/etc/stunnel/stunnel.pem
 pid = /tmp/stunnel.pid
