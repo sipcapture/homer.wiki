@@ -3,7 +3,7 @@
 # HEP Encrypted Tunnels
 
 ## Introduction
-In this example we will setup a local stunnel instance for HEP agents to use and forward packets over an encrypted tunnel to a HOMER instance. Stunnel should be installed on both linux machines – it is avaialble from http://stunnel.org.
+In this example we will setup a local **stunnel** instance for HEP agents to use and forward packets over an encrypted tunnel to a HOMER instance. Stunnel should be installed on both linux machines – it is avaialble from http://stunnel.org.
 
 * NOTE: CaptAgent 4/6 fully supports SSL encryption and does not require a tunnel. 
 
