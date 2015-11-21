@@ -13,14 +13,10 @@ Agent Examples:
   * [[FreeSwitch|Examples:-FreeSwitch]]
   * [[Asterisk|Examples:-Asterisk]]
   * [[ACME SBC|Examples:-ACME-Packet]]
+  * [[nProbe|Examples:-nProbe]]
   * [[sngrep|Examples:-sngrep]]
 
-Agent Examples: (Media/QoS)
-  * [[Asterisk|Examples:-AsteriskRTCP]]
-  * [[RTPAgent|Examples:-rtpagent]]
-  * [[nProbe|Examples:-nProbe]]
-
-Agent Examples: (LOGS)
+Agent Examples (LOGS):
   * [[HEPipe|Examples:-hepipe]]
   * [[hepipe.js|Examples:-hepipe.js]]
 
