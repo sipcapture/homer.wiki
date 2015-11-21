@@ -15,7 +15,8 @@ Agent Examples:
   * [[ACME SBC|Examples:-ACME-Packet]]
   * [[sngrep|Examples:-sngrep]]
 
-Agent Examples: (RTP)
+Agent Examples: (Media/QoS)
+  * [[Asterisk|Examples:-AsteriskRTCP]]
   * [[RTPAgent|Examples:-rtpagent]]
   * [[nProbe|Examples:-nProbe]]
 
