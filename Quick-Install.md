@@ -11,7 +11,7 @@ This document provides guidance, packages and details to get HOMER 5 installed o
 ## ![](http://i.imgur.com/UnrNUnZ.png) Automated Installation _(work in progress)_
 Ready Packages are provided as DEB _(Debian7/8, Ubuntu)_ and RPM _(CentOS6/7, RHEL)_ 
 
-*NOTE: This RC is a work in progress. Packages might not be available yet or at all times!*
+*NOTE: This RC is still a work in progress in terms of packaging. Packages might not be available yet or at all times or change location entirely!*
 
 First, pick an install script for your platform - it will detect your platform and architecture, install the gpg key that we use for repo signing and setup the repo accordingly. Once set, proceed to install the Homer bundle meta-packet for your OS distribution. 
 
