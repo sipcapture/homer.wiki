@@ -52,7 +52,7 @@ output=stunnel.log
 client = yes
 [my_client]
 client = yes
-; port where HEP Capture Agents will connect
+; port where local plain HEP Capture Agents will connect
 accept = 9061
 ; address of remote HOMER Instance
 connect = hep.server:443
