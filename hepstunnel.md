@@ -35,7 +35,7 @@ connect = 127.0.0.1:9060
 * start ```stunnel```
 
 
-# Client Side (Agents)
+# Client Side (HEP Proxy)
 
 ### Create a certificate:
 <pre>
@@ -62,3 +62,5 @@ connect = hep.server:443
 
 * start ```stunnel```
 
+### Configure Agents
+Configure your Capture Agents to send HEP packets to your local HEP proxy instance and verify they are delivered remotely to your HOMER instance. _Voila'!_
