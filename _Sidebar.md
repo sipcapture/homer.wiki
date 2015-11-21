@@ -6,11 +6,12 @@ Homer 5.x
 * [[webHomer Authentication (old)|webHomer-authentication]]
 * [[FAQ & Troubleshooting|FAQ]]
 
-Agent Examples (SIP):
+Agent Examples:
   * [[CaptAgent|Examples:-Captagent4]]
   * [[Kamailio|Examples:-Kamailio]]
   * [[OpenSIPS|Examples:-OpenSIPS]]
   * [[FreeSwitch|Examples:-FreeSwitch]]
+  * [[Asterisk|Examples:-Asterisk]]
   * [[ACME SBC|Examples:-ACME-Packet]]
   * [[sngrep|Examples:-sngrep]]
 
