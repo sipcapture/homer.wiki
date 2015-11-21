@@ -10,10 +10,10 @@ In this example we will setup a local **stunnel** instance for HEP agents to use
 # Server Side (Homer)
 
 ### Create a certificate:
-```
+<pre>
 cd /etc/stunnel
 openssl req -x509 -nodes -days 365 -newkey rsa:1024 -keyout stunnel.pem -out stunnel.pem
-```
+</pre>
 
 ##### Edit ```stunnel.conf``` with the following lines:
 <pre>
@@ -36,8 +36,10 @@ connect = 127.0.0.1:9061
 # Client Side (Agents)
 
 ### Create a certificate:
-```cd /etc/stunnel```
-```openssl req -x509 -nodes -days 365 -newkey rsa:1024 -keyout stunnel.pem -out stunnel.pem```
+<pre>
+cd /etc/stunnel
+openssl req -x509 -nodes -days 365 -newkey rsa:1024 -keyout stunnel.pem -out stunnel.pem```
+</pre>
 
 ##### Edit ```stunnel.conf``` with the following lines:
 <pre>
