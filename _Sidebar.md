@@ -14,6 +14,8 @@ Agent Examples
   * [[FreeSwitch|Examples:-FreeSwitch]]
   * [[nProbe|Examples:-nProbe]]
   * [[HEPipe|Examples:-hepipe]]
+  * [[sngrep|Examples:-sngrep]]
+  * [[hepipe.js|Examples:-hepipe.js]]
 
 Extras
    * [[Reading Material & Links|Reading-Material]]
