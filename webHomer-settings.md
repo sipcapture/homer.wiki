@@ -63,8 +63,11 @@ Example: /etc/apache2/sites-enabled/homer.yourdomain.org
         <Directory /var/vhosts/homer.yourdomain.org/htdocs/>
                 Options Indexes FollowSymLinks MultiViews
                 AllowOverride all
+                #for apache <= 2.3
                 Order allow,deny
                 allow from all
+                #For apache >= 2.4
+                #Require all granted
         </Directory>
 
         # CGI Directory
