@@ -20,8 +20,8 @@ openssl req -x509 -nodes -days 365 -newkey rsa:1024 -keyout stunnel.pem -out stu
 ##### Edit ```stunnel.conf``` with the following lines:
 <pre>
 cert = /etc/stunnel/stunnel.pem
-setuid = nobody
-setgid = nobody
+setuid = stunnel4
+setgid = stunnel4
 pid = /tmp/stunnel.pid
 debug = 7
 output = stunnel.log
@@ -47,8 +47,8 @@ openssl req -x509 -nodes -days 365 -newkey rsa:1024 -keyout stunnel.pem -out stu
 <pre>
 cert =/etc/stunnel/stunnel.pem
 pid = /tmp/stunnel.pid
-setuid = nobody
-setgid = nobody
+setuid = stunnel4
+setgid = stunnel4
 debug=7
 output=stunnel.log
 client = yes
