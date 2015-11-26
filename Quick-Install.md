@@ -3,11 +3,7 @@
 # __HOMER 5__ _RC1_
 This document provides guidance, packages and details to get HOMER 5 installed
 
-> ##### If you use HOMER in production or for business, please kindly consider [supporting the project with a donation](https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=donation%40sipcapture%2eorg&lc=US&item_name=SIPCAPTURE&no_note=0&currency_code=EUR&bn=PP%2dDonationsBF%3abtn_donateCC_LG%2egif%3aNonHostedGuest).
-
--------------------
-
-### Choose your preferred installation method:
+##### Choose your preferred installation method:
 * [Pre-Built Packages](https://github.com/sipcapture/homer/wiki/Quick-Install#-automated-installation-work-in-progress)
 * [Self-Built Packages](https://github.com/sipcapture/homer/wiki/Quick-Install#-build-custom-packages-advanced)
 * [Manual Installation](https://github.com/sipcapture/homer/wiki/Quick-Install#-manual-setup-from-source-advanced)
@@ -15,7 +11,9 @@ This document provides guidance, packages and details to get HOMER 5 installed
 
 <br/>
 
----------------------
+> ##### If you use HOMER in production or for business, please kindly consider [supporting the project with a donation](https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=donation%40sipcapture%2eorg&lc=US&item_name=SIPCAPTURE&no_note=0&currency_code=EUR&bn=PP%2dDonationsBF%3abtn_donateCC_LG%2egif%3aNonHostedGuest).
+
+-------------------
 
 ## ![](http://i.imgur.com/UnrNUnZ.png) Automated Installation _(work in progress)_
 Ready Packages are provided as DEB _(Debian7/8, Ubuntu)_ and RPM _(CentOS6/7, RHEL)_ 
