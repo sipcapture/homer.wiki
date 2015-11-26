@@ -48,8 +48,12 @@ Perform a search for sessions in a given time-range in a few mouse clicks:
 <img src="http://i.imgur.com/cwRmvHVh.png" width=600>
 
 ### Customization
-Each widget in the SIP search dashboard can be fully customized and adapted to the desired workflow and to present the most used filtering parameters. You can also choose to create a mini-search widget anywhere you want!
+Each widget in the SIP search dashboard can be fully customized and adapted to the desired workflow and to present the most used filtering parameters. 
 
 <img src="http://i.imgur.com/JC8mfTN.png" width=600>
+
+You can also choose to create a mini-search widget within other Dashboards, just anywhere you want!
+
+<img src="http://i.imgur.com/57rJDUvh.png" width=600>
 
 ## To be continued....
