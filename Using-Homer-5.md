@@ -12,7 +12,7 @@ Login to HOMER using the [default credentials](https://github.com/sipcapture/hom
 * If your initial login failed - either your webserver or database are misconfigured!
 
 ## Dashboard
-Homer 5 ships with a dynamic dashboard/widget system which can easily be extended using standard javascript and AngularJS. All elements are user-defined and can be created based on the provided examples and feed internal or external datasources. 
+Homer 5 ships with a dynamic dashboard/widget system which can easily be extended using standard javascript and AngularJS. All elements are user-defined and can be assembled based on requirements using the provided examples feed either internal or external data sources. 
 
 All dashboards, widgets and functions are linked to the general Range selector:
 
@@ -71,4 +71,6 @@ Selecting an individual **Call-ID** from the results will open the Session detai
 
 
 ## Visualizers
+Homer features a growing number of "widgets" performing different functionality and feeding internal or external data sources. Widgets are indipendently configurable and support several charting libraries up to the user/developer preferences, tuned to the beat of the central Range Selector and automatically reacting to changes.
+
 ## To be continued....
