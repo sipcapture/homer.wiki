@@ -52,13 +52,23 @@ Each widget in the SIP search dashboard can be fully customized and adapted to t
 
 <img src="http://i.imgur.com/JC8mfTN.png" width=600>
 
-You can also choose to create a mini-search widget within other Dashboards, just anywhere you want!
+You can also choose to create a mini-search widget within other Dashboards:
 
 <img src="http://i.imgur.com/57rJDUvh.png" width=600>
 
 #### SIP Search: Results
 Search results are presented in a colour-coded grid with sub-filtering per column and field:
+
 <img src="http://i.imgur.com/Em52k8xh.png" width=600>
+
+Selecting an individual **Call-ID** from the results will open the Session details and present:
+
+* SIP Session Messages
+* RTP/RTCP QoS Reports
+* Session Logs
+
+<img src="http://i.imgur.com/AT4YvxGh.png" width=600>
+
 
 ## Visualizers
 ## To be continued....
