@@ -7,7 +7,8 @@ This guide provides a quick application breakdown for old and new users
 Login to HOMER using the [default credentials](https://github.com/sipcapture/homer-api/blob/master/sql/schema_configuration.sql#L159) initialized during setup. 
 
 ##### Exercise 1: Login to Homer
-     If your initial login fails, doublecheck your setup - either your webserver or database are misconfigured!
+* If your initial login succeed, congratulations!
+* If your initial login failed - either your webserver or database are misconfigured!
 
 ## Dashboard
 Homer 5 ships with a dynamic dashboard/widget system which can easily be extended using standard javascript and AngularJS. All elements and dynamic and can be fully customized by end users.
@@ -23,7 +24,7 @@ The Administrative dashboard is composed of dynamic widgets covering the basic r
     * IP to Name Aliases
 
 ##### Exercise 2: Change your password
-    This is the perfect time to change your admin password!  ;)
+* This is the perfect time to change your admin password!  ;)
 
 <img src="http://i.imgur.com/Rzzca1wh.png" width=600>
 
