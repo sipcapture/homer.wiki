@@ -9,9 +9,11 @@ Choose your preferred installation method:
 * [Pre-Built Packages](https://github.com/sipcapture/homer/wiki/Quick-Install#-automated-installation-work-in-progress)
 * [Self-Built Packages](https://github.com/sipcapture/homer/wiki/Quick-Install#-build-custom-packages-advanced)
 * [Manual Installation](https://github.com/sipcapture/homer/wiki/Quick-Install#-manual-setup-from-source-advanced)
-* [Docker Image]()
+* [Docker Image](https://github.com/sipcapture/homer/wiki/Quick-Install#-docker-images-experimental)
 
 <br/>
+
+---------------------
 
 ## ![](http://i.imgur.com/UnrNUnZ.png) Automated Installation _(work in progress)_
 Ready Packages are provided as DEB _(Debian7/8, Ubuntu)_ and RPM _(CentOS6/7, RHEL)_ 
@@ -220,6 +222,10 @@ $ git submodule update
 	* _homer-api/examples/dashboards/_1431943495.json_
 
 * Configure Admin > Nodes to point to your MySQL instance(s) w/ actual authentication details
+
+
+---------------------
+
 
 ###  ![](http://i.imgur.com/UnrNUnZ.png) Docker Images _(experimental)_
 Status:
