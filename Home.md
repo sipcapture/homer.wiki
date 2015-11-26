@@ -1,4 +1,4 @@
-<img src="http://i.imgur.com/Zd6tCxNh.png" width=550>
+<img src="http://i.imgur.com/Zd6tCxNh.png" width=500>
 
 
 
