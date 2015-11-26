@@ -1,3 +1,5 @@
+<center><img src="http://i.imgur.com/Zd6tCxNh.png" width=400></center>
+
 # Using Homer 5.x
 This guide provides a quick application breakdown for old and new users
 
@@ -36,7 +38,11 @@ The SIP Search dashboard is composed by a dynamic set of customizable form-widge
 
 <img src="http://i.imgur.com/B2GUPxv.png" width=600>
 
+### Usage
+Perform a search for sessions in a given time-range in a few mouse clicks:
+<img src="http://i.imgur.com/cwRmvHVh.png" width=600>
 
+### Customization
 Each widget in the SIP search dashboard can be fully customized and adapted to the desired workflow and to present the most used filtering parameters. You can also choose to create a mini-search widget anywhere you want!
 
 <img src="http://i.imgur.com/JC8mfTN.png" width=600>
