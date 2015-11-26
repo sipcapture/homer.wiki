@@ -43,11 +43,11 @@ The SIP Search dashboard is composed by a dynamic set of customizable form-widge
 
 <img src="http://i.imgur.com/B2GUPxv.png" width=600>
 
-### Usage
+#### SIP Search: Usage
 Perform a search for sessions in a given time-range in a few mouse clicks:
 <img src="http://i.imgur.com/cwRmvHVh.png" width=600>
 
-### Customization
+#### SIP Search: Customization
 Each widget in the SIP search dashboard can be fully customized and adapted to the desired workflow and to present the most used filtering parameters. 
 
 <img src="http://i.imgur.com/JC8mfTN.png" width=600>
@@ -56,4 +56,9 @@ You can also choose to create a mini-search widget within other Dashboards, just
 
 <img src="http://i.imgur.com/57rJDUvh.png" width=600>
 
+#### SIP Search: Results
+Search results are presented in a colour-coded grid with sub-filtering per column and field:
+<img src="http://i.imgur.com/Em52k8xh.png" width=600>
+
+## Visualizers
 ## To be continued....
