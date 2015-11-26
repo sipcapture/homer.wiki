@@ -1,1 +1,43 @@
-# Coming Soon!
+# Using Homer 5.x
+This guide provides a quick application breakdown for old and new users
+
+## Initial Login
+<img src="http://i.imgur.com/Y1Dwv0P.png">
+
+Login to HOMER using the [default credentials](https://github.com/sipcapture/homer-api/blob/master/sql/schema_configuration.sql#L159) initialized during setup. 
+
+##### Exercise 1: Login to Homer
+     If your initial login fails, doublecheck your setup - either your webserver or database are misconfigured!
+
+## Dashboard
+Homer 5 ships with a dynamic dashboard/widget system which can easily be extended using standard javascript and AngularJS. All elements and dynamic and can be fully customized by end users.
+
+<img src="http://i.imgur.com/65eiJXPh.png" width=600>
+
+## Administration
+The Administrative dashboard is composed of dynamic widgets covering the basic roles:
+* User Management
+* Node Management
+    * Database connectors
+* Alias Management
+    * IP to Name Aliases
+
+##### Exercise 2: Change your password
+    This is the perfect time to change your admin password!  ;)
+
+<img src="http://i.imgur.com/Rzzca1wh.png" width=600>
+
+Done? Let's proceed further!
+
+## SIP Search
+
+The SIP Search dashboard is composed by a dynamic set of form-widgets. 
+
+<img src="http://i.imgur.com/B2GUPxv.png" width=600>
+
+
+Each widget in the SIP search dashboard can be fully customized and adapted to the desired workflow and to present the most used filtering parameters. You can also choose to create a mini-search widget anywhere you want!
+
+<img src="http://i.imgur.com/JC8mfTN.png" width=600>
+
+## To be continued....
