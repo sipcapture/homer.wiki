@@ -23,16 +23,16 @@ The Administrative dashboard is composed of dynamic widgets covering the basic r
 * Alias Management
     * IP to Name Aliases
 
+<img src="http://i.imgur.com/Rzzca1wh.png" width=600>
+
 ##### Exercise 2: Change your password
 * This is the perfect time to change your admin password!  ;)
-
-<img src="http://i.imgur.com/Rzzca1wh.png" width=600>
 
 Done? Let's proceed further!
 
 ## SIP Search
 
-The SIP Search dashboard is composed by a dynamic set of form-widgets. 
+The SIP Search dashboard is composed by a dynamic set of customizable form-widgets. 
 
 <img src="http://i.imgur.com/B2GUPxv.png" width=600>
 
