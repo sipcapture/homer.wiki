@@ -248,9 +248,9 @@ docker build --tag="qxip/homer-docker:local" ./
 docker run -t -i lmangani/homer-docker:local
 ```
 
-#### Enjoy Homer5!
+## Enjoy Homer5!
 
-Where is everything? Things moved around in Homer 5 - Here's a quick visual reference:
+Where is everything? Things moved around in Homer 5 - [Get started here](https://github.com/sipcapture/homer/wiki/Using-Homer-5)
 
 ![H5_dash](http://i.imgur.com/CT1BBGD.png)
 
