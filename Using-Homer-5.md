@@ -12,11 +12,14 @@ Login to HOMER using the [default credentials](https://github.com/sipcapture/hom
 * If your initial login failed - either your webserver or database are misconfigured!
 
 ## Dashboard
-Homer 5 ships with a dynamic dashboard/widget system which can easily be extended using standard javascript and AngularJS. All elements are user-defined and can be created based on the provided examples. 
+Homer 5 ships with a dynamic dashboard/widget system which can easily be extended using standard javascript and AngularJS. All elements are user-defined and can be created based on the provided examples and feed internal or external datasources. 
 
 All dashboards, widgets and functions are linked to the general Range selector:
 
 <img src="https://camo.githubusercontent.com/16eb7f5813ac8bdaaae382b20981d9303e9b7724/687474703a2f2f692e696d6775722e636f6d2f435431424247442e706e67" width=600>
+
+Any change in Range Selector will cause a full Dashboard refresh automatically:
+
 <img src="http://i.imgur.com/65eiJXPh.png" width=600>
 
 ## Administration
