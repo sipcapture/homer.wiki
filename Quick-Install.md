@@ -19,7 +19,7 @@ First, pick an install script for your platform - it will detect your platform a
 ###### CentOS 6/7, RHEL 6/7
 * Add our repository:
 <pre>
-curl -s https://packagecloud.io/install/repositories/qxip/homer/script.rpm.sh | sudo bash
+curl https://bintray.com/sipcapture/homer-yum/rpm -o /etc/yum.repos.d/sipcapture.repo
 </pre>
 * Enable EPEL + MySQL Community:
 <pre>
@@ -34,8 +34,7 @@ sudo yum install -y epel-release https://dev.mysql.com/get/mysql57-community-rel
 #### DEB: 
 ###### Debian 7/8, Ubuntu Server 14.04
 <pre>
-curl -s https://packagecloud.io/install/repositories/qxip/homer/script.deb.sh | sudo bash
-sudo apt-get install -y {coming soon!}
+{coming soon!}
 </pre>
 
 
