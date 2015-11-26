@@ -5,6 +5,11 @@ This document provides guidance, packages and details to get HOMER 5 installed o
 
 > ##### If you use HOMER in production or for business, please kindly consider [supporting the project with a donation](https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=donation%40sipcapture%2eorg&lc=US&item_name=SIPCAPTURE&no_note=0&currency_code=EUR&bn=PP%2dDonationsBF%3abtn_donateCC_LG%2egif%3aNonHostedGuest).
 
+Choose your preferred installation method:
+* [Pre-Built Packages](https://github.com/sipcapture/homer/wiki/Quick-Install#-automated-installation-work-in-progress)
+* [Self-Built Packages](https://github.com/sipcapture/homer/wiki/Quick-Install#-build-custom-packages-advanced)
+* [Manual Installation](https://github.com/sipcapture/homer/wiki/Quick-Install#-manual-setup-from-source-advanced)
+* [Docker Image]()
 
 <br/>
 
@@ -215,6 +220,28 @@ $ git submodule update
 	* _homer-api/examples/dashboards/_1431943495.json_
 
 * Configure Admin > Nodes to point to your MySQL instance(s) w/ actual authentication details
+
+###  ![](http://i.imgur.com/UnrNUnZ.png) Docker Images _(experimental)_
+Status:
+
+* Initial working prototype - Testing Needed!
+ 
+### Pull latest
+```
+docker pull qxip/homer-docker
+```
+
+### Run latest
+```
+docker run -d -p 80:80 -v /var/run/docker.sock:/tmp/docker.sock:ro lmangani/homer-docker
+```
+
+### Local Build & Test
+```
+git clone https://github.com/lmangani/homer-docker; cd homer-docker
+docker build --tag="qxip/homer-docker:local" ./
+docker run -t -i lmangani/homer-docker:local
+```
 
 #### Enjoy Homer5!
 
