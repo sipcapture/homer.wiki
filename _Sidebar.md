@@ -2,6 +2,7 @@ Homer 5.x
 
 * [[Wiki Home|Home]] 
 * [[How-to Install|Quick-Install]]
+* [[Using Homer 5|Using-Homer-5]]
 * [[FAQ & Troubleshooting|FAQ]]
 
 Agent Examples:
