@@ -14,7 +14,7 @@ Login to HOMER using the [default credentials](https://github.com/sipcapture/hom
 ## Dashboard
 Homer 5 ships with a dynamic dashboard/widget system which can easily be extended using standard javascript and AngularJS. All elements are user-defined and can be assembled based on requirements using the provided examples feed either internal or external data sources. 
 
-Custom dashboards can be created and saved as JSON objects stored on the webserver.
+Custom dashboards can be created/managed using the dedicated icon _(see example below)_ and saved as JSON objects stored on the webserver.
 
 <img src="https://i.imgur.com/As04TXX.gif">
 
