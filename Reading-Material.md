@@ -5,15 +5,15 @@
 * [Astricon 2015 - VoIP Troubleshooting with SIPCAPTURE](http://www.asterisk.org/community/astricon-user-conference/sessions/voip-troubleshooting-homer)
 * [KamailioWorld 2015 - Homer 5 and Captagent 6](https://www.youtube.com/watch?v=EaaBES73xP8)
 * [OpenSIPS Summit 2015 - SIP Troubleshooting with HOMER](http://opensips.org/pub/events/2015-05-12_OpenSIPS-Summit_Amsterdam/Lorenzo_Mangani-OpenSIPS_Summit2015-SIPCapture.pdf)
-* [KamailioWorld 2013 - HOMER 3.5 Presentation (PDF)](https://homer.googlecode.com/files/13-Alexandr.Dubovikov-Homer-SIP-Capture.pdf)
 * [KamailioWorld 2014 - HOMER 3.6 & SIPGREP2 Presentation (PDF)](http://www.kamailio.org/events/2014-KamailioWorld/day2/21-Alexandr.Dubovikov-Homer-Shooting.pdf)
-
+* [KamailioWorld 2013 - HOMER 3.5 Presentation (PDF)](https://homer.googlecode.com/files/13-Alexandr.Dubovikov-Homer-SIP-Capture.pdf)
 --------
 
 ##### HEP/EEP:
 
 * [Kamailio: SIPCAPTURE Module](http://kamailio.org/docs/modules/stable/modules/sipcapture.html)
-
+* [OpenSIPS: SIPCAPTURE Module](http://www.opensips.org/html/docs/modules/devel/sipcapture.html)
+* [Asterisk: RES_HEP](http://doxygen.asterisk.org/trunk/hep.conf.html)
 * [HEP/EEP: Encapsulation Protocol Specs & Definitions](http://hep.sipcapture.org/)
 
 --------
