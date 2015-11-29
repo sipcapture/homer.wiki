@@ -14,7 +14,9 @@ Login to HOMER using the [default credentials](https://github.com/sipcapture/hom
 ## Dashboard
 Homer 5 ships with a dynamic dashboard/widget system which can easily be extended using standard javascript and AngularJS. All elements are user-defined and can be assembled based on requirements using the provided examples feed either internal or external data sources. 
 
-All dashboards, widgets and functions are linked to the general Range selector:
+Custom dashboards can be created and saved as JSON objects stored on the webserver.
+
+All dashboards, widgets and functions are normally linked to the global Time-Range selector:
 
 <img src="https://camo.githubusercontent.com/16eb7f5813ac8bdaaae382b20981d9303e9b7724/687474703a2f2f692e696d6775722e636f6d2f435431424247442e706e67" width=600>
 
