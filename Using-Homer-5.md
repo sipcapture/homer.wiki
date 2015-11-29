@@ -73,4 +73,9 @@ Selecting an individual **Call-ID** from the results will open the Session detai
 ## Visualizers
 Homer features a growing number of "widgets" performing different functionality and feeding internal or external data sources. Widgets are indipendently configurable and support several charting libraries up to the user/developer preferences, tuned to the beat of the central Range Selector and automatically reacting to changes.
 
+Homer internal widgets currently support the following charting libraries:
+* Highcharts _(beautifully slow)_
+* CanvasJS _(blazing as brutal)_
+* nvD3 _(best of both worlds)_
+
 ## To be continued....
