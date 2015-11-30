@@ -33,13 +33,13 @@ Install Kamailio v.4.3.x repo:
 curl http://download.opensuse.org/repositories/home:/kamailio:/v4.3.x-rpms/CentOS_&lt;YOUR_CENTOS_VERSION&gt;/home:kamailio:v4.3.x-rpms.repo -o /etc/yum.repos.d/kamailio.repo
 
 </pre>
-* Enable EPEL + MySQL Community:
+Enable EPEL + MySQL Community:
 <pre>
-sudo yum install -y epel-release https://dev.mysql.com/get/mysql57-community-release-el&lt;YOUR_CENTOS_VERSION&gt-7.noarch.rpm</pre>
+sudo yum install -y epel-release https://dev.mysql.com/get/mysql57-community-release-el&lt;YOUR_CENTOS_VERSION&gt;-7.noarch.rpm</pre>
 </pre>
-* Choose your flavour: <br><br>
-    * HOMER + nginx: <pre>sudo yum install homer-nginx</pre>
-    * HOMER + httpd: <pre>sudo yum install homer-httpd</pre>
+Choose your flavour: <br><br>
+  * HOMER + nginx: <pre>sudo yum install -y homer-nginx</pre>
+  * HOMER + httpd: <pre>sudo yum install -y homer-httpd</pre>
 
 ------------------
 
