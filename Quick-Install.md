@@ -35,7 +35,7 @@ curl http://download.opensuse.org/repositories/home:/kamailio:/v4.3.x-rpms/CentO
 </pre>
 * Enable EPEL + MySQL Community:
 <pre>
-sudo yum install -y epel-release https://dev.mysql.com/get/mysql57-community-release-el7-7.noarch.rpm</pre>
+sudo yum install -y epel-release https://dev.mysql.com/get/mysql57-community-release-el&lt;YOUR_CENTOS_VERSION&gt-7.noarch.rpm</pre>
 </pre>
 * Choose your flavour: <br><br>
     * HOMER + nginx: <pre>sudo yum install homer-nginx</pre>
