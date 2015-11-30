@@ -28,9 +28,14 @@ Ready Packages are provided as DEB _(Debian7/8, Ubuntu)_ and RPM _(CentOS6/7, RH
 <pre>
 curl https://bintray.com/sipcapture/homer-yum/rpm -o /etc/yum.repos.d/sipcapture.repo
 </pre>
-* Enable EPEL + MySQL Community + Kamailio v.4.3.x:
+Install Kamailio v.4.3.x repo:
 <pre>
-sudo yum install -y epel-release https://dev.mysql.com/get/mysql57-community-release-el7-7.noarch.rpm http://download.opensuse.org/repositories/home:/kamailio:/v4.3.x-rpms/CentOS_<YOUR_CENTOS_VERSION>/home:kamailio:v4.3.x-rpms.repo</pre>
+curl http://download.opensuse.org/repositories/home:/kamailio:/v4.3.x-rpms/CentOS_&lt;YOUR_CENTOS_VERSION&gt;/home:kamailio:v4.3.x-rpms.repo -o /etc/yum.repos.d/kamailio.repo
+
+</pre>
+* Enable EPEL + MySQL Community:
+<pre>
+sudo yum install -y epel-release https://dev.mysql.com/get/mysql57-community-release-el7-7.noarch.rpm</pre>
 </pre>
 * Choose your flavour: <br><br>
     * HOMER + nginx: <pre>sudo yum install homer-nginx</pre>
