@@ -63,7 +63,8 @@ If needed, HOMER packages can be manually built for each supported platform as f
 ```
 sudo yum install -y git epel-release @Development
 cd /usr/src/
-git clone -b homer5 https://github.com/sipcapture/homer.git
+sudo git clone -b homer5 https://github.com/sipcapture/homer.git
+sudo chown $USER:$GROUP -R homer
 cd homer
 git submodule init
 git submodule update
