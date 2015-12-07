@@ -61,3 +61,59 @@ sip-manipulation
                 match-value                    !$XCIDstore
                 new-value                      $XCIDstore.$0
 ```
+
+
+---------------------
+
+## CDR QoS Correlation
+The following table provides a general mapping convention for ACME/ORACLE SBC CDRs
+
+###Leg 1 Voice Quality Report
+| QoS Metric        | CDR Parameter|
+| ------------- |:------------:| 
+|"POST_DIAL_DELAY"|Acme-Post-Dial-Delay (PDD MAP)|
+|"DISCONNECT_INIT"|Acme-Disconnect-Initiator (INIT MAP)|
+|"DISCONNECT_CAUSE"|Acme-Disconnect-Cause (CAUSE MAP)|
+|"LAST_STATUS"|Acme-Session-Disposition (STATUS MAP)|
+|"FIRST_SWITCHED" | MAS-Setup-Time (Epoch conversion)|
+|"IPV4_SRC_ADDR" | Acme-Flow-Out-Dst-Addr_FS1_R|
+|"L4_SRC_PORT" | Acme-Flow-Out-Dst-Port_FS1_R|
+|"IPV4_DST_ADDR" | Acme-Flow-Out-Src-Addr_FS1_R|
+|"L4_DST_PORT" | Acme-Flow-Out-Src-Port_FS1_R|
+|"RTP_IN_JITTER": | Acme-Calling-RTCP-MaxJitter_FS1|
+|"RTP_OUT_JITTER" | Acme-Calling-RTP-MaxJitter_FS1|
+|"RTP_IN_PKT_LOST" | Acme-Calling-RTCP-Packets-Lost_FS1|
+|"RTP_OUT_PKT_LOST" | Acme-Calling-RTP-Packets-Lost_FS1|
+|"OUT_BYTES" | Acme-Calling-Octets_FS1|
+|"OUT_PKTS" | Acme-Calling-Packets_FS1|
+|"IN_BYTES" | Acme-Called-Octets_FS1|
+|"IN_PKTS" | Acme-Called-Packets_FS1|
+|"RTP_IN_TRANSIT" | Acme-Calling-RTCP-MaxLatency_FS1|
+|"RTP_IN_PAYLOAD_TYPE" | Acme-FlowType_FS1_R (CODEC MAP)|
+|"RTP_OUT_PAYLOAD_TYPE" | Acme-FlowType_FS1_F (CODEC MAP)|
+|"RTP_SIP_CALL_ID" | Acct-Session-Id|
+|"RTP_MOS" | Acme-Calling-MOS|
+|"RTP_R_FACTOR" | Acme-Calling-R-Factor|
+
+###Leg 2 Voice Quality Report
+| QoS Metric        | CDR Parameter|
+| ------------- |:------------:| 
+|"FIRST_SWITCHED" | MAS-Setup-Time (Needs Epoch conversion)|
+|"IPV4_SRC_ADDR" | Acme-Flow-Out-Src-Addr_FS1_F|
+|"L4_SRC_PORT" | Acme-Flow-Out-Src-Port_FS1_F|
+|"IPV4_DST_ADDR" | Acme-Flow-Out-Dst-Addr_FS1_F|
+|"L4_DST_PORT" | Acme-Flow-Out-Dst-Port_FS1_F|
+|"RTP_IN_JITTER": | Acme-Called-RTP-MaxJitter_FS1|
+|"RTP_OUT_JITTER" | Acme-Called-RTCP-MaxJitter_FS1|
+|"RTP_IN_PKT_LOST" | Acme-Called-RTP-Packets-Lost_FS1|
+|"RTP_OUT_PKT_LOST" | Acme-Called-RTCP-Packets-Lost_FS1|
+|"OUT_BYTES" | Acme-Calling-Octets_FS1|
+|"OUT_PKTS" | Acme-Calling-Packets_FS1|
+|"IN_BYTES" | Acme-Called-Octets_FS1|
+|"IN_PKTS" | Acme-Called-Packets_FS1|
+|"RTP_OUT_TRANSIT" | Acme-Called-RTCP-MaxLatency|
+|"RTP_IN_PAYLOAD_TYPE" | Acme-FlowType_FS1_F (CODEC MAP)|
+|"RTP_OUT_PAYLOAD_TYPE" | Acme-FlowType_FS1_R (CODEC MAP)|
+|"RTP_SIP_CALL_ID" | Acct-Session-Id|
+|"RTP_MOS" | Acme-Called-MOS|
+|"RTP_R_FACTOR" | Acme-Called-R-Factor|
