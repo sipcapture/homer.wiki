@@ -1,6 +1,6 @@
 ![Logo](http://sipcapture.org/data/images/sipcapture_header.png)
 
-# __HOMER 5__ _RC1_
+# __HOMER 5__ _RC2_
 This document provides guidance, packages and details to get HOMER 5 installed
 
 ##### Choose your preferred installation method:
