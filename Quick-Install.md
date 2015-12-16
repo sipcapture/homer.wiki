@@ -206,7 +206,7 @@ $ git submodule update
 		
 * Copy and Customize the provided sipcapture _kamailio.cfg_
 
-		# cp homer-api/examples/sipcapture/kamailio.cfg /usr/local/etc/kamailio/kamailio.cfg
+		# cp homer-api/examples/sipcapture/sipcapture.kamailio /usr/local/etc/kamailio/kamailio.cfg
 		
 * Start Kamailio
 	* Start a remote Capture Agent to send HEP packets to the selected HEP socket
