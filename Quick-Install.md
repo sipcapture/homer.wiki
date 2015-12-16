@@ -156,13 +156,14 @@ $ git submodule update
 	 ```# git clone https://github.com/sipcapture/homer-ui.git```
 
 ##### HTTP Server:
-* Create a folder for HOMER vhost _($WEB)_
-* Configure Apache2 (or nginx) for HOMER vhost _(see $GIT/homer-api/examples/web/)_
-* Enable mod rewrite (please check if you set AllowOverride All for api dir. https://github.com/sipcapture/homer/wiki/webHomer-settings#apache-mod_rewrite)
+* Create a folder for HOMER vhost _(```$WEB```)_
+* Configure Apache2 (or nginx) for HOMER vhost _(see ```$GIT/homer-api/examples/web/```)_
+* Enable mod rewrite
+   * Your host MUST support ```AllowOverride All``` or your Homer API won't respond
 * Install Homer 5 web components
-	* Copy HOMER-UI Contents to vhost directory  _($WEB)_
+	* Copy HOMER-UI Contents to vhost directory  _(```$WEB```)_
 		* Make sure store/dashboard writable by Apache
-	* Copy HOMER-API/api directory to vhost directory  _($WEB/api)_
+	* Copy HOMER-API/api directory to vhost directory  _(```$WEB/api```)_
 
 
 ##### MYSQL:
@@ -184,7 +185,7 @@ $ git submodule update
 	* Move example file ```$GIT/homer-api/api/preferences_example.php``` to ```$WEB/api/preferences.php```
 	* Move example file ```$GIT/homer-api/api/configuration_example.php``` to ```$WEB/api/configuration.php```
 	* Edit ```$WEB/configuration.php``` with the required Database access details
-	    * NOTE: don't forget install php5-mysql (pdo driver)
+	    * NOTE: don't forget install ```php5-mysql``` (pdo driver)
 
 * Configure & Install rotation script:
 	* Copy and ```chmod +x``` the scripts/ directory on your system _(ie: /opt/sipcapture/)_
@@ -209,7 +210,7 @@ $ git submodule update
 		# make all && make install
 
 		
-* Copy and Customize the provided sipcapture _kamailio.cfg_
+* Copy and Customize the provided sipcapture specific _```kamailio.cfg```_
 
 		# cp homer-api/examples/sipcapture/sipcapture.kamailio /usr/local/etc/kamailio/kamailio.cfg
 		
@@ -222,7 +223,8 @@ $ git submodule update
 #### Login to Homer-UI
 
 * Login to Homer-UI using default user
-	* admin / test123 _(see $GIT/homer-api/sql/schema_configuration.sql)_
+	* admin / test123
+           * see defaults in ```$GIT/homer-api/sql/schema_configuration.sql```
 
 #### Configure Homer-UI
 
@@ -240,7 +242,7 @@ $ git submodule update
 ###  ![](http://i.imgur.com/UnrNUnZ.png) Docker Images _(experimental)_
 Status:
 
-* Initial working prototype - Testing Needed!
+* Beta Container - Testing Needed!
  
 ### Pull latest
 ```
