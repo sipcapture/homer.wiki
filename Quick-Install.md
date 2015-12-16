@@ -109,6 +109,27 @@ make debian-jessie-x86_64.homer.deb
 
 -------------
 
+## ![](http://i.imgur.com/UnrNUnZ.png) Build Custom Packages _(advanced)_ kickstarter
+```
+###### CentOS 7 only
+```
+Get [Centos 7 x86_64 NetInstall ISO](http://mirror.yandex.ru/centos/6/isos/x86_64/CentOS-6.7-x86_64-netinstall.iso).
+During first installation menu go to item "Install", press "tab" key and add following parameter to parameter list:
+ks=https://raw.githubusercontent.com/sipcapture/homer/homer5/centos-7-build-env.ks
+Also you may need to add some network parameters to make Anaconda installer be able to access kickstart configuration file on the net.
+After installation will be compleated, please, log in with root account and password a1s2d3QWE! (with "!" at the end)
+Run /root/make-build-env script.
+Now you may build packages with: 
+```
+make centos-7-x86_64.homer.rpm
+```
+or
+```
+make centos-6-x86_64.homer.rpm
+```
+
+-------------
+
 ###  ![](http://i.imgur.com/UnrNUnZ.png) Manual Setup from Source _(advanced)_
 
 **Warning!** The Manual Setup procedure requires ability to carefully read and interpret technical instructions, possession of linux skills, basic understanding of our solution and software elements in order to be executed, and goodwill - If you are not sure, please use one of our ready packages instead.
