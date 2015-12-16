@@ -52,13 +52,13 @@ The module supports sender (SR) and receiver (RR) reports:
 
 # CDR Correlation Example
 
-### /etc/asterisk/extensions.conf
+##### /etc/asterisk/extensions.conf
 ```
 exten => 1001,n,Set(CDR(callid)=${SIPCALLID})
 exten => 1001,n,Set(CDR(rtcpinfo)=${RTPAUDIOQOS})
 ```
 
-### /etc/asterisk/cdr_custom.conf
+##### /etc/asterisk/cdr_custom.conf
 ```
 [mappings]
 Master.csv => ${CSV_QUOTE(${CDR(clid)})},${CSV_QUOTE(${CDR(src)})},${CSV_QUOTE(${CDR(dst)})},${CSV_QUOTE(${CDR(dcontext)})},${CSV_QUOTE(${CDR(channel)})},${CSV_QUOTE(${CDR(dstchannel)})},${CSV_QUOTE(${CDR(lastapp)})},${CSV_QUOTE(${CDR(lastdata)})},${CSV_QUOTE(${CDR(start)})},${CSV_QUOTE(${CDR(answer)})},${CSV_QUOTE(${CDR(end)})},${CSV_QUOTE(${CDR(duration)})},${CSV_QUOTE(${CDR(billsec)})},${CSV_QUOTE(${CDR(disposition)})},${CSV_QUOTE(${CDR(amaflags)})},${CSV_QUOTE(${CDR(accountcode)})},${CSV_QUOTE(${CDR(uniqueid)})},${CSV_QUOTE(${CDR(userfield)})},${CDR(sequence)},${CDR(callid)},${CDR(rtcpinfo)}
