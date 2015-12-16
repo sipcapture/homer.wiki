@@ -167,19 +167,24 @@ $ git submodule update
 
 ##### MYSQL:
 * Create MySQL databases:
-	* create database homer_data _( < $GIT/homer-api/sql/homer_databases.sql)_
-	* create database homer_data _( < $GIT/homer-api/sql/homer_user.sql)_
+	* create database homer_data
+           * _```mysql -u root < $GIT/homer-api/sql/homer_databases.sql```_
+	* create database homer_data
+           * _```mysql -u root < $GIT/homer-api/sql/homer_user.sql```_
 * Create MySQL tables:
-	* create database homer_data _( < $GIT/homer-api/sql/schema_data.sql)_
-	* create database homer_configuration _( < $GIT/homer-api/sql/schema_configuration.sql)_
-	* create database homer_statistic _( < $GIT/homer-api/sql/schema_statistic.sql)_
+	* create database homer_data
+           * _```mysql -u root homer_data < $GIT/homer-api/sql/schema_data.sql```_
+	* create database homer_configuration
+           * _```mysql -u root homer_configuration < $GIT/homer-api/sql/schema_configuration.sql```_
+	* create database homer_statistic
+           * _```mysql -u root homer_statistic < $GIT/homer-api/sql/schema_statistic.sql```_
 	* create sipcapture user with access rights on new databases
 
 * Configure HOMER-API:
-	* Move example file _$GIT/homer-api/api/preferences_example.php_ to _$WEB/api/preferences.php_
-	* Move example file _$GIT/homer-api/api/configuration_example.php_ to _$WEB/api/configuration.php_
-	* Edit _$WEB/configuration.php_ with the required Database access details
-	* NOTE: don't forget install php5-mysql (pdo driver)
+	* Move example file ```$GIT/homer-api/api/preferences_example.php``` to ```$WEB/api/preferences.php```
+	* Move example file ```$GIT/homer-api/api/configuration_example.php``` to ```$WEB/api/configuration.php```
+	* Edit ```$WEB/configuration.php``` with the required Database access details
+	    * NOTE: don't forget install php5-mysql (pdo driver)
 
 * Configure & Install rotation script:
 	* Copy and ```chmod +x``` the scripts/ directory on your system _(ie: /opt/sipcapture/)_
