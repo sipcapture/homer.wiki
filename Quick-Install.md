@@ -184,17 +184,17 @@ $ git submodule update
 * Configure & Install rotation script:
 	* Copy and ```chmod +x``` the scripts/ directory on your system _(ie: /opt/sipcapture/)_
 	* Configure Database credentials in both perl scripts based on your system
-	* Add rotation script to cron once a day _(scripts/rotate.sh)_ at low traffic time
+	* Add rotation script to cron once a day _(scripts/homer_rotate)_ at low traffic time
 
         crontab -e -u root:
         
-	```30     3     *     *     *       /opt/sipcapture/rotate.sh > /dev/null 2>&1```
+	```30     3     *     *     *       /opt/sipcapture/homer_rotate > /dev/null 2>&1```
 
 	or as file /etc/cron.d/sipcapture:
 	
-	```30     3     *     *     *     root  /opt/sipcapture/rotate.sh > /dev/null 2>&1```
+	```30     3     *     *     *     root  /opt/sipcapture/homer_rotate > /dev/null 2>&1```
 
-	N.B. please run rotate.sh manual before send traffic to homer. The script should create capture tables also for current day.
+	N.B. please run homer_rotate manual before send traffic to homer. The script should create capture tables also for current day.
 	
 ##### KAMAILIO:
 * Clone and Install Kamailio
