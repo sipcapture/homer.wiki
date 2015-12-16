@@ -54,8 +54,8 @@ The module supports sender (SR) and receiver (RR) reports:
 
 ##### /etc/asterisk/extensions.conf
 ```
-exten => 1001,n,Set(CDR(callid)=${SIPCALLID})
-exten => 1001,n,Set(CDR(rtcpinfo)=${RTPAUDIOQOS})
+exten => s,1,Set(CDR(callid)=${SIPCALLID})
+exten => s,2,Set(CDR(rtcpinfo)=${RTPAUDIOQOS})
 ```
 
 ##### /etc/asterisk/cdr_custom.conf
