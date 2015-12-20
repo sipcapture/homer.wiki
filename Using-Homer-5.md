@@ -24,7 +24,7 @@ All dashboards, widgets and functions are normally linked to the global Time-Ran
 
 Any change in Range Selector will cause a full Dashboard refresh automatically:
 
-<img src="http://i.imgur.com/65eiJXPh.png" width=600>
+<img src="https://i.imgur.com/cKuPS1x.gif" width=600>
 
 ## Administration
 The Administrative dashboard is composed of dynamic widgets covering the basic roles:
@@ -82,4 +82,7 @@ Homer internal widgets currently support the following charting libraries:
 * CanvasJS _(blazing as brutal)_
 * nvD3 _(best of both worlds)_
 
+<img src="https://i.imgur.com/cKuPS1x.gif" width=600>
+
 ## To be continued....
+
