@@ -63,7 +63,7 @@ If needed, HOMER packages can be manually built for each supported platform as f
 ```
 sudo yum install -y git epel-release @Development
 cd /usr/local/src/
-sudo git clone -b homer5 https://github.com/sipcapture/homer.git
+sudo git clone https://github.com/sipcapture/homer.git
 sudo chown $USER:$GROUP -R homer
 cd homer
 git submodule init
@@ -89,7 +89,7 @@ make centos-6-x86_64.homer.rpm
 ```
 sudo apt-get install git build-essential autoconf -y
 cd /usr/src/
-git clone -b homer5 https://github.com/sipcapture/homer.git
+git clone https://github.com/sipcapture/homer.git
 cd homer
 git submodule init
 git submodule update
@@ -114,7 +114,7 @@ make debian-jessie-x86_64.homer.deb
 ##### ![](http://i.imgur.com/utpYKik.png) GIT Setup
 All projects required to build HOMER can be downloaded as submodules from our master repository
 ```
-$ git clone -b homer5 https://github.com/sipcapture/homer.git
+$ git homer5 https://github.com/sipcapture/homer.git
 $ cd homer
 $ git submodule init
 $ git submodule update
