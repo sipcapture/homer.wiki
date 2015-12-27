@@ -69,6 +69,7 @@ sudo chown $USER:$GROUP -R homer
 cd homer
 git submodule init
 git submodule update
+git submodule foreach git pull origin master
 autoreconf -if
 mkdir -p build
 cd build
@@ -94,6 +95,7 @@ git clone https://github.com/sipcapture/homer.git
 cd homer
 git submodule init
 git submodule update
+git submodule foreach git pull origin master
 autoreconf -if
 mkdir -p build
 cd build
@@ -119,6 +121,7 @@ $ git homer5 https://github.com/sipcapture/homer.git
 $ cd homer
 $ git submodule init
 $ git submodule update
+$ git submodule foreach git pull origin master
 ```
 -------------
 
