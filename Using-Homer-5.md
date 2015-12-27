@@ -84,5 +84,11 @@ Homer internal widgets currently support the following charting libraries:
 
 <img src="https://i.imgur.com/cKuPS1x.gif" width=600>
 
+
+## Alarms
+Homer can be programmed to detect, identify, store and trigger action on events directly from the kamailio/opensips capture plan, and allows users to easily investigate attacks, scans and other abuse conditions as well as attaching and triggering specific actions to them _(ie: send an email, trap, etc)_
+
+<img src="http://i.imgur.com/orH5Nya.gif" width=600>
+
 ## To be continued....
 
