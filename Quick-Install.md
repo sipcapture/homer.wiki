@@ -68,7 +68,7 @@ sudo git clone https://github.com/sipcapture/homer.git
 sudo chown $USER:$GROUP -R homer
 cd homer
 git submodule init
-git submodule update
+git submodule update --init --recursive
 git submodule foreach git pull origin master
 autoreconf -if
 mkdir -p build
@@ -94,7 +94,7 @@ cd /usr/src/
 git clone https://github.com/sipcapture/homer.git
 cd homer
 git submodule init
-git submodule update
+git submodule update --init --recursive
 git submodule foreach git pull origin master
 autoreconf -if
 mkdir -p build
@@ -120,7 +120,7 @@ All projects required to build HOMER can be downloaded as submodules from our ma
 $ git homer5 https://github.com/sipcapture/homer.git
 $ cd homer
 $ git submodule init
-$ git submodule update
+$ git submodule update --init --recursive
 $ git submodule foreach git pull origin master
 ```
 -------------
