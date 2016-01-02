@@ -28,6 +28,8 @@ Parameter
 
 
 #### Success-Response:
+
+The returned *session UUID* should be used in cookie request for subsequent API calls:
 ```
 HTTP/1.1 200 OK
 {
