@@ -1,0 +1,60 @@
+# HOMER 5 API
+
+## Auth
+
+### Auth - create a session
+``` 
+http://localhost/api/v1/session
+```
+Example usage:
+```
+curl -v --cookie "HOMERSESSID=tcuass65ejl2lifoopuuurpmq7; path=/" -X POST -H "Content-Type: application/json" \
+-d '{"username":"admin","password":"test123"}' \
+http://localhost/api/v1/session
+```
+
+#### cookie
+
+| Field	| Type	| Description |
+| ------------- |:-------------:| -----:|
+| HOMERSESSID	| String | cookie session id |
+
+Parameter
+
+| Field	| Type	| Description |
+| ------------- |:-------------:| -----:|
+| username	| String | Login for session creation|
+| password	| String | Password for session creation|
+
+
+#### Success-Response:
+```
+HTTP/1.1 200 OK
+{
+    "status": 200,
+    "sid": "tcuass65ejl2lifoopuuurpmq7",
+    "auth": "true",
+    "message": "ok",
+    "data": {
+        "uid": "3",
+        "username": "admin",
+        "gid": "10",
+        "grp": "users,admins",
+        "firstname": "Alexandr",
+        "lastname": "Dubovikov",
+        "email": "admin@sipcapture.org",
+        "lastvisit": "2015-06-18 08:25:55"
+}
+```
+#### Error-Response:
+```
+HTTP/1.1 200 OK
+Set-Cookie: HOMERSESSID=tcuass65ejl2lifoopuuurpmq7; path=/
+Content-Type: application/json; charset=UTF-8
+
+{
+	"sid":"tcuass65ejl2lifoopuuurpmq7"
+ 	"auth":"false",
+	"status":"wrong-session"
+}
+```
