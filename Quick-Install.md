@@ -19,7 +19,7 @@ This document provides guidance, packages and details to get HOMER 5 installed
 ## ![](http://i.imgur.com/UnrNUnZ.png) Automated Installation _(work in progress)_
 Ready Packages are provided as DEB _(Debian7/8, Ubuntu)_ and RPM _(CentOS6/7, RHEL)_ 
 
-*NOTE: This RC is still a work in progress in terms of packaging. Packages expect a vanilla/clean system!*
+*NOTE: This RC is still a work in progress in terms of packaging, please report issues using the main HOMER project tracker. Packages expect a vanilla/clean system!*
 
 
 #### RPM: 
