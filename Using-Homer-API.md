@@ -1,5 +1,10 @@
 # HOMER 5 API
 
+For full documentation, please install and consult the dedicated [APIDOC](https://github.com/sipcapture/homer-api/tree/master/apidoc) available on the [API repository](https://github.com/sipcapture/homer-api)
+
+## Introduction
+In order for requests to be accepted and processed by the API, a Client session ID needs to be authorized with the API Backend. Requests without an authorized or expired Cookie will always be rejected forcing Client re-authentication.
+
 ## Auth
 
 ### Auth - create a session
