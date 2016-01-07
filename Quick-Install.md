@@ -26,9 +26,18 @@ Ready Packages are provided as DEB _(Debian7/8, Ubuntu)_ and RPM _(CentOS6/7, RH
 ###### CentOS 6/7, RHEL 6/7
 * Add our repository:
 
+   * /etc/yum.repos.d/sipcapture.repo
 <pre>
-curl https://bintray.com/sipcapture/homer-yum/rpm -o /etc/yum.repos.d/sipcapture.repo
+#bintray-sipcapture-homer-yum - packages by  from Bintray
+[bintray-sipcapture-homer-yum]
+name=bintray--sipcapture-homer-yum
+baseurl=http://dl.bintray.com/sipcapture/homer-yum/$releasever/$basearch
+gpgcheck=0
+enabled=1
 </pre>
+
+-----------------
+
 Install Kamailio v.4.3.x repo:
 <pre>
 curl http://download.opensuse.org/repositories/home:/kamailio:/v4.3.x-rpms/CentOS_&lt;YOUR_CENTOS_VERSION&gt;/home:kamailio:v4.3.x-rpms.repo -o /etc/yum.repos.d/kamailio.repo
