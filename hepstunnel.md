@@ -55,12 +55,14 @@ client = yes
 [my_client]
 client = yes
 ; port where local plain HEP Capture Agents will connect
-accept = 9061
+accept = 9060
 ; address of remote HOMER Instance
-connect = hep.server:443
+connect = hep.server:9061
 </pre>
 
 * start ```stunnel```
 
 ### Configure Agents
-Configure your Capture Agents to send HEP packets to your local HEP proxy instance and verify they are delivered remotely to your HOMER instance. _Voila'!_
+Configure your Capture Agents to send HEP packets to your local HEP proxy instance and verify they are delivered remotely to your HOMER instance.
+
+ _Voila'!_
