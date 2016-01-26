@@ -22,7 +22,7 @@ Create a custom stream in ```/var/log/homerwss.log``` with WS/WSS logs:
 ``` 
 
 #### HEPipe.js Configuration
-Configure hepipe.js to monitor ```/var/log/homerwss.log``` and extract the Correlation ID using regex:
+Configure [hepipe.js](https://github.com/sipcapture/homer/wiki/Examples%3A-hepipe.js) to monitor ```/var/log/homerwss.log``` and extract the Correlation ID using regex:
 ```
 var config = {
         // Address and Port of your HEP Server
