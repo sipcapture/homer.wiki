@@ -1,6 +1,7 @@
+![](https://static.opentok.com/img/webrtc_logo.gif)
 ![](http://kb.asipto.com/images/kamailio.jpg)
 
-## webRTC/websockets
+## Troubleshooting webRTC/WS/WSS in Kamailio
 
 #### Kamailio SIP Signaling + WSS Logs w/ Correlation
 
