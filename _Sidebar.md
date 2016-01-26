@@ -9,7 +9,6 @@ Homer 5.x
 Agent Examples:
   * [[CaptAgent|Examples:-Captagent4]]
   * [[Kamailio|Examples:-Kamailio]]
-  * [[Kamailio-webRTC|Examples:-Kamailio-webrtc]]
   * [[OpenSIPS|Examples:-OpenSIPS]]
   * [[FreeSwitch|Examples:-FreeSwitch]]
   * [[Asterisk|Examples:-Asterisk]]
@@ -20,6 +19,9 @@ Agent Examples:
 Agent Examples (LOGS):
   * [[HEPipe|Examples:-hepipe]]
   * [[hepipe.js|Examples:-hepipe.js]]
+
+Agent Examples:
+  * [[Kamailio-webRTC|Examples:-Kamailio-webrtc]]
 
 Extras
    * [[Reading Material & Links|Reading-Material]]
