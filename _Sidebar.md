@@ -20,7 +20,7 @@ Agent Examples (LOGS):
   * [[HEPipe|Examples:-hepipe]]
   * [[hepipe.js|Examples:-hepipe.js]]
 
-Agent Examples (webRTC):
+Other Examples (webRTC):
   * [[Kamailio-webRTC|Examples:-Kamailio-webrtc]]
 
 Extras
