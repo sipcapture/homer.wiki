@@ -17,8 +17,8 @@ Agent Examples:
   * [[sngrep|Examples:-sngrep]]
 
 Agent Examples (LOGS):
+  * [[HEPipe.js|Examples:-hepipe.js]]
   * [[HEPipe|Examples:-hepipe]]
-  * [[hepipe.js|Examples:-hepipe.js]]
 
 Other Examples (webRTC):
   * [[Kamailio-webRTC|Examples:-Kamailio-webrtc]]
