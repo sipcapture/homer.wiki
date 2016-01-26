@@ -5,7 +5,7 @@
 
 #### Kamailio SIP Signaling + WSS Logs w/ Correlation
 
-Create a custom stream in ```/var/log/homerwss.log``` with WS/WSS logs:
+Create a custom log stream for WS/WSS in ```/var/log/homerwss.log``` in kamailio.cfg:
 
 ```
 ...
