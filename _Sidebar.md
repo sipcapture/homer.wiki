@@ -23,7 +23,7 @@ Agent Examples (LOGS):
 Other Examples (webRTC):
   * [[Kamailio-webRTC|Examples:-Kamailio-webrtc]]
 
-Extras
+Extra Resources:
    * [[Reading Material & Links|Reading-Material]]
    * [[Encrypted HEP Tunneling|hepstunnel]]
 
