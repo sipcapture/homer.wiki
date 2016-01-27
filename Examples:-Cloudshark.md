@@ -11,11 +11,11 @@ Configure HOMER to Export to CloudShark
 
 * Edit your HOMER API Preferences (api/preferences.php)
 
-| Parameter         | value | description | notes |
-|:------------------|-------|------|-------|
-| CLOUD_STORAGE     | 1	| Enable Cloud functionality (1) | |
-| CLOUD_STORAGE_API | API_KEY	| Configure using your CloudShark API Key | upload rights required |
-| CLOUD_STORAGE_URI | https://www.cloudshark.org| Configure to point at your Cloudshark URI | for Enterprise use own url |
+| Parameter         | value | description |
+|:------------------|-------|------|
+| CLOUD_STORAGE     | 1	| Enable Cloud functionality |
+| CLOUD_STORAGE_API | API_KEY	| Configure using your CloudShark API Key |
+| CLOUD_STORAGE_URI | https://www.cloudshark.org| Configure to point at your Cloudshark URI |
 
 ![](http://i.imgur.com/P2UKv2n.png)
 
