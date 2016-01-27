@@ -5,7 +5,7 @@
 [Cloudshark](http://cloudshark.org) is a great companion tool for HOMER and it easily allows sharing sessions with external parties without sharing access to your server/infrastructure. 
 
 _Historical Note: Did you know HOMER was the very first application to integrate with 
-[Cloudshark](http://cloudshark.org) ?
+[Cloudshark](http://cloudshark.org)?_
 
 ## Configuring CLOUDSHARK Exporting
 
