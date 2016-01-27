@@ -2,7 +2,10 @@
 
 # HOMER + Cloudshark
 
-Cloudshark is a great companion tool for HOMER and it easily allows sharing sessions with external parties without sharing access to your server/infrastructure. HOMER was the very first application to integrate with Cloudshark and it's still great at the job.
+[Cloudshark](http://cloudshark.org) is a great companion tool for HOMER and it easily allows sharing sessions with external parties without sharing access to your server/infrastructure. 
+
+_Historical Note: Did you know HOMER was the very first application to integrate with 
+[Cloudshark](http://cloudshark.org) ?
 
 ## Configuring CLOUDSHARK Exporting
 
@@ -40,4 +43,3 @@ Install the commercial RTP-Agent Add-On to intercept and feed selective SIP + RT
 
 ![](http://i.imgur.com/uBmmDQn.png)
 ![](http://i.imgur.com/xz7yfKM.png)
-
