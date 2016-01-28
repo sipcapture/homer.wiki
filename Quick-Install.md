@@ -8,7 +8,7 @@ This document provides guidance, packages and details to get HOMER 5 installed
 * [Manual Installation](https://github.com/sipcapture/homer/wiki/Quick-Install#-manual-setup-from-source-advanced)
 * [Pre-Built Packages](https://github.com/sipcapture/homer/wiki/Quick-Install#-automated-installation-work-in-progress)
 * [Self-Built Packages](https://github.com/sipcapture/homer/wiki/Quick-Install#-build-custom-packages-advanced)
-* [Docker Image](https://github.com/sipcapture/homer/wiki/Quick-Install#-docker-images-experimental)
+* [Docker Image](https://github.com/sipcapture/homer/wiki/Docker-Install)
 
 <br/>
 
@@ -251,27 +251,6 @@ $ git submodule foreach git pull origin master
 ---------------------
 
 
-###  ![](http://i.imgur.com/UnrNUnZ.png) Docker Images _(experimental)_
-Status:
-
-* Beta Container - Testing Needed!
- 
-### Pull latest
-```
-docker pull qxip/homer-docker
-```
-
-### Run latest
-```
-docker run -tid --name homer5 -p 80:80 -p 9060:9060 qxip/homer-docker
-```
-
-### Local Build & Test
-```
-git clone https://github.com/QXIP/homer-docker; cd homer-docker
-docker build --tag="QXIP/homer-docker:local" ./
-docker run -t -i QXIP/homer-docker:local
-```
 
 ## Enjoy Homer5!
 
