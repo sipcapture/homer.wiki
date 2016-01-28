@@ -26,55 +26,15 @@ Most likely someone raised and solved the same issue before - Enter <b>HOMER'S F
 Please update your GIT client to the latest version (ie: 1.7.2.5) and try again
 
 ----
-* **My PHP has suhosin patch and I don't see any results in webhomer**
+* **I see search results, but when i click on a message it shows an empty window (: ) **
 
-By default, suhosin allows maximum 100 elements in GET requests; please increase this value up to 500 in /etc/php5/conf.d/suhosin.ini
-
-```
-suhosin.get.max_vars = 500
-```
-
-----
-* **I still cannot display any search results in webhomer!**
-
-Verify your PHP version is minimum 5.2 with JSON (json_decode/json_encode) functions. Use pear to install:
+Please upgrade Kamailio to 4.3+ and edit ```kamailio.cfg``` as follows :
 
 ```
-pear channel-update pear.php.net
-pear install pecl/json
-```
-
-----
-* **On searches I get "Timeout error" because of getSortKey()**
-
-You probably have plenty data with a too large partitioning step rotation and are using the '%' character in your searches. Wildcard usage causes MySQL to hit all records, impacting your performance. Try reducing the partition size/rotation time or avoid wildcard searches by default to resolves this.
-
-----
-* **On searches I get "Timeout error" but all data seems in place**
-
-Try disable warnings log in STDOUTPUT in php.ini by using error_reporting() or using the following command:
-```
- php_flag display_errors off
-```
-----
-* **On CentOS/RHEL I get many include errors in httpd logs and some webHomer calls produce server errors**
-
-Disable SELinux or set to Permissive mode
-
-----
-* **I see no results to my searches, and get several Undefined variable/property in error.log**
-
-The IP/FQDN in your nodes table do not match HOMER_HOST from configuration.php - verify and correct with proper IP/FQDN
-
-
-----
-* **When I try to display a Call Flow, I get PHP Fatal error:  Call to undefined function imagecreatetruecolor()**
-
-You need to install PHP-GD library for your system:
-
-```
-CentOS: # yum install php-gd
-Debian: # apt-get install php-gd
+#For old models. Not accurate insert time. System vs capture time.
+#$var(a) = $var(table) + "" + $timef(%Y%m%d);
+#for Kamailio >4.3 please uncomment this parameters:
+$var(a) = $var(table) + "%Y%m%d";
 ```
 
 ----
