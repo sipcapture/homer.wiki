@@ -1,7 +1,7 @@
-Homer 5.x
+[[Homer 5 Wiki|Home]]
 
-* [[Wiki Home|Home]] 
 * [[How-to Install|Quick-Install]]
+* [[How-to Install (Docker)|Docker-Install]]
 * [[Using Homer 5|Using-Homer-5]]
 * [[Using Homer API|Using-Homer-API]]
 * [[FAQ & Troubleshooting|FAQ]]
