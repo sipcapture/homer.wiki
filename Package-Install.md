@@ -5,8 +5,8 @@ This document provides guidance and details to get HOMER 5 installed using pre-b
 
 ![splitter](http://i.imgur.com/lytn4zn.png)
 ##### Choose your preferred installation method:
-* [Pre-Built Packages](https://github.com/sipcapture/homer/wiki/Quick-Install#-automated-installation-work-in-progress)
-* [Self-Built Packages](https://github.com/sipcapture/homer/wiki/Quick-Install#-build-custom-packages-advanced)
+* [Pre-Built Packages](https://github.com/sipcapture/homer/wiki/Package-Install#-automated-installation-work-in-progress)
+* [Self-Built Packages](https://github.com/sipcapture/homer/wiki/Package-Install#-build-custom-packages-advanced)
 
 <br/>
 
