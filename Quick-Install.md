@@ -6,117 +6,15 @@ This document provides guidance, packages and details to get HOMER 5 installed
 ![splitter](http://i.imgur.com/lytn4zn.png)
 ##### Choose your preferred installation method:
 * [Manual Installation](https://github.com/sipcapture/homer/wiki/Quick-Install#-manual-setup-from-source-advanced)
-* [Pre-Built Packages](https://github.com/sipcapture/homer/wiki/Quick-Install#-automated-installation-work-in-progress)
-* [Self-Built Packages](https://github.com/sipcapture/homer/wiki/Quick-Install#-build-custom-packages-advanced)
+* [Pre-Built Packages](https://github.com/sipcapture/homer/wiki/Package-Install#-automated-installation-work-in-progress)
+* [Self-Built Packages](https://github.com/sipcapture/homer/wiki/Package-Install#-build-custom-packages-advanced)
 * [Docker Image](https://github.com/sipcapture/homer/wiki/Docker-Install)
 
 <br/>
 
 > ##### If you use HOMER in production or for business, please kindly consider [supporting the project development and documentation with a donation](https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=donation%40sipcapture%2eorg&lc=US&item_name=SIPCAPTURE&no_note=0&currency_code=EUR&bn=PP%2dDonationsBF%3abtn_donateCC_LG%2egif%3aNonHostedGuest).
 
--------------------
 
-## ![](http://i.imgur.com/UnrNUnZ.png) Automated Installation _(work in progress)_
-Ready Packages are provided as DEB _(Debian7/8, Ubuntu)_ and RPM _(CentOS6/7, RHEL)_ 
-
-*NOTE: This RC is still a work in progress in terms of packaging, please report issues using the main HOMER project tracker. Packages expect a vanilla/clean system!*
-
-
-#### RPM: 
-###### CentOS 6/7, RHEL 6/7
-* Add our repository:
-
-   * /etc/yum.repos.d/sipcapture.repo
-<pre>
-#bintray-sipcapture-homer-yum - packages by  from Bintray
-[bintray-sipcapture-homer-yum]
-name=bintray--sipcapture-homer-yum
-baseurl=http://dl.bintray.com/sipcapture/homer-yum/$releasever/$basearch
-gpgcheck=0
-enabled=1
-</pre>
-
------------------
-
-Install Kamailio v.4.3.x repo:
-<pre>
-curl http://download.opensuse.org/repositories/home:/kamailio:/v4.3.x-rpms/CentOS_&lt;YOUR_CENTOS_VERSION&gt;/home:kamailio:v4.3.x-rpms.repo -o /etc/yum.repos.d/kamailio.repo
-
-</pre>
-Enable EPEL + MySQL Community:
-<pre>
-sudo yum install -y epel-release https://dev.mysql.com/get/mysql57-community-release-el&lt;YOUR_CENTOS_VERSION&gt;-7.noarch.rpm</pre>
-</pre>
-Choose your flavour: <br><br>
-  * HOMER + nginx: <pre>sudo yum install -y homer-nginx</pre>
-  * HOMER + httpd: <pre>sudo yum install -y homer-httpd</pre>
-
-------------------
-
-#### DEB: 
-###### Debian 7/8, Ubuntu Server 14.04
-<pre>
-{coming soon!}
-</pre>
-
-
-
-<img src="http://i.imgur.com/w0BpOpM.png?1"/> If package installation succeeded, _you're done_! <br/>
-* Skip directly to [Using Homer 5](https://github.com/sipcapture/homer/wiki/Using-Homer-5)
-
-<br/>
-
-## ![](http://i.imgur.com/UnrNUnZ.png) Build Custom Packages _(advanced)_
-
-If needed, HOMER packages can be manually built for each supported platform as follows:
-##### RPM Build
-```
-sudo yum install -y git epel-release @Development
-cd /usr/local/src/
-sudo git clone https://github.com/sipcapture/homer.git
-sudo chown $USER:$GROUP -R homer
-cd homer
-git submodule init
-git submodule update --init --recursive
-git submodule foreach git pull origin master
-autoreconf -if
-mkdir -p build
-cd build
-../configure --enable-rpm
-make setup.sh
-export PATH=/usr/local/bin:/usr/local/sbin:/bin:/sbin:/usr/bin:/usr/sbin:/root/bin
-sudo ./setup.sh
-```
-###### CentOS 7
-```
-make centos-7-x86_64.homer.rpm
-```
-###### CentOS 6
-```
-make centos-6-x86_64.homer.rpm
-```
--------------
-##### DEB Build
-```
-sudo apt-get install git build-essential autoconf -y
-cd /usr/src/
-git clone https://github.com/sipcapture/homer.git
-cd homer
-git submodule init
-git submodule update --init --recursive
-git submodule foreach git pull origin master
-autoreconf -if
-mkdir -p build
-cd build
-../configure --enable-deb
-make setup.sh
-export PATH=/usr/local/bin:/usr/local/sbin:/bin:/sbin:/usr/bin:/usr/sbin:/root/bin
-sudo ./setup.sh
-```
-###### Debian 8 (Jessie)
-```
-make debian-jessie-x86_64.homer.deb
-```
 -------------
 
 ###  ![](http://i.imgur.com/UnrNUnZ.png) Manual Setup from Source _(advanced)_
