@@ -1,18 +1,16 @@
 ![Logo](http://sipcapture.org/data/images/sipcapture_header.png)
 
+[![Build Status](https://travis-ci.org/QXIP/homer-docker.svg?branch=master)](https://travis-ci.org/QXIP/homer-docker)
+
 # __HOMER 5__ Docker 
-This document provides instructions to run a HOMER 5 container using Docker
+This document provides instructions to run a complete HOMER 5 container using Docker:
 
 * debian/jessie (base image)
 * Kamailio4.x:9060 (sipcapture module)
 * Apache2/PHP5:80 (homer ui/api)
 * MySQL5.6/InnoDB:3306 (homer db/data)
 
-Status: 
 
-* [![Build Status](https://travis-ci.org/QXIP/homer-docker.svg?branch=master)](https://travis-ci.org/QXIP/homer-docker)
-
-* Initial working prototype - Testing Needed!
  
 ### Pull latest
 ```
