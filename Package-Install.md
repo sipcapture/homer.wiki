@@ -1,7 +1,7 @@
 ![Logo](http://sipcapture.org/data/images/sipcapture_header.png)
 
 # __HOMER 5__ 
-This document provides guidance, packages and details to get HOMER 5 installed
+This document provides guidance and details to get HOMER 5 installed using pre-built packages
 
 <br/>
 
