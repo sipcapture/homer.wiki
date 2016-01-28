@@ -3,7 +3,8 @@
 [![Build Status](https://travis-ci.org/QXIP/homer-docker.svg?branch=master)](https://travis-ci.org/QXIP/homer-docker)
 
 # __HOMER 5__ Docker 
-This document provides instructions to run a complete HOMER 5 container using Docker:
+This document provides instructions to run a complete HOMER 5 container using Docker
+![splitter](http://i.imgur.com/lytn4zn.png)
 
 * debian/jessie (base image)
 * Kamailio4.x:9060 (sipcapture module)
