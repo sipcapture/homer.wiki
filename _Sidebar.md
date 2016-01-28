@@ -2,6 +2,7 @@
 
 * [[How-to Install|Quick-Install]]
 * [[How-to Install (Docker)|Docker-Install]]
+* [[How-to Install (Packages)|Package-Install]]
 * [[Using Homer 5|Using-Homer-5]]
 * [[Using Homer API|Using-Homer-API]]
 * [[FAQ & Troubleshooting|FAQ]]
