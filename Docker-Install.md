@@ -1,9 +1,9 @@
-![homer](http://i.imgur.com/ViXcGAD.png)
+![Logo](http://sipcapture.org/data/images/sipcapture_header.png)
 
-# HOMER 5 Docker
-http://sipcapture.org
+# __HOMER 5__ Docker 
+This document provides guidance, packages and details to get HOMER 5 installed using Docker
 
-A simple recipe to bring up a quick, self-contained Homer5 instance:
+Homer-Docker delivers simple recipe to bring up a quick, self-contained Homer 5 instance:
 
 * debian/jessie (base image)
 * Kamailio4.x:9060 (sipcapture module)
