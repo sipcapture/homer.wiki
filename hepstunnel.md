@@ -11,7 +11,7 @@ In this example we will setup a local **stunnel** instance for plain HEP agents 
 
 # Server Side (Homer)
 
-### Create a certificate:
+### Using a self-signed certificate:
 <pre>
 cd /etc/stunnel
 openssl req -x509 -nodes -days 365 -newkey rsa:1024 -keyout stunnel.pem -out stunnel.pem
@@ -34,6 +34,36 @@ connect = 127.0.0.1:9060
 
 * start ```stunnel```
 
+-------------------
+
+### Using letsencrypt certificate:
+
+Obtain a valid certificate using the [Letsencrypt.org](https://letsencrypt.org/howitworks/) procedure for your domain (ie: example.com)
+
+On completion your certificates should be saved in path:
+<pre>
+/etc/letsencrypt/live/example.com/
+</pre>
+
+##### Edit ```stunnel.conf``` with the following lines:
+<pre>
+cert=/etc/letsencrypt/live/example.com/fullchain.pem
+key=/etc/letsencrypt/live/example.com/privkey.pem
+setuid = stunnel4
+setgid = stunnel4
+pid = /tmp/stunnel.pid
+debug = 7
+output = stunnel.log
+[hep_server]
+client = no
+accept = 9061
+; address of your Kamailio/OpenSIPS HEP Socket
+connect = 127.0.0.1:9060
+</pre>
+
+* start ```stunnel```
+
+-------------------
 
 # Client Side (HEP Proxy)
 
