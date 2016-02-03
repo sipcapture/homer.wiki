@@ -24,7 +24,7 @@ This document provides guidance, packages and details to get HOMER 5 installed
 ##### ![](http://i.imgur.com/utpYKik.png) GIT Setup
 All projects required to build HOMER can be downloaded as submodules from our master repository
 ```
-$ git homer5 https://github.com/sipcapture/homer.git
+$ git clone https://github.com/sipcapture/homer.git
 $ cd homer
 $ git submodule init
 $ git submodule update --init --recursive
