@@ -8,7 +8,7 @@
 * [[FAQ & Troubleshooting|FAQ]]
 
 Agent Examples:
-  * [[CaptAgent|Examples:-Captagent4]]
+  * [[CaptAgent 4|Examples:-Captagent4]]
   * [[Kamailio|Examples:-Kamailio]]
   * [[OpenSIPS|Examples:-OpenSIPS]]
   * [[FreeSwitch|Examples:-FreeSwitch]]
