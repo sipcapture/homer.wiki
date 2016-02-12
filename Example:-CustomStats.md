@@ -5,6 +5,7 @@
 ## Custom JSON-HEP Stats
 **HOMER 5** implements a basic HTTP Push API powered by [Kamailio](http://kamailio.org/) and the [xhttp](http://kamailio.org/docs/modules/devel/modules/xhttp.html) and [jansson](http://kamailio.org/docs/modules/devel/modules/jansson.html) modules. The new API supports parsing and indexing external custom data sources _(in form of JSON objects)_ received via HTTP socket and using user customizable structures as illustrated in this example featuring RTP statistics produced by [rtpsniff-json](https://github.com/lmangani/rtpsniff) and [statstrmr](https://github.com/lmangani/statstrmr)
 
+<img src="http://i.imgur.com/IAEDU3M.png" width=600>
 
 #### Example JSON Report
 
