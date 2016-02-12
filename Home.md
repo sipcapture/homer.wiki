@@ -16,4 +16,4 @@ Use the right menu to browse our help topics, examples and guides to learn how t
 | [Get Homer](https://github.com/sipcapture/homer/wiki/Quick-Install) | [Get CaptAgent](https://github.com/sipcapture/captagent) | [Discover HEP](https://github.com/sipcapture/hep) |
 
 
-<img src="http://i.imgur.com/rbrh2eA.png" />
+<img src="http://i.imgur.com/rbrh2eA.png" width="600" />
