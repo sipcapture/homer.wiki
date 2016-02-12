@@ -112,7 +112,7 @@ event_route[xhttp:request] {
 	                    { "value": "lost_perc", "desc": "lost_perc" },
 	                    { "value": "late", "desc": "late" },
 	                    { "value": "streams", "desc": "streams" },
-	                    { "value": "out-of-seq", "desc": "out-of-seq" },
+	                    { "value": "out_of_seq", "desc": "out-of-seq" },
 	                    { "value": "late_perc", "desc": "late_perc" },
 	                    { "value": "lost", "desc": "lost" },
 	                    { "value": "packets", "desc": "packets" },
