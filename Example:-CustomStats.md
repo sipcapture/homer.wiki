@@ -8,16 +8,16 @@
 
 #### Example JSON Report
 
-The first thing is to analyze and define a delivery format identified by a "type" field - the order of fields doesn't matter as the document will get parsed, but remember only string and int types are supported. 
+The first thing is to analyze *(or define)* our delivery JSON format identified by a *"type"* field - the order of fields doesn't matter as the document will get parsed, but remember only string and int types are supported. 
 
-Let's look at our JSON object:
+Let's look at a sample JSON object from our set:
 <pre>
 { "timestamp": 1455196990, "interval": 10, "streams": 2, "packets": 1000, "lost": 0, "late": 0, "lost_perc": 0.000000, "late_perc": 0.000000,"out_of_seq": 0, "delay_min": 41580, "delay_max": 19970578, <b>"type": "rtp_stat"</b> }
 </pre>
 
 #### Example Configuration
 
-Next we will extend the HOMER/Kamailio configuration to spawn an xHTTP API configured to handle our *type-specific* JSON object and use it to generate new statistics:
+Knowing the fields and formats to target, we will extend the HOMER/Kamailio configuration to spawn an xHTTP API configured to handle our *type-specific* JSON object and use it to generate new statistics:
 ```
 
 #!substdef "!HOMER_STATS_SERVER!tcp:MY_IP_ADDR:8888!g"
