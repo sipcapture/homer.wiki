@@ -124,4 +124,10 @@ event_route[xhttp:request] {
         }
 </pre>
 
-<img src="https://i.imgur.com/cKuPS1x.gif" width=600>
+Once the datasource is configured, the new set will become available in connected widgets:
+
+<img src="http://i.imgur.com/8xsBXWc.png" width=500>
+
+And voila'! Your personalized chart using custom data is now ready!
+
+<img src="http://i.imgur.com/IAEDU3M.png" width=600>
