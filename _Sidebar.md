@@ -24,7 +24,7 @@ Agent Examples (LOGS):
 Other Examples:
   * [[Kamailio-webRTC|Examples:-Kamailio-webrtc]]
   * [[Cloudshark Export|Examples:-Cloudshark]]
-  * [[Custom Stats|Example:-CustomStats]]
+  * [[Custom JSON Stats|Example:-CustomStats]]
 
 Extra Resources:
    * [[Reading Material & Links|Reading-Material]]
