@@ -58,9 +58,7 @@ event_route[xhttp:request] {
                                   jansson_get("$(avp(x)[$var(i)])", $var(json), "$var(d)");
                                   $var(n) = $(var(d){s.int});
                                   if($sht(d=>generic::$(avp(x)[$var(i)])) == $null) $sht(d=>generic::$(avp(x)[$var(i)])) = $var(n);
-                                  else $sht(d=>generic::$(avp(x)[$var(i)])) = ($sht(d=>generic::$(avp(x)[$var(i)])) + $var(n))/2;
-                                  #xlog("L_WARN", "DDDD: generic::$(avp(x)[$var(i)]) = $sht(d=>generic::$(avp(x)[$var(i)])) = $var(n)");
-
+                                  else $sht(d=>generic::$(avp(x)[$var(i)])) = ($sht(d=>generic::$(avp(x)[$var(i)])) + $var(n))/2;                                  
                                   $var(i) = $var(i) + 1;
                          }
           }
