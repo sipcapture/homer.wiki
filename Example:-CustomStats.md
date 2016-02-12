@@ -6,12 +6,17 @@ The new API supports parsing and indexing external custom data sources _(in form
 
 
 #### Example JSON Report
+
+The first thing is to analyze and define a delivery format identified by a "type" field - the order of fields doesn't matter as the document will get parsed, but remember only string and int types are supported. 
+
+Let's look at our JSON object:
 <pre>
 { "timestamp": 1455196990, "interval": 10, "streams": 2, "packets": 1000, "lost": 0, "late": 0, "lost_perc": 0.000000, "late_perc": 0.000000,"out_of_seq": 0, "delay_min": 41580, "delay_max": 19970578, <b>"type": "rtp_stat"</b> }
 </pre>
 
 #### Example Configuration
 
+Next we will extend the HOMER/Kamailio configuration to spawn an xHTTP API configured to handle our *type-specific* JSON object and use it to generate new statistics:
 ```
 
 #!substdef "!HOMER_STATS_SERVER!tcp:MY_IP_ADDR:8888!g"
@@ -81,7 +86,14 @@ event_route[xhttp:request] {
 }
 ```
 
+### Ship your data!
+
+We're ready to start sending some data! In this example we are using RTP statistics produced by [rtpsniff-json](https://github.com/lmangani/rtpsniff) and sent to HOMER API using [statstrmr](https://github.com/lmangani/statstrmr) to produce general RTP usage reports on large ranges.
+
 ### Example Datasource _(sipcapture charts)_
+
+In order for the data to be consumed, we need to make the widgets aware of it - this is achieved by extending the ```datasource.js``` file located inside the ui/widgets folder. An example follows:
+
 <pre>
 {
             "name": "Generic",
