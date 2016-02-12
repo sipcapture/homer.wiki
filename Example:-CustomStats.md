@@ -18,7 +18,7 @@ Let's look at a sample JSON object from our set:
 
 #### Example Configuration
 
-Knowing the fields and formats to target, we will extend the *HOMER/Kamailio* configuration to spawn an *xHTTP* socket for our API configured to handle our *type-specific* JSON object and use it to generate new statistics:
+Knowing the fields and formats to target, we will extend the *HOMER/Kamailio* configuration to spawn an *xHTTP* socket for our API configured to handle our *type-specific* JSON object and use it to generate new statistics using a fantastic contraption:
 ```
 
 #!substdef "!HOMER_STATS_SERVER!tcp:MY_IP_ADDR:8888!g"
