@@ -1,4 +1,9 @@
-## HOMER JSON-HEP Stats
+# __HOMER 5__ 
+This document provides guidance, packages and details to get HOMER 5 installed
+
+![splitter](http://i.imgur.com/lytn4zn.png)
+
+## Custom JSON-HEP Stats
 
 **HOMER 5** implements a basic HTTP Push API powered by [Kamailio](http://kamailio.org/) and the [xhttp](http://kamailio.org/docs/modules/devel/modules/xhttp.html) and [jansson](http://kamailio.org/docs/modules/devel/modules/jansson.html) modules.
 
