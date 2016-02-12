@@ -1,21 +1,37 @@
-
-
-## Kamailio HEP-Stats Example
+## Kamailio HOMER JSON-Stats Example
 ```
+
+#!substdef "!HOMER_STATS_SERVER!tcp:MY_IP_ADDR:8888!g"
+
+listen=HOMER_STATS_SERVER
+....
+loadmodule "xhttp.so"
+loadmodule "jansson.so"
+loadmodule "avpops.so"
+...
+modparam("htable", "htable", "d=>size=8;autoexpire=400")
+modparam("xhttp", "url_match", "^/api/v1/stat")
+
+...
+
+route[CHECK_STATS] {
+....
+
+ #Generic stats
+    sht_iterator_start("i1", "d");
+    while(sht_iterator_next("i1")) {
+                $var(key) = $(shtitkey(i1){s.select,2,:});
+                sql_query("cb", "INSERT INTO stats_generic (from_date, to_date, type, total) VALUES($var(f_date), $var(t_date), '$var(key)', $shtitval(i1)) ON DUPLICATE KEY UPDATE total=(total+$shtitval(i1))/2");
+    }
+    sht_iterator_end("i1");
+    sht_rm_name_re("d=>.*");
+...
+}
+
+
 event_route[xhttp:request] {
         set_reply_close();
         set_reply_no_connect();
-
-        $(avp(x)[0]) = 'interval';
-        $(avp(x)[1]) = 'streams';
-        $(avp(x)[3]) = 'packets';
-        $(avp(x)[4]) = 'lost';
-        $(avp(x)[5]) = 'late';
-        $(avp(x)[6]) = 'lost_perc';
-        $(avp(x)[7]) = 'late_perc';
-        $(avp(x)[8]) = 'out_of_seq';
-        $(avp(x)[9]) = 'delay_min';
-        $(avp(x)[10]) = 'delay_max';
 
         #{ "timestamp": 1455196990, "interval": 10, "streams": 2, "packets": 1000, "lost": 0, "late": 0, "lost_perc": 0.000000, "late_perc": 0.000000,
         #"out_of_seq": 0, "delay_min": 41580, "delay_max": 19970578, "type": "rtp_stat" }
@@ -27,8 +43,17 @@ event_route[xhttp:request] {
                 xlog("L_WARN","Type is $var(n)");
                 if($var(n) == "rtp_stat") {
                          $var(i) = 0;
+                         $(avp(x)[0]) = 'interval';
+                         $(avp(x)[1]) = 'streams';
+                         $(avp(x)[3]) = 'packets';
+                         $(avp(x)[4]) = 'lost';
+                         $(avp(x)[5]) = 'late';
+                         $(avp(x)[6]) = 'lost_perc';
+                         $(avp(x)[7]) = 'late_perc';
+                         $(avp(x)[8]) = 'out_of_seq';
+                         $(avp(x)[9]) = 'delay_min';
+                         $(avp(x)[10]) = 'delay_max';
                          while(is_avp_set("$(avp(x)[$var(i)])")) {
-
                                   xlog("L_INFO", "Array value [$var(i)]: $(avp(x)[$var(i)])\n");
                                   jansson_get("$(avp(x)[$var(i)])", $var(json), "$var(d)");
                                   $var(n) = $(var(d){s.int});
