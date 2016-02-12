@@ -37,7 +37,7 @@ event_route[xhttp:request] {
         #"out_of_seq": 0, "delay_min": 41580, "delay_max": 19970578, "type": "rtp_stat" }
         xlog("L_WARN", "HTTP request received on $Rp, $hu\n");
         if($hu =~ "/api/v1/stats/push") {
-                xlog("L_WARN", "HTTP body: $rb\n");
+                #Json is our body
                 $var(json) = $rb;
                 jansson_get("type", $var(json), "$var(n)");
                 xlog("L_WARN","Type is $var(n)");
@@ -62,10 +62,8 @@ event_route[xhttp:request] {
                                   $var(i) = $var(i) + 1;
                          }
           }
-
-
-                xhttp_reply("200", "Ok", "done", "");
-                exit;
+          xhttp_reply("200", "Ok", "done", "");
+          exit;
         }
 
         xhttp_reply("403", "Forbidden", "", "");
