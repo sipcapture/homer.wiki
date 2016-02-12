@@ -1,4 +1,16 @@
-## Kamailio HOMER JSON-Stats Example
+## HOMER JSON-HEP Stats
+
+**HOMER 5** features a new HTTP Push API powered by [Kamailio](http://kamailio.org/) and the [xhttp](http://kamailio.org/docs/modules/devel/modules/xhttp.html) and [jansson](http://kamailio.org/docs/modules/devel/modules/jansson.html) modules.
+
+The new API supports parsing and indexing external custom data sources _(in form of JSON objects)_ received via HTTP socket and using user customizable structures as illustrated in this example featuring RTP statistics produced by [rtpsniff-json](https://github.com/lmangani/rtpsniff) and [statstrmr](https://github.com/lmangani/statsstrmr)
+
+
+#### Example JSON Report
+<pre>
+{ "timestamp": 1455196990, "interval": 10, "streams": 2, "packets": 1000, "lost": 0, "late": 0, "lost_perc": 0.000000, "late_perc": 0.000000,"out_of_seq": 0, "delay_min": 41580, "delay_max": 19970578, <b>"type": "rtp_stat"</b> }
+</pre>
+
+#### Example Configuration
 ```
 
 #!substdef "!HOMER_STATS_SERVER!tcp:MY_IP_ADDR:8888!g"
@@ -32,9 +44,6 @@ route[CHECK_STATS] {
 event_route[xhttp:request] {
         set_reply_close();
         set_reply_no_connect();
-
-        #{ "timestamp": 1455196990, "interval": 10, "streams": 2, "packets": 1000, "lost": 0, "late": 0, "lost_perc": 0.000000, "late_perc": 0.000000,
-        #"out_of_seq": 0, "delay_min": 41580, "delay_max": 19970578, "type": "rtp_stat" }
         xlog("L_WARN", "HTTP request received on $Rp, $hu\n");
         if($hu =~ "/api/v1/stats/push") {
                 #Json is our body
@@ -70,3 +79,5 @@ event_route[xhttp:request] {
         exit;
 }
 ```
+
+<img src="https://i.imgur.com/cKuPS1x.gif" width=600>
