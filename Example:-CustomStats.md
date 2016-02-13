@@ -9,9 +9,9 @@
 
 #### Example JSON Report
 
-The first thing is to analyze *(or define)* our delivery JSON format identified by a *"type"* field - the order of fields doesn't matter as the document will get parsed, but remember only string and int types are supported _(doubles are int*100)_. 
+The first thing is to analyze *(or define)* our delivery JSON format - in this example we will use [rtp statistics](https://github.com/sipcapture/homer/wiki/Example:-CustomStats#ship-your-data). The objects are identified by a *"type"* field - the order of inner fields doesn't matter as the document will get parsed, but remember only string and int types are supported _(ie: use doubles as int*100)_. 
 
-Let's look at a sample JSON object from our set:
+Let's look at a sample "rtp_stat" type JSON object from our set:
 <pre>
 { "timestamp": 1455196990, "interval": 10, "streams": 2, "packets": 1000, "lost": 0, "late": 0, "lost_perc": 0, "late_perc": 0,"out_of_seq": 0, "delay_min": 41580, "delay_max": 19970578, <b>"type": "rtp_stat"</b> }
 </pre>
@@ -172,4 +172,3 @@ npm start
 <img src="http://i.imgur.com/IAEDU3M.png" width=600>
 
 And voila'! Your personalized chart using custom data is now ready!
-
