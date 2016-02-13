@@ -22,9 +22,9 @@ Agent Examples (LOGS):
   * [[HEPipe|Examples:-hepipe]]
 
 Other Examples:
+  * [[Custom JSON Stats|Example:-CustomStats]]
   * [[Kamailio-webRTC|Examples:-Kamailio-webrtc]]
   * [[Cloudshark Export|Examples:-Cloudshark]]
-  * [[Custom JSON Stats|Example:-CustomStats]]
 
 Extra Resources:
    * [[Reading Material & Links|Reading-Material]]
