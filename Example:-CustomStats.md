@@ -9,7 +9,7 @@
 
 #### Example JSON Report
 
-The first thing is to analyze *(or define)* our delivery JSON format identified by a *"type"* field - the order of fields doesn't matter as the document will get parsed, but remember only string and int types are supported (doubles are int*100). 
+The first thing is to analyze *(or define)* our delivery JSON format identified by a *"type"* field - the order of fields doesn't matter as the document will get parsed, but remember only string and int types are supported _(doubles are int*100)_. 
 
 Let's look at a sample JSON object from our set:
 <pre>
