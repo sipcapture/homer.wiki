@@ -144,6 +144,29 @@ Once the datasource is configured, the new set will become available in connecte
 
 We're ready to start sending some data! In this example we are using RTP statistics produced by [rtpsniff-json](https://github.com/lmangani/rtpsniff) and sent to HOMER API using [statstrmr](https://github.com/lmangani/statstrmr) to produce general RTP usage reports on large ranges.
 
+###### rtpsniff (example)
+```
+make MOD_OUT=out_json
+./bin/rtpsniff eth0 100 'udp and portrange 10000-30000' | tee /var/log/rtpstat.log
+```
+###### statstrmr (example)
+```
+var config = {
+        API_SERVER: 'http://127.0.0.1',
+        API_PATH: '/api/v1/stats/push',
+        LOGS: [
+                {
+                  tag : 'rtp_stat',
+                  host : 'rtp-probe-01',
+                  pattern: 'rtp_stat', // report type
+                  path : '/var/log/rtpstat.log' // logfile path (rotate!)
+                }
+              ]
+};
+```
+```
+npm start
+```
 
 
 <img src="http://i.imgur.com/IAEDU3M.png" width=600>
