@@ -152,7 +152,7 @@ make MOD_OUT=out_json
 ###### statstrmr (example)
 ```
 var config = {
-        API_SERVER: 'http://127.0.0.1',
+        API_SERVER: 'http://127.0.0.1:8888',
         API_PATH: '/api/v1/stats/push',
         LOGS: [
                 {
