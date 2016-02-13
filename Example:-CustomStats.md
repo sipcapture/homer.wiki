@@ -145,6 +145,8 @@ Once the datasource is configured, the new set will become available in connecte
 We're ready to start sending some data! In this example we are using RTP statistics produced by [rtpsniff-json](https://github.com/lmangani/rtpsniff) and sent to HOMER API using [statstrmr](https://github.com/lmangani/statstrmr) to produce general RTP usage reports on large ranges.
 
 
-And voila'! Your personalized chart using custom data is now ready!
 
 <img src="http://i.imgur.com/IAEDU3M.png" width=600>
+
+And voila'! Your personalized chart using custom data is now ready!
+
