@@ -149,6 +149,19 @@ We're ready to start sending some data! In this example we are using RTP statist
 make MOD_OUT=out_json
 ./bin/rtpsniff eth0 100 'udp and portrange 10000-30000' | tee /var/log/rtpstat.log
 ```
+
+To avoid the logs filling up your disk, add them to your ```logrotate.conf``` settings:
+```
+/var/log/rtpstat.log {
+    missingok
+    copytruncate
+    daily
+    rotate 1
+    compress
+}
+
+```
+
 ###### statstrmr (example)
 ```
 var config = {
