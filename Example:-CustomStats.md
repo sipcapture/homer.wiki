@@ -9,11 +9,11 @@
 
 #### Example JSON Report
 
-The first thing is to analyze *(or define)* our delivery JSON format identified by a *"type"* field - the order of fields doesn't matter as the document will get parsed, but remember only string and int types are supported. 
+The first thing is to analyze *(or define)* our delivery JSON format identified by a *"type"* field - the order of fields doesn't matter as the document will get parsed, but remember only string and int types are supported (doubles are int*100). 
 
 Let's look at a sample JSON object from our set:
 <pre>
-{ "timestamp": 1455196990, "interval": 10, "streams": 2, "packets": 1000, "lost": 0, "late": 0, "lost_perc": 0.000000, "late_perc": 0.000000,"out_of_seq": 0, "delay_min": 41580, "delay_max": 19970578, <b>"type": "rtp_stat"</b> }
+{ "timestamp": 1455196990, "interval": 10, "streams": 2, "packets": 1000, "lost": 0, "late": 0, "lost_perc": 0, "late_perc": 0,"out_of_seq": 0, "delay_min": 41580, "delay_max": 19970578, <b>"type": "rtp_stat"</b> }
 </pre>
 
 #### Example Configuration
