@@ -16,9 +16,9 @@ Let's look at a sample JSON object from our set:
 { "timestamp": 1455196990, "interval": 10, "streams": 2, "packets": 1000, "lost": 0, "late": 0, "lost_perc": 0, "late_perc": 0,"out_of_seq": 0, "delay_min": 41580, "delay_max": 19970578, <b>"type": "rtp_stat"</b> }
 </pre>
 
-#### Example Configuration
+#### Kamailio Configuration
 
-Knowing the fields and formats to target, we will extend the *HOMER/Kamailio* configuration to spawn an *xHTTP* socket for our API configured to handle our *type-specific* JSON object and use it to generate new statistics using a fantastic contraption:
+Knowing the fields and formats to target, we will extend the *HOMER/Kamailio* configuration to spawn an *xHTTP* socket for our API configured to handle our *type-specific* JSON object and use it to generate new statistics using a fantastic Kamailio contraption - Here's an Example:
 ```
 
 #!substdef "!HOMER_STATS_SERVER!tcp:MY_IP_ADDR:8888!g"
@@ -88,9 +88,7 @@ event_route[xhttp:request] {
 }
 ```
 
-### Ship your data!
 
-We're ready to start sending some data! In this example we are using RTP statistics produced by [rtpsniff-json](https://github.com/lmangani/rtpsniff) and sent to HOMER API using [statstrmr](https://github.com/lmangani/statstrmr) to produce general RTP usage reports on large ranges.
 
 ### Example Datasource _(sipcapture charts)_
 
@@ -141,6 +139,11 @@ In order for the data to be consumed, we need to make the widgets aware of it - 
 Once the datasource is configured, the new set will become available in connected widgets:
 
 <img src="http://i.imgur.com/8xsBXWc.png" width=500>
+
+### Ship your data!
+
+We're ready to start sending some data! In this example we are using RTP statistics produced by [rtpsniff-json](https://github.com/lmangani/rtpsniff) and sent to HOMER API using [statstrmr](https://github.com/lmangani/statstrmr) to produce general RTP usage reports on large ranges.
+
 
 And voila'! Your personalized chart using custom data is now ready!
 
