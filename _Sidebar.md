@@ -20,6 +20,7 @@ Agent Examples:
   * [[Asterisk|Examples:-Asterisk]]
   * [[ACME SBC|Examples:-ACME-Packet]]
   * [[nProbe|Examples:-nProbe]]
+  * [[sngrep|Examples:-sipgrep]]
   * [[sngrep|Examples:-sngrep]]
 
 Agent Examples (LOGS):
