@@ -1,4 +1,4 @@
-<img src="http://i.imgur.com/Zd6tCxNh.png" width=500>
+
 
 
 
@@ -9,11 +9,11 @@ Use the right menu to browse our help topics, examples and guides to learn how t
 <img src="http://i.imgur.com/giIprmp.png" width="600" />
 <br>
 
+
 #### SIPCAPTURE Projects
 
 | HOMER                       | CAPTAGENT                           | HEP                |
 |-----------------------------|-------------------------------------|--------------------|
 | <img src="http://i.imgur.com/elTbfwz.png" width="150"> | <img src="http://i.imgur.com/EtvZgun.png" width="150"> | <img src="http://i.imgur.com/FfI28Qv.png" width="150"> |
 | [Get Homer](https://github.com/sipcapture/homer/wiki/Quick-Install) | [Get CaptAgent](https://github.com/sipcapture/captagent) | [Discover HEP](https://github.com/sipcapture/hep) |
-
 
