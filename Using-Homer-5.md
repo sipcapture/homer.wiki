@@ -86,7 +86,7 @@ Homer internal widgets currently support the following charting libraries:
 
 The _"SIPCAPTURE"_ plugin is responsible for interfacing with Homer's internal API driven by an integrated Wizard to assist users configuring the available options and parameters for each combination easily leveraging a centralized datasource mapper:
 
-<img src="http://i.imgur.com/nylLtUk.png" />
+<img src="http://i.imgur.com/nylLtUk.png" width=600 />
 
 
 ## Alarms
