@@ -75,7 +75,7 @@ Selecting an individual **Call-ID** from the results will open the Session detai
 
 
 ## Visualizers
-Homer features a growing number of "widgets" performing different functionality and feeding internal or external data sources. Widgets are indipendently configurable and support several charting libraries up to the user/developer preferences, tuned to the beat of the central Range Selector and automatically reacting to changes.
+Homer features a growing number of "widgets" performing different functionality and feeding internal or external data sources. Widgets are independently configurable and support several charting libraries up to the user/developer preferences, tuned to the beat of the central Range Selector and automatically reacting to changes.
 
 Homer internal widgets currently support the following charting libraries:
 * Highcharts _(beautifully slow)_
@@ -84,6 +84,10 @@ Homer internal widgets currently support the following charting libraries:
 
 <img src="https://i.imgur.com/cKuPS1x.gif" width=600>
 
+The _"SIPCAPTURE"_ plugin is responsible for interfacing with Homer's internal API driven by an integrated Wizard to assist users configuring the available options and parameters for each combination easily leveraging a centralized datasource mapper:
+
+<img src="http://i.imgur.com/nylLtUk.png" />
+
 
 ## Alarms
 Homer can be programmed to detect, identify, store and trigger action on events directly from the kamailio/opensips capture plan, and allows users to easily investigate attacks, scans and other abuse conditions as well as attaching and triggering specific actions to them _(ie: send an email, trap, etc)_
@@ -91,4 +95,3 @@ Homer can be programmed to detect, identify, store and trigger action on events 
 <img src="http://i.imgur.com/orH5Nya.gif" width=600>
 
 ## To be continued....
-
