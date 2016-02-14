@@ -1,6 +1,7 @@
-![Logo](http://sipcapture.org/data/images/sipcapture_header.png)
 
-# __HOMER 5__ 
+<img src="http://i.imgur.com/Zd6tCxNh.png">
+
+# __HOMER 5__ Setup
 This document provides guidance, packages and details to get HOMER 5 installed
 
 ![splitter](http://i.imgur.com/lytn4zn.png)
