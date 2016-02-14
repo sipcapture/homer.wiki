@@ -6,7 +6,7 @@
 Use the right menu to browse our help topics, examples and guides to learn how to [setup HOMER](https://github.com/sipcapture/homer/wiki/Quick-Install), configure [capture agents](https://github.com/sipcapture/homer/wiki/Examples%3A-Captagent4) with secure [encryption](https://github.com/sipcapture/homer/wiki/hepstunnel), ship [custom logs](https://github.com/sipcapture/homer/wiki/Examples%3A-hepipe.js), custom [statistics](https://github.com/sipcapture/homer/wiki/Example%3A-CustomStats) and more!
 
 <br>
-<img src="http://i.imgur.com/giIprmp.png" width="600" />
+<img src="http://i.imgur.com/giIprmp.png" />
 <br>
 
 
