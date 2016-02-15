@@ -14,6 +14,6 @@ open Web UI and go to the Admin section:
 please add your mysql nodes into Admin nodes. Be sure that your password is correct:
 
 
-and now during search your can select multiple nodes for search.
+and now during search your can select multiple nodes.
 
 
