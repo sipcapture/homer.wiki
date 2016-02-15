@@ -21,5 +21,8 @@ define('SINGLE_NODE', 0);
 
 Next, using the **Admin Panel** of your HOMER-UI add your mysql nodes into the database. Doublecheck your details and make sure your IPs and authentication credentials being correct.
 
+![](http://i.imgur.com/WvQdba0.png)
+_Doublecheck your details and authentication credentials being correct!_
+
 Once completed, you will be able to perform searches across different nodes via the dedicated selector.
 
