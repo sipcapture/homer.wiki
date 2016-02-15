@@ -24,5 +24,7 @@ Next, using the **Admin Panel** of your HOMER-UI add your mysql nodes into the d
 ![](http://i.imgur.com/WvQdba0.png)
 _Doublecheck your details and authentication credentials being correct!_
 
-Once completed, you will be able to perform searches across different nodes via the dedicated selector.
+You will be able to perform searches across different nodes via the dedicated selector:
+
+![](http://i.imgur.com/HgRCUWR.png)
 
