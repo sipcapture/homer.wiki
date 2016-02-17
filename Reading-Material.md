@@ -1,7 +1,7 @@
 [![HOMER](https://camo.githubusercontent.com/c287bf83f8d5969635b5bed047a3e70854bc1840/687474703a2f2f736970636170747572652e6f72672f646174612f696d616765732f736970636170747572655f6865616465722e706e67)](http://sipcapture.org)
 
 ##### PRESENTATIONS:
-
+*[Fosdem 2016 - VoIP Troubleshooting with Sipcapture Tools](https://fosdem.org/2016/schedule/event/sipcapture/attachments/slides/907/export/events/attachments/sipcapture/slides/907/sipcapture_fosdem2016.pdf)
 * [Astricon 2015 - VoIP Troubleshooting with SIPCAPTURE](http://www.asterisk.org/community/astricon-user-conference/sessions/voip-troubleshooting-homer)
 * [KamailioWorld 2015 - Homer 5 and Captagent 6](https://www.youtube.com/watch?v=EaaBES73xP8)
 * [OpenSIPS Summit 2015 - SIP Troubleshooting with HOMER](http://opensips.org/pub/events/2015-05-12_OpenSIPS-Summit_Amsterdam/Lorenzo_Mangani-OpenSIPS_Summit2015-SIPCapture.pdf)
