@@ -2,9 +2,10 @@
 
 ##### PRESENTATIONS:
 * [Fosdem 2016 - VoIP Troubleshooting with Sipcapture Tools](https://fosdem.org/2016/schedule/event/sipcapture/attachments/slides/907/export/events/attachments/sipcapture/slides/907/sipcapture_fosdem2016.pdf)
+* [OpenSIPS Summit 2015 (USA) - SIP Troubleshooting with HOMER](http://opensips.org/pub/events/2015-11-09_OpenSIPS-Summit_Austin/Joseph_Jackson-SIPCAPTURE_Troubleshooting.pdf)
 * [Astricon 2015 - VoIP Troubleshooting with SIPCAPTURE](http://www.asterisk.org/community/astricon-user-conference/sessions/voip-troubleshooting-homer)
 * [KamailioWorld 2015 - Homer 5 and Captagent 6](https://www.youtube.com/watch?v=EaaBES73xP8)
-* [OpenSIPS Summit 2015 - SIP Troubleshooting with HOMER](http://opensips.org/pub/events/2015-05-12_OpenSIPS-Summit_Amsterdam/Lorenzo_Mangani-OpenSIPS_Summit2015-SIPCapture.pdf)
+* [OpenSIPS Summit 2015 (EU) - SIP Troubleshooting with HOMER](http://opensips.org/pub/events/2015-05-12_OpenSIPS-Summit_Amsterdam/Lorenzo_Mangani-OpenSIPS_Summit2015-SIPCapture.pdf)
 * [KamailioWorld 2014 - HOMER 3.6 & SIPGREP2 Presentation (PDF)](http://www.kamailio.org/events/2014-KamailioWorld/day2/21-Alexandr.Dubovikov-Homer-Shooting.pdf)
 * [KamailioWorld 2013 - HOMER 3.5 Prensentation](http://homer.googlecode.com/files/13-Alexandr.Dubovikov-Homer-SIP-Capture.pdf)
 
