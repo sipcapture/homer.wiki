@@ -20,7 +20,6 @@ Agent Examples:
   * [[FreeSwitch|Examples:-FreeSwitch]]
   * [[Asterisk|Examples:-Asterisk]]
   * [[ACME SBC|Examples:-ACME-Packet]]
-  * [[nProbe|Examples:-nProbe]]
   * [[sipgrep|Examples:-sipgrep]]
   * [[sngrep|Examples:-sngrep]]
 
