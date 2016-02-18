@@ -3,6 +3,7 @@
 * [[How-to Install|Quick-Install]]
 * [[How-to Install (Docker)|Docker-Install]]
 * [[How-to Install (Packages)|Package-Install]]
+* [[How-to Update (5.x to latest)|Manual-Update]]
 * [[Using Homer 5|Using-Homer-5]]
     * [[Dashboards|Using-Homer-5#dashboard]]
     * [[Administration|Using-Homer-5#administration]]
