@@ -1,5 +1,5 @@
 # Updating Homer 5.x to latest GIT
-This guide provides a quick guide to update your __EXISTING__ Homer 5 setup to the latest code version.
+This guide provides a quick guide to update your __EXISTING__ Homer 5 setup to the latest version.
 
 Assuming your web path being ```/var/www/sipcapture``` execute the following actions:
 
