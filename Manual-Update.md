@@ -6,6 +6,7 @@ Assuming your web path being ```/var/www/sipcapture``` execute the following act
 ### Backup 
 ```
 cp -r /var/www/sipcapture/htdocs /var/www/htdocs-backup
+```
 
 ### Pull Latest & Update
 ```
