@@ -4,7 +4,7 @@ This guide provides a quick guide to update your __EXISTING__ Homer 5 setup to t
 _This guide is **NOT** intended for Homer 3.x to 5.x upgrades!_
 
 ### Paths
-Assuming your web path being ```/var/www/sipcapture/htdocs``` and API path being ```/var/www/sipcapture/htdocs/api``` an existing setup can be updates by executing the following actions and retaining the ```api/configuration.php``` and ```api/preferences.php``` files created during installation.
+Assuming your web path being ```/var/www/sipcapture/htdocs``` and API path being ```/var/www/sipcapture/htdocs/api``` an existing H5 setup can be updated to the latest available version by executing the following actions, while retaining the ```api/configuration.php``` and ```api/preferences.php``` files created during initial installation.
 
 ### Backup 
 ```
