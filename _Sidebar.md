@@ -32,8 +32,8 @@ Other Examples:
   * [[Custom JSON Stats|Example:-CustomStats]]
   * [[Kamailio-webRTC|Examples:-Kamailio-webrtc]]
   * [[Cloudshark Export|Examples:-Cloudshark]]
+  * [[Encrypted HEP Tunneling|hepstunnel]]
 
 Extra Resources:
-   * [[Reading Material & Links|Reading-Material]]
-   * [[Encrypted HEP Tunneling|hepstunnel]]
+  * [[Reading Material & Links|Reading-Material]]
 
