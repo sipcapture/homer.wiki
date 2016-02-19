@@ -1,9 +1,10 @@
 # Updating Homer 5.x to latest GIT
 This guide provides a quick guide to update your __EXISTING__ Homer 5 setup to the latest version.
 
-This guide is **NOT** intended for Homer 3.x to 5.x upgrades!
+_This guide is **NOT** intended for Homer 3.x to 5.x upgrades!_
 
-Assuming your web path being ```/var/www/sipcapture``` execute the following actions:
+### Paths
+Assuming your web path being ```/var/www/sipcapture/htdocs``` and API path being ```/var/www/sipcapture/htdocs/api``` an existing setup can be updates by executing the following actions and retaining the ```api/configuration.php``` and ```api/preferences.php``` files created during installation.
 
 ### Backup 
 ```
