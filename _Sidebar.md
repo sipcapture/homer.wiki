@@ -10,6 +10,7 @@
     * [[Searching|Using-Homer-5#sip-search]]
     * [[Visualizers|Using-Homer-5#visualizers]]
     * [[Alarms|Using-Homer-5#alarms]]
+    * [[Aliases|Using-Homer-5#aliases]]
 * [[Using Homer API|Using-Homer-API]]
 * [[Using DB Nodes|Using-DB-Nodes]]
 * [[FAQ & Troubleshooting|FAQ]]
