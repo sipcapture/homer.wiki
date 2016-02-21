@@ -94,4 +94,36 @@ Homer can be programmed to detect, identify, store and trigger action on events 
 
 <img src="http://i.imgur.com/orH5Nya.gif" width=600>
 
+
+## Aliases
+The Aliases management feature is used in Call-Flow generators to convert IP addresses to Hostnames, and more importantly to correlate traffic to gateways with multiple iterfaces (public/private) or networks (ipv4/ipv6)
+
+Example:
+```
+    Soft-Switch Public IP: AA.BB.CC.DD
+    Soft-Switch Private IP: EE.FF.GG.HH
+    Soft-Switch IPv6: III::LLLL:MMMM:NNNN:OOOO
+```
+__NOTE: Replace with your actual IP addresses___
+
+<img src="http://i.imgur.com/2QBaeha.png" width=600 />
+
+In Homer add several ALIASES with the exact same NAME:
+```
+    IP: AA.BB.CC.DD
+    NAME: SWITCH1
+    STATUS: 1
+
+    IP: EE.FF.GG.HH
+    NAME: SWITCH1
+    STATUS: 1
+
+    IP: [III::LLLL:MMMM:NNNN:OOOO]
+    NAME: SWITCH1
+    STATUS: 1
+```
+
+<img src="http://i.imgur.com/HdtvN3D.png" width=600 />
+
+
 ## To be continued....
