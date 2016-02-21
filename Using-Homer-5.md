@@ -27,6 +27,7 @@ Any change in Range Selector will cause a full Dashboard refresh automatically:
 
 <img src="https://i.imgur.com/cKuPS1x.gif" width=600>
 
+
 <br/><br/>
 ## Administration
 The Administrative dashboard is composed of dynamic widgets covering the basic roles:
@@ -54,6 +55,10 @@ The SIP Search dashboard is composed by a dynamic set of customizable form-widge
 Perform a search for sessions in a given time-range in a few mouse clicks:
 <img src="http://i.imgur.com/cwRmvHVh.png" width=600>
 
+##### Timezone Selection
+Searches and Search Results can automatically be translated to different timezone using the _drop-down_ menu included in the Time Range selector
+<img src="http://i.imgur.com/4WW9EAB.gif" width=400 />
+
 #### SIP Search: Customization
 Each widget in the SIP search dashboard can be fully customized and adapted to the desired workflow and to present the most used filtering parameters. 
 
@@ -75,6 +80,14 @@ Selecting an individual **Call-ID** from the results will open the Session detai
 * Session Logs
 
 <img src="http://i.imgur.com/AT4YvxGh.png" width=600>
+
+##### Grid Preferences
+The search results grid and its columns can be customized to match the user preference using the embedded menu at the __top-right__ border of the grid itself:
+<img src="http://i.imgur.com/DKg4AwY.png">
+
+Grid Preferences can be saved and managed using the __User Profile__ using the dedicated options:
+
+<img src="http://i.imgur.com/JZVsGjq.png"> 
 
 
 <br/><br/>
