@@ -8,6 +8,8 @@
     * [[Dashboards|Using-Homer-5#dashboard]]
     * [[Administration|Using-Homer-5#administration]]
     * [[Searching|Using-Homer-5#sip-search]]
+        * [[Using Timezones|Using-Homer-5#timezone-selection]]
+        * [[Grid Options|Using-Homer-5#grid-preferences]]
     * [[Visualizers|Using-Homer-5#visualizers]]
     * [[Alarms|Using-Homer-5#alarms]]
     * [[Aliases|Using-Homer-5#aliases]]
