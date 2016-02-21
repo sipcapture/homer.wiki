@@ -11,6 +11,7 @@ Login to HOMER using the [default credentials](https://github.com/sipcapture/hom
 * If your initial login succeed, congratulations!
 * If your initial login failed - either your webserver or database are misconfigured!
 
+<br/><br/>
 ## Dashboard
 Homer 5 ships with a dynamic dashboard/widget system which can easily be extended using standard javascript and AngularJS. All elements are user-defined and can be assembled based on requirements using the provided examples feed either internal or external data sources. 
 
@@ -26,6 +27,7 @@ Any change in Range Selector will cause a full Dashboard refresh automatically:
 
 <img src="https://i.imgur.com/cKuPS1x.gif" width=600>
 
+<br/><br/>
 ## Administration
 The Administrative dashboard is composed of dynamic widgets covering the basic roles:
 * User Management
@@ -41,6 +43,7 @@ The Administrative dashboard is composed of dynamic widgets covering the basic r
 
 Done? Let's proceed further!
 
+<br/><br/>
 ## SIP Search
 
 The SIP Search dashboard is composed by a dynamic set of customizable form-widgets. 
@@ -74,6 +77,7 @@ Selecting an individual **Call-ID** from the results will open the Session detai
 <img src="http://i.imgur.com/AT4YvxGh.png" width=600>
 
 
+<br/><br/>
 ## Visualizers
 Homer features a growing number of "widgets" performing different functionality and feeding internal or external data sources. Widgets are independently configurable and support several charting libraries up to the user/developer preferences, tuned to the beat of the central Range Selector and automatically reacting to changes.
 
@@ -89,12 +93,14 @@ The _"SIPCAPTURE"_ plugin is responsible for interfacing with Homer's internal A
 <img src="http://i.imgur.com/nylLtUk.png" width=600 />
 
 
+<br/><br/>
 ## Alarms
 Homer can be programmed to detect, identify, store and trigger action on events directly from the kamailio/opensips capture plan, and allows users to easily investigate attacks, scans and other abuse conditions as well as attaching and triggering specific actions to them _(ie: send an email, trap, etc)_
 
 <img src="http://i.imgur.com/orH5Nya.gif" width=600>
 
 
+<br/><br/>
 ## Aliases
 The Aliases management feature is used in Call-Flow generators to convert IP addresses to Hostnames, and more importantly to correlate traffic to gateways with multiple iterfaces (public/private) or networks (ipv4/ipv6)
 
