@@ -83,9 +83,10 @@ Selecting an individual **Call-ID** from the results will open the Session detai
 
 ##### Grid Preferences
 The search results grid and its columns can be customized to match the user preference using the embedded menu at the __top-right__ border of the grid itself:
-<img src="http://i.imgur.com/DKg4AwY.png">
 
-Grid Preferences can be saved and managed using the __User Profile__ using the dedicated options:
+<img src="http://i.imgur.com/DKg4AwY.png" width=300>
+
+Grid preferences can be saved in the __User Profile__ using the dedicated menu options:
 
 <img src="http://i.imgur.com/JZVsGjq.png"> 
 
