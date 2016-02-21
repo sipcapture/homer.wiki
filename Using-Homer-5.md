@@ -81,7 +81,7 @@ Selecting an individual **Call-ID** from the results will open the Session detai
 
 <img src="http://i.imgur.com/AT4YvxGh.png" width=600>
 
-##### Grid Preferences
+##### Grid Options
 The search results grid and __column visibility__ can be customized to match the user preference using the embedded menu at the __top-right__ border of the grid itself presenting the available fields for display:
 
 <img src="http://i.imgur.com/DKg4AwY.png" width=150>
