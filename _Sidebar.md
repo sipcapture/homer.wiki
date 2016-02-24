@@ -4,6 +4,9 @@
 * [[How-to Install (Docker)|Docker-Install]]
 * [[How-to Install (Packages)|Package-Install]]
 * [[How-to Update (5.x to latest)|Manual-Update]]
+
+------------
+
 * [[Using Homer 5|Using-Homer-5]]
     * [[Dashboards|Using-Homer-5#dashboard]]
     * [[Administration|Using-Homer-5#administration]]
@@ -15,9 +18,14 @@
     * [[Visualizers|Using-Homer-5#visualizers]]
     * [[Alarms|Using-Homer-5#alarms]]
     * [[Aliases|Using-Homer-5#aliases]]
+
+------------
+
 * [[Using Homer API|Using-Homer-API]]
 * [[Using DB Nodes|Using-DB-Nodes]]
 * [[FAQ & Troubleshooting|FAQ]]
+
+------------
 
 Agent Examples:
   * [[CaptAgent 4|Examples:-Captagent4]]
@@ -29,15 +37,21 @@ Agent Examples:
   * [[sipgrep|Examples:-sipgrep]]
   * [[sngrep|Examples:-sngrep]]
 
+------------
+
 Agent Examples (LOGS):
   * [[HEPipe.js|Examples:-hepipe.js]]
   * [[HEPipe|Examples:-hepipe]]
+
+------------
 
 Other Examples:
   * [[Custom JSON Stats|Example:-CustomStats]]
   * [[Kamailio-webRTC|Examples:-Kamailio-webrtc]]
   * [[Cloudshark Export|Examples:-Cloudshark]]
   * [[Encrypted HEP Tunneling|hepstunnel]]
+
+------------
 
 Extra Resources:
   * [[Reading Material & Links|Reading-Material]]
