@@ -2,7 +2,7 @@
 
 ## HOMER 5 on Docker
 
-HOMER 5 ships an official _(although still experimental)_ Docker image delivering a self-contained and extensible capture server container with no dependencies and easy to upgrade and manage.
+HOMER 5 ships an official _(although still experimental)_ [Docker image](https://github.com/qxip/homer-docker) delivering a self-contained and extensible capture server container with no dependencies and easy to upgrade and manage.
 
 ## Docker on Carina
 
