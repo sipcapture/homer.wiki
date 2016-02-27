@@ -44,11 +44,14 @@ WARNING: Carina is currently in free BETA and not suitable for production usage 
 
 ----------
 
-If all steps were successful, you should have a fully functional HOMER 5 instance running on Carina
+# Validate Setup
+If all steps were successful, you should have a fully functional HOMER 5 instance running on Carina. 
 
 <img src="https://camo.githubusercontent.com/13ae0a457befc2755488c866da3f769a1a006deb/687474703a2f2f692e696d6775722e636f6d2f5a3378596244682e706e67" >
 
 
 ### Troubleshooting
+
+In case of issues with the HOMER 5 settings please consult the [HOMER 5 wiki](https://github.com/sipcapture/homer/wiki)
 
 In case of issues managing the Carina docker containers please consult the official [troubleshooting guide](https://getcarina.com/docs/troubleshooting/common-problems/) from Carina
