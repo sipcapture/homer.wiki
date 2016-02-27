@@ -8,6 +8,8 @@ _WARNING: Carina is currently in free BETA and not suitable for production usage
 
 ### Setup Steps
 
+#### Capture Server
+
 * Sign-Up for Rackspace Carina: https://getcarina.com
 
 * Setup your system to use Docker and Carina using the provided [guide](https://getcarina.com/docs/getting-started/getting-started-on-carina)
@@ -35,6 +37,8 @@ _WARNING: Carina is currently in free BETA and not suitable for production usage
     * Login as admin/test1234
 
 -------------
+
+#### Capture Agents
 
 * Connect a HEP Capture Agent
     * [Captagent](https://github.com/sipcapture/captagent) or other HEP Agent
