@@ -2,15 +2,17 @@
 
 ## HOMER 5 on Rackspace/Carina
 
-This guide will help you setup a test environment using a hosted Docker service using the free tier at Carina.
+This guide will help you setup a test environment using a hosted Docker service at Carina.
 
-WARNING: Carina is currently in free BETA and not suitable for production usage *YET*
+_WARNING: Carina is currently in free BETA and not suitable for production usage YET_
 
 ### Setup Steps
 
 * Sign-Up for Rackspace Carina: https://getcarina.com
 
-* Setup your system to use [Carina](https://getcarina.com/docs/getting-started/getting-started-on-carina) and create your first cluster w/ auto-scaling from the Carina Control Panel
+* Setup your system to use Docker and Carina using the provided [guide](https://getcarina.com/docs/getting-started/getting-started-on-carina)
+
+* Create your first cluster w/ auto-scaling from the Carina Control Panel
 
 * Download & Use Carina ```env```
     * On the Carina Control Panel, click the Get Access button associated with your cluster and click Download File.
