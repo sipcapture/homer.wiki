@@ -2,6 +2,8 @@
 
 ## HOMER 5 on Rackspace/Carina
 
+<img src="https://8d8dcdd952aa2708c2ff-519cda130c91226e76017ae910bdb276.ssl.cf1.rackcdn.com/carina-horizontal-color-40px-2fa49d2e98e08824df213956420e198bb73cc83c02aafa1bf8fab8a54732f03a.svg">
+
 This guide will help you setup a test environment using a hosted Docker service at Carina.
 
 _WARNING: Carina is currently in free BETA and not suitable for production usage YET_
