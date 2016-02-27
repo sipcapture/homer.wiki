@@ -49,7 +49,7 @@ This simple guide will get an HOMER 5 Capture server installed using Docker/Cari
 
 * Connect to Homer 5 UI
     * Point your browser at ```http://AA.BB.CC.DD:80```
-    * Login as admin/test1234
+    * Login as admin/test123
 
 <img src="https://camo.githubusercontent.com/f7dfc8a44f4c51dabcc85e7e245636d362ef4baf/687474703a2f2f692e696d6775722e636f6d2f593144777630502e706e67">
 -------------
