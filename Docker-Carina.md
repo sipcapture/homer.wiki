@@ -42,6 +42,11 @@ WARNING: Carina is currently in free BETA and not suitable for production usage 
     * Follow HOW-TO at https://github.com/sipcapture/hepgen.js
     * Configure [HEPGEN](https://github.com/sipcapture/hepgen.js) with your H5 docker public IP:PORT (```AA.BB.CC.DD:9060```)
 
+----------
+
+If all steps were successful, you should have a fully functional HOMER 5 instance running on Carina
+
+<img src="https://camo.githubusercontent.com/13ae0a457befc2755488c866da3f769a1a006deb/687474703a2f2f692e696d6775722e636f6d2f5a3378596244682e706e67" >
 
 
 ### Troubleshooting
