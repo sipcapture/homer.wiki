@@ -10,6 +10,8 @@ A Quick way to test/experiment with HOMER 5 using hosted Docker
 ###### DISCLAIMER: 
 This experimental guide is is not way connected to or endorsed by Rackspace and only leverages their free service tier. Carina is currently a BETA product and not yet suitable for production usage.
 
+--------
+
 ### Setup Steps
 
 #### Capture Server
