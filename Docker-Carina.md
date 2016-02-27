@@ -36,7 +36,8 @@ This simple guide will get an HOMER 5 Capture server installed using Docker/Cari
     * Unzip the file and cd to the new directory. For example, Downloads/mycluster
     * Configure the docker client, ie:  ```source docker.env```
 
-* Create your Homer5 container w/ port mapping
+* Create your Homer5 container
+
 ```
 	# docker run -tid --name homer5 -p 80:80 -p 9060:9060/udp -p 9060:9060/tcp qxip/homer-docker
 	# docker ps
