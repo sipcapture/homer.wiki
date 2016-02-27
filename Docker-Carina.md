@@ -1,6 +1,10 @@
 # HOW-TO
 
-## HOMER 5 on Rackspace/Carina
+## HOMER 5 on Docker
+
+HOMER 5 ships an official _(although still experimental)_ Docker image delivering a self-contained and extensible capture server container with no dependencies and easy to upgrade and manage.
+
+## Docker on Carina
 
 
 <img src="https://8d8dcdd952aa2708c2ff-519cda130c91226e76017ae910bdb276.ssl.cf1.rackcdn.com/carina-horizontal-color-40px-2fa49d2e98e08824df213956420e198bb73cc83c02aafa1bf8fab8a54732f03a.svg">
