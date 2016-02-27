@@ -77,6 +77,10 @@ If all steps were successful, you should have a fully functional HOMER 5 instanc
 
 ### Upgrade
 
+To run Homer 5 docker without loosing data on each upgrade, map the mysql location to a volume:
+<pre>
+	# docker run -tid --name homer5 -v /tmp/homermysql/:/var/lib/mysql -p 80:80 -p 9060:9060/udp -p 9060:9060/tcp qxip/homer-docker 
+</pre>
 * Create your Homer5 container
 
     * Pull the latest image
@@ -85,21 +89,14 @@ If all steps were successful, you should have a fully functional HOMER 5 instanc
 </pre>
 
     * Stop and Remove the running container
-
 <pre>
-	# docker ps
-
-	CONTAINER ID        IMAGE               COMMAND             CREATED             STATUS              PORTS                                                                               NAMES
-	9d29a7d1e1e0        qxip/homer-docker   "/run.sh"           13 hours ago        Up 13 hours         AA.BB.CC.DD:80->80/tcp, AA.BB.CC.DD:9060->9060/tcp, AA.BB.CC.DD:9060->9060/udp   0c0f7939-5ab9-401e-af63-ce8728221d0b-n1/homer5
-	# docker stop 9d29a7d1e1e0
-	# docker rm 9d29a7d1e1e0
+	# docker stop homer5
+	# docker rm homer5
 </pre>
 
     * Launch a new container using the latest image
-
 <pre>
-	# docker run -tid --name homer5 -p 80:80 -p 9060:9060/udp -p 9060:9060/tcp qxip/homer-docker
-
+	# docker run -tid --name homer5 -v /tmp/homermysql/:/var/lib/mysql -p 80:80 -p 9060:9060/udp -p 9060:9060/tcp qxip/homer-docker 
 </pre>
 
 ### Troubleshooting
