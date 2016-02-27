@@ -1,10 +1,12 @@
 # HOW-TO
 
-## HOMER 5 on Docker
+#### HOMER 5 on Docker
+
+<img src="https://camo.githubusercontent.com/fa828ea477eadd7e17a7814bae9946fea34e4c8b/687474703a2f2f692e696d6775722e636f6d2f566958634741442e706e67" width=200> 
 
 HOMER 5 is available as an official _(although still experimental)_ [Docker image](https://github.com/qxip/homer-docker) delivering a self-contained and extensible capture server container with no dependencies and easy to upgrade and manage.
 
-## Docker on Carina
+#### Docker on Carina
 
 
 <img src="https://8d8dcdd952aa2708c2ff-519cda130c91226e76017ae910bdb276.ssl.cf1.rackcdn.com/carina-horizontal-color-40px-2fa49d2e98e08824df213956420e198bb73cc83c02aafa1bf8fab8a54732f03a.svg">
