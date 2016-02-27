@@ -4,19 +4,21 @@
 
 This guide will help you setup a test environment using a hosted Docker service using the free tier at Carina.
 
+WARNING: Carina is currently in free BETA and not suitable for production usage *YET*
+
 ### Setup Steps
 
 * Sign-Up for Rackspace Carina: https://getcarina.com
 
-* Setup your system to use Carina: https://getcarina.com/docs/getting-started/getting-started-on-carina/
+* Setup your system to use [Carina](https://getcarina.com/docs/getting-started/getting-started-on-carina) and create your first cluster w/ auto-scaling from the Carina Control Panel
 
-* Create Carina env
+* Download & Use Carina ```env```
     * On the Carina Control Panel, click the Get Access button associated with your cluster and click Download File.
     * Save the zip file to a location on your computer. For example, the Downloads folder.
     * Unzip the file and cd to the new directory. For example, Downloads/mycluster
-    * Configure the docker client, ie: "source docker.env"
+    * Configure the docker client, ie:  ```source docker.env```
 
-* Create your Homer5 container
+* Create your Homer5 container w/ port mapping
 ```
 	# docker run -tid --name homer5 -p 80:80 -p 9060:9060/udp -p 9060:9060/tcp qxip/homer-docker
 	# docker ps
@@ -31,13 +33,17 @@ This guide will help you setup a test environment using a hosted Docker service 
     * Login as admin/test1234
 
 * Connect a HEP Capture Agent
-    * Captagent or other HEP Agent
+    * [Captagent](https://github.com/sipcapture/captagent) or other HEP Agent
          * Send HEP packets to tcp/udp HEP socket at ```AA.BB.CC.DD:9060```
 
 - OR - 
 
-* Connect a HEPGEN instance to inject sample packets
+* Connect a [HEPGEN](https://github.com/sipcapture/hepgen.js) instance to inject sample packets
     * Follow HOW-TO at https://github.com/sipcapture/hepgen.js
-    * Configure HEPGEN using your H5 docker public IP:PORT (```AA.BB.CC.DD:9060```)
+    * Configure [HEPGEN](https://github.com/sipcapture/hepgen.js) with your H5 docker public IP:PORT (```AA.BB.CC.DD:9060```)
 
 
+
+### Troubleshooting
+
+In case of issues managing the Carina docker containers please consult the official [troubleshooting guide](https://getcarina.com/docs/troubleshooting/common-problems/) from Carina
