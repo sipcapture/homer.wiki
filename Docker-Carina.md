@@ -36,15 +36,18 @@ _WARNING: Carina is currently in free BETA and not suitable for production usage
     * Point your browser at ```http://AA.BB.CC.DD:80```
     * Login as admin/test1234
 
+<img src="https://camo.githubusercontent.com/f7dfc8a44f4c51dabcc85e7e245636d362ef4baf/687474703a2f2f692e696d6775722e636f6d2f593144777630502e706e67">
 -------------
 
 #### Capture Agents
+
+In order to make HOMER useful, you need data - Get your capture engines started:
 
 * Connect a HEP Capture Agent
     * [Captagent](https://github.com/sipcapture/captagent) or other HEP Agent
          * Send HEP packets to tcp/udp HEP socket at ```AA.BB.CC.DD:9060```
 
-- OR - 
+    - OR - 
 
 * Connect a [HEPGEN](https://github.com/sipcapture/hepgen.js) instance to inject sample packets
     * Follow HOW-TO at https://github.com/sipcapture/hepgen.js
