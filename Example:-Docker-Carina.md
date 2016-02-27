@@ -75,9 +75,11 @@ If all steps were successful, you should have a fully functional HOMER 5 instanc
 
 <img src="https://camo.githubusercontent.com/13ae0a457befc2755488c866da3f769a1a006deb/687474703a2f2f692e696d6775722e636f6d2f5a3378596244682e706e67" >
 
-### Upgrade
+----------
 
-To run Homer 5 docker without loosing data on each upgrade, map the mysql location to a volume:
+### Upgrades & Non-Volatile Data
+
+To run Homer 5 docker without dropping all settings and data on each upgrade, map the mysql location to a volume when launching the docker instance:
 <pre>
 	# docker run -tid --name homer5 -v /tmp/homermysql/:/var/lib/mysql -p 80:80 -p 9060:9060/udp -p 9060:9060/tcp qxip/homer-docker 
 </pre>
