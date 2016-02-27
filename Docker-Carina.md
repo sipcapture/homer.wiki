@@ -4,7 +4,7 @@
 
 <img src="https://camo.githubusercontent.com/fa828ea477eadd7e17a7814bae9946fea34e4c8b/687474703a2f2f692e696d6775722e636f6d2f566958634741442e706e67" width=200> 
 
-HOMER 5 is available as an official _(although still experimental)_ [Docker image](https://github.com/qxip/homer-docker) delivering a self-contained and extensible capture server container with no dependencies and easy to upgrade and manage.
+HOMER 5 is available as an official _(although still experimental)_ [Docker image](https://github.com/qxip/homer-docker) delivering a self-contained and extensible capture server container with no dependencies, useful for development and experimenting and easy to upgrade and manage.
 
 #### Docker on Carina
 
