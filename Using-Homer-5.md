@@ -19,9 +19,9 @@ Custom dashboards can be created/managed using the dedicated icon _(see example 
 
 <img src="https://i.imgur.com/As04TXX.gif">
 
-All dashboards, widgets and functions are normally linked to the global Time-Range selector:
+All Searches and Widgets are linked to the global Time-Range selector:
 
-<img src="https://camo.githubusercontent.com/16eb7f5813ac8bdaaae382b20981d9303e9b7724/687474703a2f2f692e696d6775722e636f6d2f435431424247442e706e67" width=600>
+<img src="https://camo.githubusercontent.com/16eb7f5813ac8bdaaae382b20981d9303e9b7724/687474703a2f2f692e696d6775722e636f6d2f435431424247442e706e67" width=400>
 
 Any change in Range Selector will cause a full Dashboard refresh automatically:
 
