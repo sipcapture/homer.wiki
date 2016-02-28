@@ -19,7 +19,7 @@ Custom dashboards can be created/managed using the dedicated icon _(see example 
 
 <img src="https://i.imgur.com/As04TXX.gif">
 
-All Searches and Widgets are linked to the global Time-Range selector:
+All Search queries and Widgets are linked to the global Time-Range selector:
 
 <img src="https://camo.githubusercontent.com/16eb7f5813ac8bdaaae382b20981d9303e9b7724/687474703a2f2f692e696d6775722e636f6d2f435431424247442e706e67" width=400>
 
@@ -64,7 +64,8 @@ Perform a search for sessions in a given time-range in a few mouse clicks:
 <img src="http://i.imgur.com/cwRmvHVh.png" width=600>
 
 ##### Timezone Selection
-Searches and Search Results can automatically be translated to different timezone using the _drop-down_ menu included in the Time Range selector
+Searches and Search Results can automatically be translated to different timezone using the _drop-down_ menu included in the Time Range selector:
+
 <img src="http://i.imgur.com/4WW9EAB.gif" width=400 />
 
 #### SIP Search: Customization
