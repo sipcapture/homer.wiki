@@ -52,6 +52,14 @@ The SIP Search dashboard is composed by a dynamic set of customizable form-widge
 <img src="http://i.imgur.com/B2GUPxv.png" width=600>
 
 #### SIP Search: Usage
+
+Form fields can accept single or multiple semicolon separated parameters:
+```
+Source IP: 5.4.5.6;192.43.5.6
+```
+
+By default the "AND" logic is used when searching using multiple parameters - to switch to "OR" functionality just add the ```Logic OR``` component to your forms.
+
 Perform a search for sessions in a given time-range in a few mouse clicks:
 <img src="http://i.imgur.com/cwRmvHVh.png" width=600>
 
