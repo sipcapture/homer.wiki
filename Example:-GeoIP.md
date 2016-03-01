@@ -1,4 +1,4 @@
-# __HOMER 5__ 
+# __HOMER 5__ GEO IP
 
 ![splitter](http://i.imgur.com/lytn4zn.png)
 
@@ -6,10 +6,8 @@
 HOMER 5 supports mapping of IPs to Geo Points using Kamailio's geoip module and provides a map widget to show call event distribution over a given timerange.
 
 ### Installation
-
-- Requirements
-
-In order for the module to work, MaxMind database needs to be installed on the system.
+In order for the module to work, MaxMind database needs to be installed on the system:
+- Install MaxMind
     - For Debian OS:
 <pre> apt-get install geoip-database geoip-database-extra</pre>
     - For any other OS:
