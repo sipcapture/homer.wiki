@@ -14,7 +14,6 @@ In order for the module to work, MaxMind database needs to be installed on the s
 <pre>
 mkdir /usr/share/GeoIP
 cd /usr/share/GeoIP/
-mv GeoIP.dat GeoIP.dat_orig
 wget -N -q http://geolite.maxmind.com/download/geoip/database/GeoLiteCountry/GeoIP.dat.gz
 gunzip GeoIP.dat.gz
 </pre>
