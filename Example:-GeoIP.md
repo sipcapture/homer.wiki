@@ -1,0 +1,34 @@
+# __HOMER 5__ 
+
+![splitter](http://i.imgur.com/lytn4zn.png)
+
+## GEO IP Mapping
+HOMER 5 supports mapping of IPs to Geo Points using Kamailio's geoip module and provides a map widget to show call event distribution over a given timerange.
+
+### Installation
+
+- Requirements
+In order for the module to work, MaxMind database needs to be installed on the system.
+    - For Debian OS:
+<pre> apt-get install geoip-database geoip-database-extra</pre>
+    - For any other OS:
+<pre>
+mkdir /usr/share/GeoIP
+cd /usr/share/GeoIP/
+mv GeoIP.dat GeoIP.dat_orig
+wget -N -q http://geolite.maxmind.com/download/geoip/database/GeoLiteCountry/GeoIP.dat.gz
+gunzip GeoIP.dat.gz
+</pre>
+- Configure MaxMind path in sipcapture kamailio.cfg
+```
+modparam("geoip", "path", "/usr/share/GeoIP/GeoLiteCity.dat")
+```
+
+- Enable GEO support in sipcapture kamailio.cfg
+```
+#!define WITH_HOMER_GEO
+```
+
+### Test
+<img src="http://i.imgur.com/4IdE1pg.png" />
+
