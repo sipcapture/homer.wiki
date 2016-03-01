@@ -20,7 +20,7 @@ gunzip GeoIP.dat.gz
 </pre>
 - Configure MaxMind path in sipcapture kamailio.cfg
 ```
-modparam("geoip", "path", "/usr/share/GeoIP/GeoLiteCity.dat")
+modparam("geoip", "path", "/usr/share/GeoIP/GeoIP.dat")
 ```
 
 - Enable GEO support in sipcapture kamailio.cfg
