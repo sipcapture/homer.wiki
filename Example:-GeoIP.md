@@ -8,6 +8,7 @@ HOMER 5 supports mapping of IPs to Geo Points using Kamailio's geoip module and 
 ### Installation
 
 - Requirements
+
 In order for the module to work, MaxMind database needs to be installed on the system.
     - For Debian OS:
 <pre> apt-get install geoip-database geoip-database-extra</pre>
