@@ -24,4 +24,5 @@ cp -r ./api/* /var/www/sipcapture/htdocs/api
 ```
 
 ### WARNING
-Make sure your browser cache is cleared after an upgrade to avoid issues and inconsistencies in the UI! _(CTRL+SHIFT+RELOAD for most)_
+Please do *ALWAYS* make sure your browser cache is fully cleared or disabled after upgrading your H5 UI+API to avoid odities, issues and inconsistencies with the code & libraries _(CTRL+SHIFT+RELOAD for most)_
+----------------
