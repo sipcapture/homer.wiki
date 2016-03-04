@@ -23,3 +23,5 @@ cd homer-api
 cp -r ./api/* /var/www/sipcapture/htdocs/api
 ```
 
+### WARNING
+Make sure your browser cache is cleared after an upgrade to avoid issues and inconsistencies in the UI! _(CTRL+SHIFT+RELOAD for most)_
