@@ -14,12 +14,13 @@ In order for the module to work, MaxMind database needs to be installed on the s
 <pre>
 mkdir /usr/share/GeoIP
 cd /usr/share/GeoIP/
-wget -N -q http://geolite.maxmind.com/download/geoip/database/GeoLiteCountry/GeoIP.dat.gz
-gunzip GeoIP.dat.gz
+wget -N -q http://geolite.maxmind.com/download/geoip/database/GeoLiteCity.dat.gz
+mv GeoLiteCity.dat.gz GeoIPCity.dat.gz
+gunzip GeoIPCity.dat.gz
 </pre>
 - Configure MaxMind path in sipcapture kamailio.cfg
 ```
-modparam("geoip", "path", "/usr/share/GeoIP/GeoIP.dat")
+modparam("geoip", "path", "/usr/share/GeoIP/GeoIPCity.dat")
 ```
 
 - Enable GEO support in sipcapture kamailio.cfg
