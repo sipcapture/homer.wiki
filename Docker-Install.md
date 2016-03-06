@@ -4,7 +4,7 @@
 # HOMER 5 Docker
 https://github.com/sipcapture/homer-docker
 
-HOMER 5 Docker Multi-Container:
+# HOMER 5 Docker Multi-Container:
 
 * debian/jessie (base image)
 * Kamailio4.x:9060 (sipcapture module)
@@ -14,12 +14,13 @@ HOMER 5 Docker Multi-Container:
 #### Status: 
 
 * [![Build Status](https://travis-ci.org/sipcapture/homer-docker.svg?branch=master)](https://travis-ci.org/sipcapture/homer-docker)
-
-* Initial working prototype - Testing Needed!
  
 ## Running multi-containers
+<img src="http://i.imgur.com/yDQlkCps.jpg">
+<img src="http://i.imgur.com/yDQlkCps.jpg">
+<img src="http://i.imgur.com/yDQlkCps.jpg">
 
-### Mult-container quick-start
+### Multi-container quick-start
 
 ```bash
 git clone https://github.com/sipcapture/homer-docker.git
@@ -79,7 +80,7 @@ The `docker-compose` scheme will create [named data volumes](https://docs.docker
 $ docker volume ls | grep -i homer
 ```
 
-### Starting anew
+### Starting fresh
 
 So, you'd like to remove everything you've done up to this point? And start 'er fresh run `docker-compose down` and remove the data containers...
 
@@ -95,6 +96,7 @@ Docker will warn if you the data container is already in use, and you must stop 
 ---------
 
 ## Running in a single container.
+<img src="http://i.imgur.com/yDQlkCps.jpg">
 
 While the multi-container setup is recommended, you can find the legacy container for running all processes in a single volume in the `everything/` folder.
 
