@@ -14,6 +14,7 @@
         * [[Customization|Using-Homer-5#sip-search-customization]]
         * [[Results|Using-Homer-5#sip-search-results]]
         * [[Using Timezones|Using-Homer-5#timezone-selection]]
+        * [[Using Timezones|Using-Homer-5#sip-search-result-type]]
         * [[Grid Options|Using-Homer-5#grid-preferences]]
     * [[Visualizers|Using-Homer-5#visualizers]]
     * [[Alarms|Using-Homer-5#alarms]]
