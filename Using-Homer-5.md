@@ -66,11 +66,11 @@ Perform a search for sessions in a given time-range in a few mouse clicks:
 ##### Timezone Selection
 Searches and Search Results can automatically be translated to different timezone using the _drop-down_ menu included in the Time Range selector:
 
-<img src="http://i.imgur.com/4WW9EAB.gif" width=400 />
+<img src="http://i.imgur.com/4WW9EAB.gif" width=300 />
 
 
 #### SIP Search: Result Type
-Several result types are available to the user:
+Several result types are available do choose the output format for a query:
 
 <img src="http://i.imgur.com/QtlmmNt.png" width=400 /> 
 
