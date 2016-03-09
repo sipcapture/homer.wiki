@@ -68,6 +68,20 @@ Searches and Search Results can automatically be translated to different timezon
 
 <img src="http://i.imgur.com/4WW9EAB.gif" width=400 />
 
+
+#### SIP Search: Result Type
+Several result types are available to the user:
+
+<img src="http://i.imgur.com/QtlmmNt.png" width=400 /> 
+
+| Type  | Description  |
+|---|---|
+| TABLE  | Display results in grid |
+|  COUNT | Display counter only |
+|  PCAP  | Return results in PCAP file |
+|  TEXT  | Return results in TXT file |
+|  CLOUD | Upload results to Cloud API |
+
 #### SIP Search: Customization
 Each widget in the SIP search dashboard can be fully customized and adapted to the desired workflow and to present the most used filtering parameters. 
 
