@@ -37,7 +37,7 @@ modparam("xhttp", "url_match", "^/api/v1/stat")
 route[CHECK_STATS] {
 ....
 
- #Generic stats
+#Generic stats
     sht_iterator_start("i1", "d");
     while(sht_iterator_next("i1")) {
                 $var(tag) = $(shtitkey(i1){s.select,2,:});
@@ -48,7 +48,6 @@ route[CHECK_STATS] {
     sht_rm_name_re("d=>.*");
 ...
 }
-
 
 event_route[xhttp:request] {
         set_reply_close();
@@ -62,33 +61,46 @@ event_route[xhttp:request] {
                 jansson_get("tag", $var(json), "$var(tag)");
                 xlog("L_WARN","Tag is $var(tag)");
                 if($var(n) == "rtp_stat") {
-                         $var(i) = 0;
-                         $(avp(x)[0]) = 'interval';
-                         $(avp(x)[1]) = 'streams';
-                         $(avp(x)[2]) = 'packets';
-                         $(avp(x)[3]) = 'lost';
-                         $(avp(x)[4]) = 'late';
-                         $(avp(x)[5]) = 'lost_perc';
-                         $(avp(x)[6]) = 'late_perc';
-                         $(avp(x)[7]) = 'out_of_seq';
-                         $(avp(x)[8]) = 'delay_min';
-                         $(avp(x)[9]) = 'delay_max';
-                         while(is_avp_set("$(avp(x)[$var(i)])")) {
-                                  xlog("L_INFO", "Array value [$var(i)]: $(avp(x)[$var(i)])\n");
-                                  jansson_get("$(avp(x)[$var(i)])", $var(json), "$var(d)");
-                                  $var(n) = $(var(d){s.int});
-                                  if($sht(d=>generic::$var(tag)::$(avp(x)[$var(i)])) == $null) $sht(d=>generic::$var(tag)::$(avp(x)[$var(i)])) = $var(n);
-                                  else $sht(d=>generic::$var(tag)::$(avp(x)[$var(i)])) = ($sht(d=>generic::$var(tag)::$(avp(x)[$var(i)])) + $var(n))/2;                                  
-                                  $var(i) = $var(i) + 1;
-                         }
-          }
-          xhttp_reply("200", "Ok", "done", "");
-          exit;
+                         $var(i) = 0;
+                         $(avp(x)[0]) = 'interval';
+                         $(avp(x)[1]) = 'streams';
+                         $(avp(x)[2]) = 'packets';
+                         $(avp(x)[3]) = 'lost';
+                         $(avp(x)[4]) = 'late';
+                         $(avp(x)[5]) = 'lost_perc';
+                         $(avp(x)[6]) = 'late_perc';
+                         $(avp(x)[7]) = 'out_of_seq';
+                         $(avp(x)[8]) = 'delay_min';
+                         $(avp(x)[9]) = 'delay_max';
+                }
+                else if($var(n) == "host_stat") {
+                         $var(i) = 0;
+                         $(avp(x)[0]) = 'cpu_idle';
+                         $(avp(x)[1]) = 'cpu_system';
+                         $(avp(x)[2]) = 'cpu_io';
+                }
+                else {
+                        xhttp_reply("404", "Stats push method not found", "", "");
+                        exit;
+                }
+
+                while(is_avp_set("$(avp(x)[$var(i)])")) {
+                        xlog("L_INFO", "Array value [$var(i)]: $(avp(x)[$var(i)])\n");
+                        jansson_get("$(avp(x)[$var(i)])", $var(json), "$var(d)");
+                        $var(n) = $(var(d){s.int});
+                        if($sht(d=>generic::$var(tag)::$(avp(x)[$var(i)])) == $null) $sht(d=>generic::$var(tag)::$(avp(x)[$var(i)])) = $var(n);
+                        else $sht(d=>generic::$var(tag)::$(avp(x)[$var(i)])) = ($sht(d=>generic::$var(tag)::$(avp(x)[$var(i)])) + $var(n))/2;
+                        $var(i) = $var(i) + 1;
+                }
+
+                xhttp_reply("200", "Ok", "done", "");
+                exit;
         }
 
         xhttp_reply("403", "Forbidden", "", "");
         exit;
 }
+
 ```
 
 
