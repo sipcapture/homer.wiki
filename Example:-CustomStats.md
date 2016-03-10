@@ -72,6 +72,9 @@ event_route[xhttp:request] {
                          $(avp(x)[7]) = 'out_of_seq';
                          $(avp(x)[8]) = 'delay_min';
                          $(avp(x)[9]) = 'delay_max';
+                         $(avp(x)[10]) = 'jitter';
+                         $(avp(x)[11]) = 'mos';
+
                 }
                 else if($var(n) == "host_stat") {
                          $var(i) = 0;
