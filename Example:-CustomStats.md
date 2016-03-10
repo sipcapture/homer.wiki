@@ -13,7 +13,7 @@ The first thing is to analyze *(or define)* our delivery JSON format - in this e
 
 Let's look at a sample "rtp_stat" type JSON object from our set:
 <pre>
-{ "timestamp": 1455196990, "interval": 10, "streams": 2, "packets": 1000, "lost": 0, "late": 0, "lost_perc": 0, "late_perc": 0,"out_of_seq": 0, "delay_min": 41580, "delay_max": 19970578, <b>"type": "rtp_stat"</b> }
+{ "timestamp": 1455196990, "interval": 10, "streams": 2, "packets": 1000, "lost": 0, "late": 0, "lost_perc": 0, "late_perc": 0,"out_of_seq": 0, "delay_min": 41580, "delay_max": 19970578, "tag": "mediaproxy01", <b>"type": "rtp_stat"</b> }
 </pre>
 
 #### Kamailio Configuration
@@ -40,8 +40,9 @@ route[CHECK_STATS] {
  #Generic stats
     sht_iterator_start("i1", "d");
     while(sht_iterator_next("i1")) {
-                $var(key) = $(shtitkey(i1){s.select,2,:});
-                sql_query("cb", "INSERT INTO stats_generic (from_date, to_date, type, total) VALUES($var(f_date), $var(t_date), '$var(key)', $shtitval(i1)) ON DUPLICATE KEY UPDATE total=(total+$shtitval(i1))/2");
+                $var(tag) = $(shtitkey(i1){s.select,2,:});
+                $var(key) = $(shtitkey(i1){s.select,4,:});
+                sql_query("cb", "INSERT INTO stats_generic (from_date, to_date, type, tag, total) VALUES($var(f_date), $var(t_date), '$var(key)', '$var(tag)', $shtitval(i1)) ON DUPLICATE KEY UPDATE total=(total+$shtitval(i1))/2");
     }
     sht_iterator_end("i1");
     sht_rm_name_re("d=>.*");
@@ -58,6 +59,8 @@ event_route[xhttp:request] {
                 $var(json) = $rb;
                 jansson_get("type", $var(json), "$var(n)");
                 xlog("L_WARN","Type is $var(n)");
+                jansson_get("tag", $var(json), "$var(tag)");
+                xlog("L_WARN","Tag is $var(tag)");
                 if($var(n) == "rtp_stat") {
                          $var(i) = 0;
                          $(avp(x)[0]) = 'interval';
@@ -74,8 +77,8 @@ event_route[xhttp:request] {
                                   xlog("L_INFO", "Array value [$var(i)]: $(avp(x)[$var(i)])\n");
                                   jansson_get("$(avp(x)[$var(i)])", $var(json), "$var(d)");
                                   $var(n) = $(var(d){s.int});
-                                  if($sht(d=>generic::$(avp(x)[$var(i)])) == $null) $sht(d=>generic::$(avp(x)[$var(i)])) = $var(n);
-                                  else $sht(d=>generic::$(avp(x)[$var(i)])) = ($sht(d=>generic::$(avp(x)[$var(i)])) + $var(n))/2;                                  
+                                  if($sht(d=>generic::$var(tag)::$(avp(x)[$var(i)])) == $null) $sht(d=>generic::$var(tag)::$(avp(x)[$var(i)])) = $var(n);
+                                  else $sht(d=>generic::$var(tag)::$(avp(x)[$var(i)])) = ($sht(d=>generic::$var(tag)::$(avp(x)[$var(i)])) + $var(n))/2;                                  
                                   $var(i) = $var(i) + 1;
                          }
           }
