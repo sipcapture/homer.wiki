@@ -84,12 +84,15 @@ event_route[xhttp:request] {
                         exit;
                 }
 
-                while(is_avp_set("$(avp(x)[$var(i)])")) {
-                        xlog("L_INFO", "Array value [$var(i)]: $(avp(x)[$var(i)])\n");
-                        jansson_get("$(avp(x)[$var(i)])", $var(json), "$var(d)");
-                        $var(n) = $(var(d){s.int});
-                        if($sht(d=>generic::$var(tag)::$(avp(x)[$var(i)])) == $null) $sht(d=>generic::$var(tag)::$(avp(x)[$var(i)])) = $var(n);
-                        else $sht(d=>generic::$var(tag)::$(avp(x)[$var(i)])) = ($sht(d=>generic::$var(tag)::$(avp(x)[$var(i)])) + $var(n))/2;
+               while(is_avp_set("$(avp(x)[$var(i)])")) {
+                        xlog("L_WARN", "Array value [$var(i)]: $(avp(x)[$var(i)])\n");
+                        if(jansson_get("$(avp(x)[$var(i)])", $var(json), "$var(d)"))
+                        {
+                                $var(n) = $(var(d){s.int});
+                                xlog("L_WARN","VALUE is $var(n)");
+                                if($sht(d=>generic::$var(tag)::$(avp(x)[$var(i)])) == $null) $sht(d=>generic::$var(tag)::$(avp(x)[$var(i)])) = $var(n);
+                                else $sht(d=>generic::$var(tag)::$(avp(x)[$var(i)])) = ($sht(d=>generic::$var(tag)::$(avp(x)[$var(i)])) + $var(n))/2;
+                        }
                         $var(i) = $var(i) + 1;
                 }
 
