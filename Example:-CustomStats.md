@@ -142,14 +142,17 @@ In order for the data to be consumed, we need to make the widgets aware of it - 
 		    { "type": "type", "desc": "Data Statistics", options: [
 	                    { "value": "delay_max", "desc": "delay_max" },
 	                    { "value": "interval", "desc": "interval" },
-	                    { "value": "lost_perc", "desc": "lost_perc" },
-	                    { "value": "late", "desc": "late" },
-	                    { "value": "streams", "desc": "streams" },
-	                    { "value": "out_of_seq", "desc": "out-of-seq" },
-	                    { "value": "late_perc", "desc": "late_perc" },
-	                    { "value": "lost", "desc": "lost" },
+	                    { "value": "lost_perc", "desc": "lost * 100" },
+	                    { "value": "late", "desc": "late count" },
+	                    { "value": "streams", "desc": "number of streams" },
+	                    { "value": "out_of_seq", "desc": "out-of-seq packets" },
+	                    { "value": "late_perc", "desc": "late * 100" },
+	                    { "value": "lost", "desc": "lost count" },
 	                    { "value": "packets", "desc": "packets" },
-	                    { "value": "delay_min", "desc": "delay_min" }
+	                    { "value": "delay_min", "desc": "delay_min" },
+	                    { "value": "delay_max", "desc": "delay_max" },
+	                    { "value": "jitter", "desc": "jitter" },
+	                    { "value": "mos", "desc": "mos * 100" }
 			] 
 		    }
                 ]
