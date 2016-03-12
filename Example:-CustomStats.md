@@ -11,7 +11,7 @@
 
 The first thing is to analyze *(or define)* our delivery JSON format - in this example we will use [rtp statistics](https://github.com/sipcapture/homer/wiki/Example:-CustomStats#ship-your-data). The objects are identified by a *"type"* field - the order of inner fields doesn't matter as the document will get parsed, but remember only string and int types are supported _(ie: use doubles as int*100)_. 
 
-Let's look at a sample "rtp_stat" type JSON object from our set:
+Let's look at a sample ```rtp_stat``` type JSON object from our set:
 <pre>
 { "timestamp": 1457782570, "interval": 10, "streams": 2, "packets": 937, "lost": 0, "late": 0, "lost_perc": 0, "late_perc": 0, "out_of_seq": 0, "delay_min": 19172, "delay_max": 40974, "delay_avg": 30073, "jitter": 3577, "mos": 439, "type": "rtp_stat" }
 </pre>
