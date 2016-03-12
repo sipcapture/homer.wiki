@@ -13,7 +13,8 @@ The first thing is to analyze *(or define)* our delivery JSON format - in this e
 
 Let's look at a sample "rtp_stat" type JSON object from our set:
 <pre>
-{ "timestamp": 1455196990, "interval": 10, "streams": 2, "packets": 1000, "lost": 0, "late": 0, "lost_perc": 0, "late_perc": 0,"out_of_seq": 0, "delay_min": 41580, "delay_max": 19970578, "tag": "mediaproxy01", <b>"type": "rtp_stat"</b> }
+{ "timestamp": 1457782570, "interval": 10, "streams": 2, "packets": 937, "lost": 0, "late": 0, "lost_perc": 0, "late_perc": 0, "out_of_seq": 0, "delay_min": 19172, "delay_max": 40974, "delay_avg": 30073, "jitter": 3577, "mos": 439, "type": "rtp_stat" }
+{ "timestamp": 1457782570, "interval": 10, "streams": 1, "packets": 1, "lost": 0, "late": 0, "lost_perc": 0, "late_perc": 0, "type": "rtcp_stat" }
 </pre>
 
 #### Kamailio Configuration
@@ -171,7 +172,7 @@ We're ready to start sending some data! In this example we are using RTP statist
 ###### rtpsniff (example)
 ```
 make MOD_OUT=out_json
-./bin/rtpsniff eth0 100 'udp and portrange 10000-30000' | tee /var/log/rtpstat.log
+./bin/rtpsniff -i eth0 -b 100 -f 'udp and portrange 10000-30000' -t 10 -v | tee /var/log/rtpstat.log 
 ```
 
 To avoid the logs filling up your disk, add them to your ```logrotate.conf``` settings:
