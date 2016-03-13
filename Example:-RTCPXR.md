@@ -2,8 +2,8 @@
 
 ![splitter](http://i.imgur.com/lytn4zn.png)
 
-## RTCP-XR/Vq PUBLISH Stats
-Homer/Kamailio can be used to parse, extract and store custom statistics derived from **RTCP-XR PUBLISH** reports sent by User-Agents and containing the client side statistics to be made available on a per-call and global basis depending on the case requirements.
+## RTCP-XR PUBLISH Stats
+Homer/Kamailio can be used to parse, extract and store custom statistics derived from **RTCP-XR PUBLISH**  reports sent by User-Agents and containing the client side statistics to be made available on a per-call and global basis depending on the case requirements.
 
 ### Example:
 
