@@ -48,6 +48,7 @@ Agent Examples (LOGS):
 
 Other Examples:
   * [[Custom JSON Stats|Example:-CustomStats]]
+  * [[RTCP-XR Stats|Example:-RTCPXR]]
   * [[GEO IP Maps|Example:-GeoIP]]
   * [[Kamailio-webRTC|Examples:-Kamailio-webrtc]]
   * [[Cloudshark Export|Examples:-Cloudshark]]
