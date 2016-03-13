@@ -50,7 +50,7 @@ if(is_method("PUBLISH"))
                         xlog("Packetlost NLR: $var(nlr)");
                         xlog("MOS: $var(mos)");
 
-                        #if($rU == "+4921232823") $var(customer)="homer";
+                        #if($rU == "destination") $var(customer)="homer";
 
                         $var(customer)=$fU;
 
