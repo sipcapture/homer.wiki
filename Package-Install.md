@@ -17,8 +17,10 @@ This document provides guidance and details to get HOMER 5 installed using pre-b
 ## ![](http://i.imgur.com/UnrNUnZ.png) Automated Installation _(work in progress)_
 Ready Packages are provided as DEB _(Debian7/8, Ubuntu)_ and RPM _(CentOS6/7, RHEL)_ 
 
-*NOTE: This RC is still a work in progress in terms of packaging, please report issues using the main HOMER project tracker. Packages expect a vanilla/clean system!*
+*WORK IN PROGRESS! PLEASE BUILD PACKAGE USING INSTRUCTIONS BELOW*
+<!--
 
+*NOTE: This RC is still a work in progress in terms of packaging, please report issues using the main HOMER project tracker. Packages expect a vanilla/clean system!*
 
 #### RPM: 
 ###### CentOS 6/7, RHEL 6/7
@@ -57,10 +59,10 @@ Choose your flavour: <br><br>
 {coming soon!}
 </pre>
 
-
-
 <img src="http://i.imgur.com/w0BpOpM.png?1"/> If package installation succeeded, _you're done_! <br/>
 * Skip directly to [Using Homer 5](https://github.com/sipcapture/homer/wiki/Using-Homer-5)
+
+-->
 
 <br/>
 
