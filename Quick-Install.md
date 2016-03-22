@@ -33,7 +33,7 @@ $ git submodule foreach git pull origin master
 ```
 -------------
 
-* Sytem Requirements:
+* System Requirements:
 	- Apache2 or nginx 
 	- PHP-5, MySQL + InnoDB (barracuda) _( >= 5.6)_
 	- Kamailio + sipcapture 
