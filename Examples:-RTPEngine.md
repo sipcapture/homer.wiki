@@ -7,9 +7,9 @@ media traffic. It's meant to be used with the [Kamailio SIP proxy](http://www.ka
 RTPEngine supports HEP3 Encapsulation and can mirror RTCP packets relayed between streams to HOMER complete with SIP correlation identifiers. 
 
 ```
-          --homer=IP46:PORT                Address of Homer server for RTCP stats
- 	  --homer-protocol=udp|tcp         Transport protocol for Homer (default udp)
- 	  --homer-id=INT                   'Capture ID' to use within the HEP protocol
+ --homer=IP46:PORT           Address of Homer server for RTCP stats
+ --homer-protocol=udp|tcp    Transport protocol for Homer (default udp)
+ --homer-id=INT              'Capture ID' to use within the HEP protocol
 ```
 # Guide
 
