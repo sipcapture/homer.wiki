@@ -20,7 +20,7 @@ Configure RTPEngine to send RTCP reports to Homer using the same settings you us
 
 ![](http://i.imgur.com/cWB7eWh.png)
 
-##### Example 
+##### Example HEP Settings
 ```
  --homer=10.0.0.20:9060 
  --homer-protocol=udp  
@@ -37,6 +37,7 @@ Configure RTPEngine to send RTCP reports to Homer using the same settings you us
 ```
 
 ##### Example QoS Report
+
 ![](http://i.imgur.com/v4PDPCY.png)
 
 
