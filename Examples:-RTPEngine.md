@@ -52,5 +52,3 @@ Configure RTPEngine to send RTCP reports to Homer using the same HEP settings yo
 
 
 <br>
-
-(to be continued)
