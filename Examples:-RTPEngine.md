@@ -37,7 +37,7 @@ Configure RTPEngine to send RTCP reports to Homer using the same settings you us
 
 ##### Example RTCP Report
 ```
-{ "sender_information":
+{"sender_information":
 {"ntp_timestamp_sec":3667834977,"ntp_timestamp_usec":2355549043,
 "octets":82240,"rtp_timestamp":84679,"packets":514},
 "ssrc":3724882677,"type":200,"report_count":1,"report_blocks":
