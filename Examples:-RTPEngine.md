@@ -18,6 +18,8 @@ RTPEngine supports HEP3 Encapsulation and can mirror RTCP packets relayed betwee
 ### Setup
 Configure RTPEngine to send RTCP reports to Homer using the same settings you used in your Kamailio/OpenSIPS/Captagent configuration:
 
+![](http://i.imgur.com/cWB7eWh.png)
+
 ##### Example 
 ```
  --homer=10.0.0.20:9060 
@@ -34,6 +36,5 @@ Configure RTPEngine to send RTCP reports to Homer using the same settings you us
 { "sender_information":{"ntp_timestamp_sec":3667834977,"ntp_timestamp_usec":2355549043,"octets":82240,"rtp_timestamp":84679, "packets":514},"ssrc":3724882677,"type":200,"report_count":1,"report_blocks":[{"source_ssrc":2062957521,"highest_seq_no":4663,"fraction_lost":0,"ia_jitter":13,"packets_lost":0,"lsr":3093100159,"dlsr":296222}],"sdes_ssrc":3724882677,"sdes_report_count":1,"sdes_information": [] }
 ```
 
-![](http://i.imgur.com/cWB7eWh.png)
 
 (to be continued)
