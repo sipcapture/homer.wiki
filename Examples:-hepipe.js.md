@@ -63,4 +63,7 @@ npm run forever
 
 ----------
 
+#### Example Logs in HOMER 5
+![](http://i.imgur.com/ztmTUFr.png)
+
 For more information visit the [hepipe.js](https://github.com/sipcapture/hepipe.js) repository.
