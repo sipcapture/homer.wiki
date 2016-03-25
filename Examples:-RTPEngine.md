@@ -16,7 +16,7 @@ RTPEngine supports [HEP3](http://hep.sipcapture.org) Encapsulation and can mirro
 ```
 
 ### Setup
-Configure RTPEngine to send RTCP reports to Homer using the same settings you used in your Kamailio/OpenSIPS/Captagent configuration:
+Configure RTPEngine to send RTCP reports to Homer using the same HEP settings you used in your Kamailio/OpenSIPS/Captagent configuration to achieve SIP session correlation:
 
 ![](http://i.imgur.com/cWB7eWh.png)
 
