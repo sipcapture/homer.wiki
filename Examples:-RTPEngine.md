@@ -48,7 +48,7 @@ Configure RTPEngine to send RTCP reports to Homer using the same HEP settings yo
 
 ##### Example QoS Report
 
-![](http://i.imgur.com/v4PDPCY.png)
+![](http://i.imgur.com/pWUpEmU.png)
 
 
 <br>
