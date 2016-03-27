@@ -19,6 +19,8 @@
     * [[Visualizers|Using-Homer-5#visualizers]]
     * [[Alarms|Using-Homer-5#alarms]]
     * [[Aliases|Using-Homer-5#aliases]]
+    * [[QoS Reports|Using-Homer-5-QoS-Reports]]
+
 
 ------------
 
