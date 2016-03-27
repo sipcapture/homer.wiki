@@ -11,8 +11,8 @@ HOMER 5.0.5 and higher feature advanced RTCP/RTCP-XR/X-RTP analysis and reportin
 * RTCP-XR SIP Publish
 * X-RTP-Stat SIP BYE/200OK
 
-### Supported Agents
-The following HEP-RTCP Agents are currently capable of reporting RTCP packets required for analysis:
+### Supported HEP Agents
+The following Agents are currently capable of reporting HEP/EEP RTCP packets:
 
 * CaptAgent 6+ _(rtcp_module)_
 * Asterisk 12+ _(res_hep, hep_rtcp)_
