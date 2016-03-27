@@ -3,9 +3,7 @@
 ![splitter](http://i.imgur.com/lytn4zn.png)
 
 ## MEDIA QoS Statistics & Reports
-HOMER 5.0.5 and higher feature advanced RTCP/RTCP-XR/X-RTP analysis and reporting with SIP Correlation.
-
-The features in automatically enabled and provided when RTCP reports are found for SIP sessions.
+HOMER 5.0.5 and higher feature advanced RTCP/RTCP-XR/X-RTP analysis and reporting with SIP Correlation. The feature is automatically enabled when RTCP reports are found for matching SIP session(s).
 
 ### Supported Reports
 * RTCP SR (JSON)
