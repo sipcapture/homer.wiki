@@ -1,5 +1,7 @@
 [[Homer 5 Wiki|Home]]
 
+<img src="http://i.imgur.com/4LI7EJl.png" width=120 />
+
 * [[How-to Install|Quick-Install]]
 * [[How-to Install (Docker)|Docker-Install]]
 * [[How-to Install (Packages)|Package-Install]]
