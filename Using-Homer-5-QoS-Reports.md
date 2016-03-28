@@ -20,5 +20,5 @@ The following Agents are currently capable of reporting HEP/EEP RTCP packets:
 * [Asterisk 12+](https://github.com/sipcapture/homer/wiki/Examples%3A-Asterisk) _(res_hep, hep_rtcp)_
 * [RTPEngine](https://github.com/sipcapture/homer/wiki/Examples%3A-RTPEngine) _(HEP Settings)_
 
-##### Example Output:
+#### Example Output:
 ![](http://i.imgur.com/8xKbQ87g.png)
