@@ -16,11 +16,11 @@ When sufficient metrics are provided, a per-stream MOS is calculated and Charts 
 #### Supported HEP Agents
 The following Agents are currently capable of reporting HEP/EEP RTCP packets:
 
-|Agent||
+|Agent|Notes|
 |---|---|
-| [CaptAgent 6](https://github.com/sipcapture/captagent) | _(rtcp_module)_ |
-| [Asterisk 12+](https://github.com/sipcapture/homer/wiki/Examples%3A-Asterisk) | _(res_hep, hep_rtcp)_ |
-| [RTPEngine](https://github.com/sipcapture/homer/wiki/Examples%3A-RTPEngine) | _(HEP Settings)_ | 
+| [CaptAgent 6](https://github.com/sipcapture/captagent) | _rtcp_module_ |
+| [Asterisk 12+](https://github.com/sipcapture/homer/wiki/Examples%3A-Asterisk) | _res_hep, hep_rtcp_ |
+| [RTPEngine](https://github.com/sipcapture/homer/wiki/Examples%3A-RTPEngine) | _HEP Settings_ | 
 
 
 #### Example Output:
