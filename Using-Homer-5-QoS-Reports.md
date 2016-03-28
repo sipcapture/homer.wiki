@@ -11,7 +11,7 @@ When sufficient metrics are provided, a per-stream MOS is calculated and Charts 
 * RTCP SR (JSON)
 * RTCP RR (JSON)
 * RTCP-XR SIP Publish
-* X-RTP-Stat SIP BYE/200OK
+* X-RTP-STAT SIP BYE/200OK
 
 #### Supported HEP Agents
 The following Agents are currently capable of reporting HEP/EEP RTCP packets:
