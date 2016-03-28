@@ -30,7 +30,7 @@
 
 ------------
 
-Agent Examples:
+HEP/EEP Agent Examples:
   * [[CaptAgent 4|Examples:-Captagent4]]
   * [[Kamailio|Examples:-Kamailio]]
   * [[OpenSIPS|Examples:-OpenSIPS]]
@@ -43,13 +43,13 @@ Agent Examples:
 
 ------------
 
-Agent Examples (LOGS):
+HEP/EEP Agent Examples (LOGS):
   * [[HEPipe.js|Examples:-hepipe.js]]
   * [[HEPipe|Examples:-hepipe]]
 
 ------------
 
-HEP Proxy:
+HEP/EEP Proxy:
   * [[OpenSIPS HEP Switch|Examples:-opensips-hepswitch]]
 
 ------------
