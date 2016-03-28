@@ -5,6 +5,8 @@
 ## MEDIA QoS Statistics & Reports
 HOMER 5.0.5 and higher feature advanced RTCP/RTCP-XR/X-RTP-Stats analysis and reporting. The feature is automatically enabled when RTCP reports are found for matching SIP session(s).
 
+When sufficient metrics are provided, a per-stream MOS is calculated and Charts presented.
+
 ### Supported Reports
 * RTCP SR (JSON)
 * RTCP RR (JSON)
