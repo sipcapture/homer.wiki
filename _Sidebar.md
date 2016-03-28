@@ -48,8 +48,10 @@ Agent Examples (LOGS):
   * [[HEPipe|Examples:-hepipe]]
 
 ------------
+
 HEP Proxy:
-  * [[OpenSIPS HEP Switch|Examples:-OpenSIPS-Hepswitch]]
+  * [[OpenSIPS HEP Switch|Examples:-opensips-hepswitch]]
+
 ------------
 
 Other Examples:
