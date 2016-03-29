@@ -4,7 +4,7 @@
 
 ### OpenSIPS as HEP Proxy/Switch
 
-In OpenSIPS 2.2, the whole SIP capturing process was dramatically re-worked, to make it more flexible, higher performance and more powerful. The re-work covers the whole SIP capturing flow, from the filtering traffic and  packing into HEP, to the routing HEP and storing it into the database. The existing sip_trace and sip_capture modules were re-designed and the new [proto_hep module](http://www.opensips.org/html/docs/modules/2.2.x/proto_hep) added to sync the implementation around the HEP protocol.
+In OpenSIPS 2.2, the whole SIP capturing process was dramatically re-worked, to make it more flexible, higher performance and more powerful. The re-work covers the whole SIP capturing flow, from the filtering traffic and  packing into HEP, to the routing HEP and storing it into the database. The existing sip_trace and sip_capture modules were re-designed and the new [proto_hep module](http://www.opensips.org/html/docs/modules/2.2.x/proto_hep) added to sync the implementation around the [HEP](https://github.com/sipcapture/HEP/blob/master/docs/draft-dubovikov-eep-hep-00.pdf) protocol.
 
 The new approach is more flexible as the sip trace module comes with a simpler logic in how to filter and select the traffic (message, transaction, dialog level). Introducing the concept of traceID gives more flexibility when comes  to decide where to send the filtered traffic (to HEP, to DB, to SIP). Any combination of filters and destination is now possible, allowing the implementation of any complex tracing and capturing scenario.
 
@@ -13,7 +13,7 @@ The performance of the whole capturing process was also increased by using async
 ### HEP Proxying
 OpenSIPS 2.2 comes with a new radical concept: **HEPv3 Proxying**
 
-The HEP implementation in OpenSIPS is now more powerful - the script gives the possibility to access the HEP information, to change the HEP headers and to proxy further any incoming HEP traffic. The ability to act as HEP proxy/switch is the answer to heavy-load and complex capturing scenarios. 
+The [HEP](https://github.com/sipcapture/HEP) implementation in OpenSIPS is now more powerful - the script gives the possibility to access the HEP information, to change the HEP headers and to proxy further any incoming HEP traffic. The ability to act as HEP proxy/switch is the answer to heavy-load and complex capturing scenarios. 
 
 Considering all these improvements, OpenSIPS now puts on the table new ways for building advanced capturing architecture. If until now the capturing node could only store messages in the database, not being able to do anything else since it was not possible to make a difference between sip and hep messages, with the new additions one can also choose to route the hep messages to different destinations based on different factors or store hep messages directly into the database, leaving the script available for different type of processing. 
 
