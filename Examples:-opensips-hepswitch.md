@@ -4,7 +4,7 @@
 
 ### OpenSIPS as HEP Proxy/Switch
 
-In OpenSIPS 2.2, the whole SIP capturing process was dramatically re-worked, to make it more flexible, higher performance and more powerful. The re-work covers the whole SIP capturing flow, from the filtering traffic and  packing into HEP, to the routing HEP and storing it into the database. The existing sip_trace and sip_capture modules were re-designed and the new proto_hep module added to sync the implementation around the HEP protocol.
+In OpenSIPS 2.2, the whole SIP capturing process was dramatically re-worked, to make it more flexible, higher performance and more powerful. The re-work covers the whole SIP capturing flow, from the filtering traffic and  packing into HEP, to the routing HEP and storing it into the database. The existing sip_trace and sip_capture modules were re-designed and the new [proto_hep module](http://www.opensips.org/html/docs/modules/2.2.x/proto_hep) added to sync the implementation around the HEP protocol.
 
 The new approach is more flexible as the sip trace module comes with a simpler logic in how to filter and select the traffic (message, transaction, dialog level). Introducing the concept of traceID gives more flexibility when comes  to decide where to send the filtered traffic (to HEP, to DB, to SIP). Any combination of filters and destination is now possible, allowing the implementation of any complex tracing and capturing scenario.
 
@@ -29,5 +29,4 @@ in [sip_capture module](http://www.opensips.org/html/docs/modules/2.2.x/sipcaptu
 * the [sip_capture module](http://www.opensips.org/html/docs/modules/2.2.x/sipcapture) now transformed into a fully hep-aware node capable of not only storing messages in the databases, but also acting as a hep proxy, forwarding messages to various hep destinations using the [hep_relay](http://www.opensips.org/html/docs/modules/2.2.x/sipcapture#id294645) function. The routing is done the same way as the sip routing allowing using all the routing modules has right now. What is more, for the third version of the protocol it is very easy to [modify the hep chunks](http://www.opensips.org/html/docs/modules/2.2.x/sipcapture#id294455) from the script before storing/forwarding the message.
 
 * the [sip_capture module](http://www.opensips.org/html/docs/modules/2.2.x/sipcapture) can turn your capturing node into a hep proxy - we have also defined a new parameter called the hep_route through which one can define a special route through which all the hep messages [should go](http://www.opensips.org/html/docs/modules/2.2.x/sipcapture#id293867). The major advantage this route brings is that the payload of the message is not parsed, saving precious time. Capturing messages from this route is not allowed since you don’t have a parsed message. Also this parameter brings you the possibility to store hep messages directly into the database, without going through the script at all.
-
 
