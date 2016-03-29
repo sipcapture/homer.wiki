@@ -1,5 +1,7 @@
 ![](http://i.imgur.com/MoOOI23.png)
 
+# ![](https://camo.githubusercontent.com/4c11a8ce3d35b471526781bf90d7a636a5e53488/687474703a2f2f692e696d6775722e636f6d2f5253556c4652612e676966)
+
 ### OpenSIPS as HEP Proxy/Switch
 
 In OpenSIPS 2.2, the whole SIP capturing process was dramatically re-worked, to make it more flexible, higher performance and more powerful. The re-work covers the whole SIP capturing flow, from the filtering traffic and  packing into HEP, to the routing HEP and storing it into the database. The existing sip_trace and sip_capture modules were re-designed and the new proto_hep module added to sync the implementation around the HEP protocol.
