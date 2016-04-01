@@ -9,6 +9,7 @@ Use the right menu to browse our help topics, examples and guides to learn how t
 <img src="http://i.imgur.com/giIprmp.png" />
 <br>
 
+![](http://i.imgur.com/DdnUXe6.gif)
 
 #### SIPCAPTURE Projects
 
