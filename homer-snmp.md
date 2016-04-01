@@ -2,7 +2,7 @@
 
 ### Monitoring HOMER via SNMP
 
-The projects provides component [homer-snmp](https://github.com/sipcapture/homer-snmp) to bridge the SIPCAPTURE API and return queries via SNMP
+The OMER project provides modular component [homer-snmp](https://github.com/sipcapture/homer-snmp) to support SNMP
 
 ### Usage
 
