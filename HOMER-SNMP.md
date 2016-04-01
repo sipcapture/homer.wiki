@@ -1,8 +1,8 @@
 
 
-### Monitoring HOMER via SNMP
+### Monitoring HOMER using SNMP
 
-The OMER project provides modular component [homer-snmp](https://github.com/sipcapture/homer-snmp) to support SNMP
+The HOMER project provides modular component [homer-snmp](https://github.com/sipcapture/homer-snmp) to support SNMP
 
 ### Usage
 
