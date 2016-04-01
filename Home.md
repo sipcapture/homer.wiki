@@ -5,11 +5,14 @@
 ## Welcome to the SIPCAPTURE WIKI!
 Use the right menu to browse our help topics, examples and guides to learn how to [setup HOMER](https://github.com/sipcapture/homer/wiki/Quick-Install), configure [capture agents](https://github.com/sipcapture/homer/wiki/Examples%3A-Captagent4) with secure [encryption](https://github.com/sipcapture/homer/wiki/hepstunnel), ship [custom logs](https://github.com/sipcapture/homer/wiki/Examples%3A-hepipe.js), custom [statistics](https://github.com/sipcapture/homer/wiki/Example%3A-CustomStats) and more! :point_right:
 
-<br>
-<img src="http://i.imgur.com/giIprmp.png" />
-<br>
+<p align="center">
+<img src="http://i.imgur.com/DdnUXe6.gif" />
 
-![](http://i.imgur.com/DdnUXe6.gif)
+<br/>
+
+<img src="http://i.imgur.com/giIprmp.png" />
+</p>
+
 
 #### SIPCAPTURE Projects
 
