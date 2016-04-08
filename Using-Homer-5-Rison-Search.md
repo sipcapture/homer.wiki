@@ -2,13 +2,13 @@
 
 ![splitter](http://i.imgur.com/lytn4zn.png)
 
-## Rison Search Parameters
+## RISON Search Parameters
 
 Homer 5 results page accepts and supports optional "rison" URL parameters
 
 ### Example URL + Rison
 <pre>
-http://homer/#result?query=(trancall:'true',start:'1450529267',end:'1450538873',search_ruri_user:'1234')
+#result?query=(trancall:'true',starts:'1450529267',endts:'1450538873',search_ruri_user:'1234')
 </pre>
 
 ### Available fields:
@@ -22,8 +22,8 @@ tranrest
 
 * Time Range
 <pre>
-startts / endts
-startdate /enddate
+startts / endts (timestamp)
+startdate /enddate (date object)
 </pre>
 
 * Session Parameters
