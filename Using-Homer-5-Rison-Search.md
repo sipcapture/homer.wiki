@@ -8,7 +8,7 @@ Homer 5 Search **#result** page accepts and supports optional "rison" URL parame
 
 ### Example URL + Rison
 <pre>
-#result?query=(trancall:'true',starts:'1450529267',endts:'1450538873',search_ruri_user:'1234')
+#result?query=(trancall:'true',startts:'1450529267',endts:'1450538873',search_ruri_user:'1234')
 </pre>
 
 ### Available fields:
