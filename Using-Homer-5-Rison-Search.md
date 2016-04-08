@@ -4,7 +4,7 @@
 
 ## RISON Search Parameters
 
-Homer 5 results page accepts and supports optional "rison" URL parameters
+Homer 5 Search **#result** page accepts and supports optional "rison" URL parameters
 
 ### Example URL + Rison
 <pre>
