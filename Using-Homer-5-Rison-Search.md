@@ -1,14 +1,17 @@
+# __HOMER 5__ 
 
-# Rison Search Parameters
+![splitter](http://i.imgur.com/lytn4zn.png)
+
+## Rison Search Parameters
 
 Homer 5 results page accepts and supports optional "rison" URL parameters
 
-## Example URL + Rison
+### Example URL + Rison
 <pre>
 http://homer/#result?query=(trancall:'true',start:'1450529267',end:'1450538873',search_ruri_user:'1234')
 </pre>
 
-## Available fields:
+### Available fields:
 
 * Transaction Type
 <pre>
