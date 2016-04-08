@@ -104,6 +104,10 @@ Selecting an individual **Call-ID** from the results will open the Session detai
 
 <img src="http://i.imgur.com/AT4YvxGh.png" width=600>
 
+##### RISON Parameters
+Search results can be tailored using optional [RISON Parameters](https://github.com/sipcapture/homer/wiki/Using-Homer-5-Rison-Search)
+
+
 ##### Grid Options
 The search results grid and __column visibility__ can be customized to match the user preference using the embedded menu at the __top-right__ border of the grid itself presenting the available fields for display:
 
