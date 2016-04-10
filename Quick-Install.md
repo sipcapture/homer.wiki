@@ -19,10 +19,13 @@ This document provides guidance, packages and details to get HOMER 5 installed
 
 
 -------------
-### ![](http://i.imgur.com/UnrNUnZ.png) Installer Script __(Debian Only)__
+### ![](http://i.imgur.com/UnrNUnZ.png) Installer Script __(BETA + Debian Only)__
 A "quick and dirty" installer is available for [testing and feedback](https://github.com/sipcapture/homer/blob/master/utils/install.sh)
+<pre>
+curl --silent --location https://raw.githubusercontent.com/sipcapture/homer/master/utils/install.sh | bash -
+</pre>
 
-__NOTE: Manual database memory settings required!__
+__NOTE: Manual database [optimization and memory settings](https://github.com/sipcapture/homer-api/blob/master/examples/mysql/sipcapture.cnf) required!__
 
 ###  ![](http://i.imgur.com/UnrNUnZ.png) Manual Setup from Source _(advanced)_
 
