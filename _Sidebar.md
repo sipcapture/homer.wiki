@@ -35,7 +35,7 @@
 ![](https://camo.githubusercontent.com/4c11a8ce3d35b471526781bf90d7a636a5e53488/687474703a2f2f692e696d6775722e636f6d2f5253556c4652612e676966)
 
 HEP/EEP Agent Examples:
-  * [[CaptAgent 4|Examples:-Captagent4]]
+  * [[CaptAgent|https://github.com/sipcapture/captagent/wiki/Installation]]
   * [[Kamailio|Examples:-Kamailio]]
   * [[OpenSIPS|Examples:-OpenSIPS]]
   * [[FreeSwitch|Examples:-FreeSwitch]]
