@@ -105,25 +105,16 @@ make centos-6-x86_64.homer.rpm
 -------------
 ##### DEB Build
 ```
-sudo apt-get install git build-essential autoconf -y
-cd /usr/src/
-git clone https://github.com/sipcapture/homer.git
-cd homer
-git submodule init
-git submodule update --init --recursive
-git submodule foreach git pull origin master
-autoreconf -if
-mkdir -p build
-cd build
-../configure --enable-deb
-make setup.sh
-export PATH=/usr/local/bin:/usr/local/sbin:/bin:/sbin:/usr/bin:/usr/sbin:/root/bin
-sudo ./setup.sh
+# Generate DEB Package
+cd /usr/src
+git clone https://github.com/lmangani/homer-installer
+cd homer-installer
+./generate_deb.sh
+# Install DEB Package
+dpkg -i ./homer-installer_5.0.5-1_amd64.deb
+apt-get -f install
 ```
-###### Debian 8 (Jessie)
-```
-make debian-jessie-x86_64.homer.deb
-```
+
 -------------
 
 
