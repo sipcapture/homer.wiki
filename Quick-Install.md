@@ -7,12 +7,12 @@ This document provides guidance, packages and details to get HOMER 5 installed
 ![splitter](http://i.imgur.com/lytn4zn.png)
 ##### Choose your preferred installation method:
 * [Docker Image](https://github.com/sipcapture/homer/wiki/Docker-Install)
-* [Debian Installer](https://github.com/sipcapture/homer/wiki/Quick-Install#-installer-script-debian-only)
+* [Install Script](https://github.com/sipcapture/homer/wiki/Quick-Install#-installer-script-debian-only)
 * [Debian Package](https://github.com/lmangani/homer-installer)
+* [Puppet Module](https://github.com/giavac/giavac-homer)
 * [Manual Installation](https://github.com/sipcapture/homer/wiki/Quick-Install#-manual-setup-from-source-advanced)
 * [Pre-Built Packages](https://github.com/sipcapture/homer/wiki/Package-Install#-automated-installation-work-in-progress)
 * [Self-Built Packages](https://github.com/sipcapture/homer/wiki/Package-Install#-build-custom-packages-advanced)
-* [Puppet Module](https://github.com/giavac/giavac-homer)
 
 
 <br/>
