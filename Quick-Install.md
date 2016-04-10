@@ -27,6 +27,8 @@ curl --silent --location https://raw.githubusercontent.com/sipcapture/homer/mast
 
 __NOTE: Manual database [optimization and memory settings](https://github.com/sipcapture/homer-api/blob/master/examples/mysql/sipcapture.cnf) required!__
 
+-------------
+
 ###  ![](http://i.imgur.com/UnrNUnZ.png) Manual Setup from Source _(advanced)_
 
 **Warning!** The Manual Setup procedure requires ability to carefully read and interpret technical instructions, possession of linux skills, basic understanding of our solution and software elements in order to be executed, and goodwill - If you are not sure, please use one of our ready packages instead.
