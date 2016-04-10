@@ -15,9 +15,16 @@ This document provides guidance and details to get HOMER 5 installed using pre-b
 -------------------
 
 ## ![](http://i.imgur.com/UnrNUnZ.png) Automated Installation _(work in progress)_
-Ready Packages are provided as DEB _(Debian7/8, Ubuntu)_ and RPM _(CentOS6/7, RHEL)_ 
 
-*WORK IN PROGRESS! PLEASE BUILD PACKAGE USING INSTRUCTIONS BELOW*
+#### DEB: 
+###### Debian 7/8, Ubuntu Server 14.04 (NEEDS TESTING)
+A debian installer package is provided for assisted-installation in a two step process. Ignore missing dependencies, they will be addressed by the last command in the sequence below:
+<pre>
+wget https://cdn.rawgit.com/lmangani/homer-installer/master/homer-installer_5.0.5-1_amd64.deb
+dpkg -i ./homer-installer_5.0.5-1_amd64.deb
+apt-get -f install
+</pre>
+
 <!--
 
 *NOTE: This RC is still a work in progress in terms of packaging, please report issues using the main HOMER project tracker. Packages expect a vanilla/clean system!*
