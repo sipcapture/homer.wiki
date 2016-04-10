@@ -17,13 +17,14 @@ This document provides guidance, packages and details to get HOMER 5 installed
 
 
 -------------
+### ![](http://i.imgur.com/UnrNUnZ.png) Installer Script __(Debian Only)__
+A "quick and dirty" installer is available for [testing and feedback](https://github.com/sipcapture/homer/blob/master/utils/install.sh)
+
+__NOTE: Manual database memory settings required!__
 
 ###  ![](http://i.imgur.com/UnrNUnZ.png) Manual Setup from Source _(advanced)_
 
 **Warning!** The Manual Setup procedure requires ability to carefully read and interpret technical instructions, possession of linux skills, basic understanding of our solution and software elements in order to be executed, and goodwill - If you are not sure, please use one of our ready packages instead.
-
-#### Installer Script __(Debian Only)__
-A "quick and dirty" installer is available for [testing and feedback](https://github.com/sipcapture/homer/blob/master/utils/install.sh)
 
 ##### ![](http://i.imgur.com/utpYKik.png) GIT Setup
 All projects required to build HOMER can be downloaded as submodules from our master repository
