@@ -22,7 +22,7 @@ This document provides guidance, packages and details to get HOMER 5 installed
 
 -------------
 ### ![](http://i.imgur.com/UnrNUnZ.png) Installer Script __(BETA)__
-"Quick and Dirty" installer and installer packages are available for [testing and feedback](https://github.com/sipcapture/homer/blob/master/utils/install.sh) on the [homer-installer](https://github.com/lmangani/homer-installer) repository
+"Quick and Dirty" installer and installer packages are available on the [homer-installer](https://github.com/lmangani/homer-installer) repository
 
 ```
 bash <( curl -s https://cdn.rawgit.com/lmangani/homer-installer/master/homer_installer.sh )
