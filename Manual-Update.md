@@ -3,7 +3,7 @@ This guide provides a quick guide to update your __EXISTING__ Homer 5 setup to t
 
 _This guide is **NOT** intended for Homer 3.x to 5.x upgrades!_
 
-### Paths
+### Introduction
 An existing HOMER 5 setup can be updated to the latest available version by pulling and installing the latest UI+API versions, retaining the ```api/configuration.php``` and ```api/preferences.php``` files created during initial installation.
 
 ### Pull Latest & Update
