@@ -24,6 +24,7 @@ This document provides guidance, packages and details to get HOMER 5 installed
 ### ![](http://i.imgur.com/UnrNUnZ.png) Installer Script __(BETA)__
 "Quick and Dirty" installers and packages are available on the [homer-installer](https://github.com/sipcapture/homer-installer) repository
 
+To setup on vanilla/netinstall Debian8/CentOS7 simply execute:
 ```
 bash <( curl -s https://cdn.rawgit.com/sipcapture/homer-installer/master/homer_installer.sh )
 ```
