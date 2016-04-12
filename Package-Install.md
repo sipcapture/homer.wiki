@@ -16,18 +16,33 @@ This document provides guidance and details to get HOMER 5 installed using pre-b
 
 ## ![](http://i.imgur.com/UnrNUnZ.png) Automated Installation _(work in progress)_
 
+*NOTE: The Installer/Packages are still a work in progress, please report issues using the main HOMER project tracker. Packages expect a vanilla/clean system!*
+
 #### DEB: 
-###### Debian 7/8, Ubuntu Server 14.04 (NEEDS TESTING)
+###### Debian 8, Ubuntu Server 15 (NEEDS TESTING)
 A debian installer package is provided for assisted-installation in a two step process. Ignore missing dependencies, they will be addressed by the last command in the sequence below:
 <pre>
-wget https://cdn.rawgit.com/lmangani/homer-installer/master/homer-installer_5.0.5-1_amd64.deb
+wget https://cdn.rawgit.com/sipcapture/homer-installer/master/latest/homer-installer_5.0.5-1_amd64.deb
 dpkg -i ./homer-installer_5.0.5-1_amd64.deb
 apt-get -f install
 </pre>
 
+#### RPM: 
+###### CentOS 7 (NEEDS TESTING)
+A CentOS installer package is provided for assisted-installation. The installer might interactively prompt for mysql credentials during execution:
+<pre>
+yum -y install wget
+wget http://dev.mysql.com/get/mysql57-community-release-el7-7.noarch.rpm
+yum -y localinstall mysql57-community-release-el7-7.noarch.rpm
+wget http://download.opensuse.org/repositories/home:/kamailio:/v4.4.x-rpms/CentOS_7/home:kamailio:v4.4.x-rpms.repo -O /etc/yum.repos.d/kamailio.repo
+wget https://cdn.rawgit.com/sipcapture/homer-installer/master/latest/homer-installer-5.0.5-1.x86_64.rpm
+yum install homer-installer-5.0.5-1.x86_64.rpm
+</pre>
+
+
+
 <!--
 
-*NOTE: This RC is still a work in progress in terms of packaging, please report issues using the main HOMER project tracker. Packages expect a vanilla/clean system!*
 
 #### RPM: 
 ###### CentOS 6/7, RHEL 6/7
