@@ -4,7 +4,8 @@
 # __HOMER 5__ Setup
 This document provides guidance, packages and details to get HOMER 5 installed
 
-![splitter](http://i.imgur.com/lytn4zn.png)
+<img src="http://i.imgur.com/9AN08au.gif" width=100% height=50 >
+
 ##### Choose your preferred installation method:
 * [Install Script](https://github.com/sipcapture/homer-installer)
 * [Docker Image](https://github.com/sipcapture/homer/wiki/Docker-Install)
@@ -17,7 +18,8 @@ This document provides guidance, packages and details to get HOMER 5 installed
 > ##### If you use HOMER in production or for business, please kindly consider [supporting the project development and documentation with a donation](https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=donation%40sipcapture%2eorg&lc=US&item_name=SIPCAPTURE&no_note=0&currency_code=EUR&bn=PP%2dDonationsBF%3abtn_donateCC_LG%2egif%3aNonHostedGuest).
 
 
--------------
+<img src="http://i.imgur.com/9AN08au.gif" width=100% height=50 >
+
 ### ![](http://i.imgur.com/UnrNUnZ.png) Installer Script __(easy)__
 "Quick and Dirty" installers and packages are available on the [homer-installer](https://github.com/sipcapture/homer-installer) repository
 
@@ -30,7 +32,8 @@ __NOTE: Manual system and database [optimization and memory settings](https://gi
 
 
 
--------------
+<img src="http://i.imgur.com/9AN08au.gif" width=100% height=50 >
+
 
 ###  ![](http://i.imgur.com/UnrNUnZ.png) Manual Setup from Source _(advanced)_
 
