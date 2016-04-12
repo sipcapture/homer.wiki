@@ -4,8 +4,6 @@
 # __HOMER 5__ Setup
 This document provides guidance, packages and details to get HOMER 5 installed
 
-<img src="http://i.imgur.com/9AN08au.gif" width=100% height=50 >
-
 ##### Choose your preferred installation method:
 * [Install Script](https://github.com/sipcapture/homer-installer)
 * [Docker Image](https://github.com/sipcapture/homer/wiki/Docker-Install)
