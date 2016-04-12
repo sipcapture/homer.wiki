@@ -22,15 +22,14 @@ This document provides guidance, packages and details to get HOMER 5 installed
 
 -------------
 ### ![](http://i.imgur.com/UnrNUnZ.png) Installer Script __(BETA)__
-"Quick and Dirty" installer and installer packages are available on the [homer-installer](https://github.com/sipcapture/homer-installer) repository
+"Quick and Dirty" installers and packages are available on the [homer-installer](https://github.com/sipcapture/homer-installer) repository
 
 ```
 bash <( curl -s https://cdn.rawgit.com/sipcapture/homer-installer/master/homer_installer.sh )
 ```
-__NOTE: Manual database [optimization and memory settings](https://github.com/sipcapture/homer-api/blob/master/examples/mysql/sipcapture.cnf) might be required!__
+__NOTE: Manual system and database [optimization and memory settings](https://github.com/sipcapture/homer-api/blob/master/examples/mysql/sipcapture.cnf) might be required!__
 
 
-###### deb/rpm Installer packages are available on the [homer-installer](https://github.com/sipcapture/homer-installer) repository
 
 
 -------------
