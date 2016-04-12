@@ -18,6 +18,6 @@ cp -r ./homer-api/api/* $WEBPATH/api
 ```
 
 ### WARNING
-Please do *ALWAYS* make sure your browser cache is fully cleared or disabled after upgrading your H5 UI+API to avoid odities, issues and inconsistencies with the code & libraries _(CTRL+SHIFT+RELOAD for most)_
+Please do *ALWAYS* make sure your browser cache is fully cleared or disabled after upgrading your H5 UI+API to avoid odities, issues and inconsistencies with the code & libraries _(try Incognito Mode if in doubt)_
 
 ----------------
