@@ -1,5 +1,5 @@
 
-<img src="http://i.imgur.com/Zd6tCxNh.png">
+<center><img src="http://i.imgur.com/Zd6tCxNh.png" width=500></center>
 
 # __HOMER 5__ Setup
 This document provides guidance, packages and details to get HOMER 5 installed
