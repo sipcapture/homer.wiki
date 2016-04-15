@@ -65,7 +65,7 @@ Extra Examples:
   * [[Kamailio-webRTC|Examples:-Kamailio-webrtc]]
   * [[Cloudshark Export|Examples:-Cloudshark]]
   * [[Encrypted HEP Tunneling|hepstunnel]]
-  * [[SNMP Monitoring|homer-snmp]]
+  * [[SNMP Monitoring|https://github.com/sipcapture/homer-snmp]]
   * [[FreeSWITCH ESL Monitoring|https://github.com/sipcapture/hepipe.js/tree/master/esl]]
 
 
