@@ -45,4 +45,4 @@ Disabled sip capturing on internal
 
 ### ESL Integration (beta)
 
-[hepipe.js](https://github.com/sipcapture/hepipe.js/blob/master/hepipe-esl.js) provides **experimental** support for FreeSWITCH ESL integration for call quality reports feeding to HOMER 5. If you test or extend this feature please share your feedback!
+[hepipe.js](https://github.com/sipcapture/hepipe.js/blob/master/esl/hepipe-esl.js) provides **experimental** support for FreeSWITCH ESL integration for call quality reports feeding to HOMER 5. If you test or extend this feature please share your feedback!
