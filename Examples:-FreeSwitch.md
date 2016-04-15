@@ -3,6 +3,8 @@
 
 Freeswitch ships with an integrated HEP Capture Agent designed to work with HOMER
 
+**UPDATE: FreeSwitch is being updated to support HEP2/3 pending PR**
+
 ### Global Configuration
 To enable HEP capturing, open sofia.conf.xml and set capture-server param
 
@@ -39,3 +41,8 @@ freeswitch@fsnode04> sofia profile internal capture off
  
 Disabled sip capturing on internal
 ``` 
+
+
+### ESL Integration (beta)
+
+[hepipe.js](https://github.com/sipcapture/hepipe.js/blob/master/hepipe-esl.js) provides **experimental** support for FreeSWITCH ESL integration for call quality reports feeding to HOMER 5. If you test or extend this feature please share your feedback!
