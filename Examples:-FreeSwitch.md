@@ -3,7 +3,7 @@
 
 Freeswitch ships with an integrated HEP Capture Agent designed to work with HOMER
 
-**UPDATE: FreeSwitch is being updated to support HEP2/3 pending PR**
+**FreeSwitch HEP3/EEP latest support available in 1.7+ only**
 
 ### Global Configuration
 To enable HEP capturing, open sofia.conf.xml and set capture-server param
