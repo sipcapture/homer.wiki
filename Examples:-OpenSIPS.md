@@ -1,5 +1,7 @@
 ![](http://i.imgur.com/MoOOI23.png)
 
+## OpenSIPS 2.2 as HEP/EEP Switch
+Please see the [dedicated wiki page](https://github.com/sipcapture/homer/wiki/Examples%3A-opensips-hepswitch)
 ## OpenSIPS as Homer Capture server
 
 Homer's sipcapture module allows OpenSIPS to operate as a robust and scalable SIP sampling/capture server 
