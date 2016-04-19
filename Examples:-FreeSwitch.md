@@ -16,8 +16,6 @@ Freeswitch 1.7 (master git) has support for HEPv2 and HEPv3. The new syntax is:
 
 ```
 <param name="capture-server" value="udp:homer.domain.com:5060;hep=3;capture_id=100"/>
-
-
 ```
 open internal.xml and change sip-capture param to "yes"
 ```
