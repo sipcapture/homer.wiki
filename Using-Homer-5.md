@@ -172,5 +172,31 @@ In Homer add several ALIASES with the exact same NAME:
 
 <img src="http://i.imgur.com/HdtvN3D.png" width=600 />
 
+## Session Correlation
+
+WEBHOMER CFLOW: B2BUA Call Correlation
+
+In order for HOMER to correlate call legs forked by a B2BUA, configure ```api/preferences.php``` with the appropriate correlation logic:
+
+#### Call-ID Suffix
+<pre>
+      /* BLEG DETECTION */
+      define('BLEGDETECT', 1); /* always detect BLEG leg in CFLOW/PCAP*/
+      define('BLEGCID', "b2b"); /* options: x-cid, b2b */
+      define('BLEGTAIL', "_b2b-1"); /* session-ID correlation suffix for SPCE b2b mode */
+</pre>
+#### X-CID
+If your network/signaling provide a Custom header for session correlation _(ie: X-CID)_ Homer can leverage it to match call legs.
+<pre>
+      /* BLEG DETECTION */
+      define('BLEGDETECT', 1); /* always detect BLEG leg in CFLOW/PCAP*/
+      define('BLEGCID', "x-cid"); /* options: x-cid, b2b */
+</pre>
+
+To define a custom header to correlate A-leg with B-leg, configure the ```callid_aleg_header``` in SIPCAPTURE module. The field will accept a single item or a list of headers, separated by semicolon, e.g. ```"X-CID0;X-CID1"``` (First match wins)
+
+<pre>
+     modparam("sipcapture", "callid_aleg_header", "X-Custom-Header;X-CID")
+</pre>
 
 ## To be continued....
