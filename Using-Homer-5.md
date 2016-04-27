@@ -186,7 +186,7 @@ In order for HOMER to automatically match and correlate separate call legs forke
 
 
 #### X-CID
-Custom headers _(ie: X-CID)_ can be leveraged in HOMER for session correlation using the dedicated mode:
+Custom headers _(ie: X-CID)_ can be leveraged in HOMER for session correlation:
 <pre>
       /* BLEG DETECTION */
       define('BLEGDETECT', 1); /* always detect BLEG leg in CFLOW/PCAP*/
