@@ -196,9 +196,12 @@ Custom headers _(ie: X-CID)_ can be leveraged in HOMER for session correlation:
 To define a custom header to correlate A-leg with B-leg, configure the ```callid_aleg_header``` in SIPCAPTURE module configuration ```kamailio.conf```
 
 <pre>
-     modparam("sipcapture", "callid_aleg_header", "X-Custom-Header;X-CID")
+     modparam("sipcapture", "callid_aleg_header", "X-CID")
 </pre>
 
-The field will accept a single item or a list of headers, separated by semicolon, e.g. ```"X-CID0;X-CID1"``` 
+The field will accept a single value or a list of headers, separated by semicolon:
+<pre>
+     modparam("sipcapture", "callid_aleg_header", "X-CID0;X-CID1")
+</pre> 
 
 ## To be continued....
