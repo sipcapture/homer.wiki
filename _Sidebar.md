@@ -21,6 +21,7 @@
     * [[Visualizers|Using-Homer-5#visualizers]]
     * [[Alarms|Using-Homer-5#alarms]]
     * [[Aliases|Using-Homer-5#aliases]]
+    * [[Correlation|Using-Homer-5#session-correlation]]
     * [[QoS Reports|Using-Homer-5-QoS-Reports]]
     * [[Rison Parameters|Using-Homer-5-Rison-Search]]
 
