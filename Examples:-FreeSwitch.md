@@ -48,6 +48,11 @@ freeswitch@fsnode04> sofia profile internal capture off
 Disabled sip capturing on internal
 ``` 
 
+### B2BUA Correlation
+To correlate B2BUA legs set the following before bridging the second leg:
+```
+      <action application="set" data="sip_h_X-cid=${sip_call_id}"/>
+```
 
 ### ESL Integration (beta)
 
