@@ -193,7 +193,7 @@ Custom headers _(ie: X-CID)_ can be leveraged in HOMER for session correlation:
       define('BLEGCID', "x-cid"); /* options: x-cid, b2b */
 </pre>
 
-To define a custom header to correlate A-leg with B-leg, configure the ```callid_aleg_header``` in SIPCAPTURE module.
+To define a custom header to correlate A-leg with B-leg, configure the ```callid_aleg_header``` in SIPCAPTURE module configuration ```kamailio.conf```
 
 <pre>
      modparam("sipcapture", "callid_aleg_header", "X-Custom-Header;X-CID")
