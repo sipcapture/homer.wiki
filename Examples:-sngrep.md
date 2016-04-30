@@ -8,13 +8,13 @@ Irontec's awesome *sngrep* 1.x+ introduces command line option (-H) and settings
 * ```-q or --quiet```: Don't print captured dialogs in no interface mode
 
 ### Example: SIP
-Capture all SIP packets from all devices that has source or destination port 5060 and send to Homer
+Mirror all SIP packets from all devices with src||dst port 5060 to Homer
 <pre>
 sngrep port 5060 -H udp:10.10.10.10:9060 --no-interface -q
 </pre>
 
 ### Example: TLS
-Capture all SIP/TLS packets from all devices that has source or destination port 5061 and send to Homer
+Mirror all SIP/TLS packets from all devices with src||dst port 5060 to Homer
 <pre>
 sngrep port 5061 -k ./privkey.pem -H udp:10.10.10.10:9060 --no-interface -q
 </pre>
