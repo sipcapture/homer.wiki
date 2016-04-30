@@ -13,4 +13,10 @@ Capture all SIP packets from all devices that has source or destination port 506
 sngrep port 5060 -H udp:10.10.10.10:9060 --no-interface -q
 </pre>
 
+### TLS Example
+Capture all SIP/TLS packets from all devices that has source or destination port 5061 and send to Homer
+<pre>
+sngrep port 5061 -k ./privkey.pem -H udp:10.10.10.10:9060 --no-interface -q
+</pre>
+
 For further information please visit the [sngrep](https://github.com/irontec/sngrep/wiki#how-to-use) wiki.
