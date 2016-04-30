@@ -14,7 +14,7 @@ sngrep port 5060 -H udp:10.10.10.10:9060 --no-interface -q
 </pre>
 
 ### Example: TLS
-Mirror all SIP/TLS packets from all devices with src||dst port 5060 to Homer
+Mirror all SIP/TLS packets from all devices with src||dst portrange 5060-5061 to Homer
 <pre>
 sngrep portrange 5060-5061 -k ./privkey.pem -H udp:10.10.10.10:9060 --no-interface -q
 </pre>
