@@ -16,7 +16,9 @@ sngrep port 5060 -H udp:10.10.10.10:9060 --no-interface -q
 ### Example: TLS
 Mirror all SIP/TLS packets from all devices with src||dst port 5060 to Homer
 <pre>
-sngrep port 5061 -k ./privkey.pem -H udp:10.10.10.10:9060 --no-interface -q
+sngrep portrange 5060-5061 -k ./privkey.pem -H udp:10.10.10.10:9060 --no-interface -q
 </pre>
+
+<img src="http://i.imgur.com/dId782W.png" />
 
 For further information please visit the [sngrep](https://github.com/irontec/sngrep/wiki#how-to-use) wiki.
