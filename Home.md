@@ -1,6 +1,4 @@
-<p align="left">
-<img src="http://i.imgur.com/NFTIglx.gif"/>
-</p>
+
 
 ## Welcome to the SIPCAPTURE WIKI!
 
