@@ -1,5 +1,6 @@
 [[Homer 5 Wiki|Home]]
 
+<img src="http://i.imgur.com/NFTIglx.gif" width=120/><br>
 <img src="http://i.imgur.com/4LI7EJl.png" width=120 />
 
 * [[How-to Install|Quick-Install]]
