@@ -1,4 +1,6 @@
-
+<p align="right">
+<img src="http://i.imgur.com/NFTIglx.gif"/>
+</p>
 # Using Homer 5.x
 This guide provides a quick application breakdown for old and new users
 
