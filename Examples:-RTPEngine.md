@@ -20,7 +20,7 @@ Configure RTPEngine to send RTCP reports to Homer using the same HEP settings yo
 
 ![](http://i.imgur.com/cWB7eWh.png)
 
-##### Example HEP Settings
+##### Example HEP Settings (command line)
 ```
  --homer=10.0.0.20:9060 
  --homer-protocol=udp  
@@ -33,6 +33,13 @@ Configure RTPEngine to send RTCP reports to Homer using the same HEP settings yo
 --silent-timeout=3600 --pidfile=/var/run/ngcp-rtpengine-daemon.pid \
 --table=0 --log-level=6 --log-facility=daemon --homer=10.0.0.20:9060 \
 --homer-id=999 --homer-protocol=udp
+```
+
+##### Example HEP Settings (rtpengine.default)
+```
+HOMER=10.0.0.20:9060
+HOMER_PROTOCOL=udp
+HOMER_ID=2099
 ```
 
 ##### Example RTCP Report
