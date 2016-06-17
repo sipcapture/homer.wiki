@@ -1,7 +1,7 @@
 # ![](http://www.asterisk.org/sites/asterisk/themes/asterisk/logo.png)
 
 
-Asterisk 12+ ships with HEP encapsulation support (res_hep) and is able to natively mirror its packets to a SIPCAPTURE Collector such as HOMER. Enabling the HEP feature is as simple as configuring ```/etc/asterisk/hep.conf```
+Asterisk 12+ ships with HEP encapsulation support (res_hep) and is able to natively mirror its packets to a SIPCAPTURE Collector such as HOMER. When using ```chan_pjsip``` enabling HEP features is as simple as configuring ```/etc/asterisk/hep.conf```
 
 Once configured and enabled, the module will begin forwarding all handled SIP packets to HOMER for handling.
 
