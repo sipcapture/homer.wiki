@@ -63,6 +63,9 @@ By default the "AND" logic is used when searching using multiple parameters - to
 Perform a search for sessions in a given time-range in a few mouse clicks:
 <img src="http://i.imgur.com/cwRmvHVh.png" width=600>
 
+
+Use the ```Query Limit``` parameter to determine the max. desired number of results.
+
 ##### Timezone Selection
 Searches and Search Results can automatically be translated to different timezone using the _drop-down_ menu included in the Time Range selector:
 
