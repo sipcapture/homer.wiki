@@ -25,7 +25,7 @@ https://github.com/sipcapture/homer-docker
 ```bash
 git clone https://github.com/sipcapture/homer-docker.git
 cd homer-docker
-docker-compose pull
+docker-compose build
 docker-compose up
 ```
 
