@@ -8,6 +8,19 @@ media traffic. It's meant to be used with the [Kamailio SIP proxy](http://www.ka
 
 RTPEngine mr4.4.1+ supports [HEP3](http://hep.sipcapture.org) Encapsulation and can mirror RTCP packets relayed between streams to **HOMER** complete with SIP correlation Call-IDs from the respective signaling session. 
 
+#### NGCP Users
+Users of the NGCP platform should enable HOMER support directly in their ```config.yml``` replacing the destination parameter with the correct HOMER HEP socket and applying with ```ngcpcfg apply```
+```
+...
+homer_rtcp_stats:
+    destination: 10.20.30.40:9070
+    enabled: yes
+    id: '2001'
+    protocol: udp
+...
+```
+
+
 ##### Parameters
 ```
  --homer=IP46:PORT           Address of Homer server for RTCP stats
