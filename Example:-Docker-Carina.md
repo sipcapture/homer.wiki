@@ -106,3 +106,8 @@ To run Homer 5 docker without dropping all settings and data on each upgrade, ma
 In case of issues with the HOMER 5 settings please consult the [HOMER 5 wiki](https://github.com/sipcapture/homer/wiki)
 
 In case of issues managing the Carina docker containers please consult the official [troubleshooting guide](https://getcarina.com/docs/troubleshooting/common-problems/) from Carina
+
+In case of issues with docker client/server version when using carina, try the following on the client side:
+```
+export DOCKER_API_VERSION=1.22
+```
