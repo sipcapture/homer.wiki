@@ -65,7 +65,7 @@ Extra Examples:
   * [[RTCP-XR Stats|Example:-RTCPXR]]
   * [[GEO IP Maps|Example:-GeoIP]]
   * [[Kamailio-webRTC|Examples:-Kamailio-webrtc]]
-  * [[Janus/Meetecho-WebRTC|Examples:-Janus-webrtc]]
+  * [[Janus/Meetecho-WebRTC|https://github.com/sipcapture/hepipe.js/tree/master/janus]]
   * [[Cloudshark Export|Examples:-Cloudshark]]
   * [[Encrypted HEP Tunneling|hepstunnel]]
   * [[SNMP Monitoring|https://github.com/sipcapture/homer-snmp]]
