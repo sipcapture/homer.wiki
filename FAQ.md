@@ -221,36 +221,9 @@ modparam("sipcapture", "authorization_column", "authorization")
 ----
 * **I have a lot of SIP traffic and some SIP messages are missing...**
 
-MySQL drops some INSERTS in HIGH traffic. Easy fix is to recompile MYSQL with INSERT DELAYED support for partitioning table:
-
+some tuning in my.cnf. i.e. increase innodb pool size
 ```
-=== modified file 'sql/ha_partition.h'
---- sql/ha_partition.h	2009-11-17 19:02:16 +0000
-+++ sql/ha_partition.h	2010-01-17 00:06:41 +0000
-@@ -53,7 +53,6 @@
-                                         HA_CAN_FULLTEXT | \
-                                         HA_DUPLICATE_POS | \
-                                         HA_CAN_SQL_HANDLER | \
--                                        HA_CAN_INSERT_DELAYED | \
-                                         HA_PRIMARY_KEY_REQUIRED_FOR_POSITION)
- class ha_partition :public handler
- {
-```
-
-http://bugs.mysql.com/bug.php?id=50393
-
-and activate insert delayed in kamailio.cfg
-
-```
-modparam("sipcapture", "db_insert_mode", 1)
-```
-
-and do some tunning in my.cnf:
-```
-delayed_insert_limit = 8000
-delayed_queue_size = 1000000
-delayed_insert_timeout = 600
-max_delayed_threads = 600
+innodb_buffer_pool_size = 8G
 ```
 
 and also your kernel kernel in /etc/sysctl.conf
@@ -263,47 +236,34 @@ net.core.rmem_max=67108864
 net.ipv4.udp_mem = 19257652
 ```
 
+and increase the udp receiver's buffer in your kamailio.conf
 
 ----
 * **Can we see a sample my.cnf?**
 
-Dome parameters maybe not be needed, but with following mysqld works fine :-)
+This is config for the system with 12 GB RAM:
 
 ```
 max_connections = 8000
-key_buffer = 512M
-myisam_sort_buffer_size = 128M
-join_buffer_size = 4M
-read_buffer_size = 4M
-sort_buffer_size = 8M
-table_cache = 1800
-thread_cache_size = 384
-wait_timeout = 7200
-connect_timeout = 10
-tmp_table_size = 64M
-max_heap_table_size = 64M
-max_allowed_packet = 64M
-max_connect_errors = 1000
-read_rnd_buffer_size = 524288
-bulk_insert_buffer_size = 8M
-query_cache_limit = 4M
-query_cache_size =128M
-query_cache_type = 1
-query_prealloc_size = 65536
-query_alloc_block_size = 131072
+tmp_table_size  = 32M
+thread_cache_size = 50
+query_cache_type = 0
+query_cache_size = 0
+max_heap_table_size = 4G
+open_files_limit = 65535
+table_definition_cache = 1024
+table_definition_cache = 1024
+table_open_cache = 2048
 
-thread_cache_size = 16
-open_files_limit = 24000
-table_open_cache = 1024
-read_rnd_buffer_size = 16M
-myisam_sort_buffer_size = 128M
-delayed_insert_limit = 8000
-delayed_queue_size = 1000000
-delayed_insert_timeout = 600
-max_delayed_threads = 600
-max_heap_table_size=2G
-# Try number of CPU's*2 for thread_concurrency
-thread_concurrency = 16
+#INNODB
+innodb_flush_method = O_DIRECT
+innodb_log_files_in_group = 2
+innodb_log_file_size = 500M
+innodb_flush_log_at_trx_commit = 2
+innodb_file_per_table = 1
+innodb_buffer_pool_size = 4G
+innodb_stats_on_metadata = 0
+innodb_file_format = barracuda
 
 ```
 
