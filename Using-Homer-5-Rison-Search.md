@@ -38,5 +38,9 @@ search_ruri_user
 search_from_user
 search_to_user
 search_pid_user
-search_orand
 </pre>
+
+  * AND / OR logic
+  <pre>
+  search_orand
+  </pre>
