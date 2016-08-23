@@ -28,6 +28,11 @@ startdate /enddate (date object)
 
 * Session Parameters
 <pre>
+limit
+</pre>
+
+* Search Parameters
+<pre>
 search_callid
 search_ruri_user
 search_from_user
