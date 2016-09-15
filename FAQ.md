@@ -26,6 +26,11 @@ Most likely someone raised and solved the same issue before - Enter <b>HOMER'S F
 Please update your GIT client to the latest version (ie: 1.7.2.5) and try again
 
 ----
+* **Geo Chart: Incompatible data table: Error: Table contains more columns than expected (Expecting 2 columns)**
+
+If you enabled ```#!define WITH_HOMER_GEO``` this message indicates no data/entries in geo table
+
+----
 * **I see search results, but when i click on a message it shows an empty window**
 
 Please upgrade Kamailio to 4.3+ and edit ```kamailio.cfg``` as follows :
