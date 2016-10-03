@@ -115,7 +115,7 @@ $ git submodule foreach git pull origin master
 
 * Configure & Install rotation script:
 	* Copy and ```chmod +x``` the scripts/ directory on your system _(ie: /opt/sipcapture/)_
-	* Configure Database credentials in both perl scripts based on your system
+	* Configure Database credentials in the rotation.ini based on your system
 	* Add rotation script to cron once a day _(scripts/homer_rotate)_ at low traffic time
 
         crontab -e -u root:
