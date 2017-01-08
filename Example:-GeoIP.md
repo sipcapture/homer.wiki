@@ -28,6 +28,12 @@ modparam("geoip", "path", "/usr/share/GeoIP/GeoIPCity.dat")
 #!define WITH_HOMER_GEO
 ```
 
+- Disable global sql_mode in MySQL (5.7+)
+Edit your ```my.cnf``` with the following parameter:
+```
+sql-modde="STRICT_TRANS_TABLES"
+```
+
 ### Test
 <img src="http://i.imgur.com/4IdE1pg.png" />
 
