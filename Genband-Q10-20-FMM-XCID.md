@@ -1,6 +1,7 @@
 # GENBAND Q10/Q10 SBC FMM X-CID
 
-### WARNING: THIS CODE IS NOT OFFICIAL OR TESTED! USE AT YOUR OWN RISK!
+### WARNING: THIS CODE IS NOT OFFICIAL OR EXTENSIVELY TESTED! 
+## USE AT YOUR OWN RISK!
 
 This fictional FMM rule example *SHOULD* copy the A-Leg Call-ID into an X-CID Header, leaked to to B-Leg for call correlation purposes:
 
