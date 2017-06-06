@@ -2,7 +2,7 @@
 
 ### WARNING: THIS CODE IS NOT OFFICIAL OR TESTED! USE AT YOUR OWN RISK!
 
-This fictional FMM rule example *SHOULD* copy the A-Leg Call-ID into an X-CID Header for correlation, leaked to other legs:
+This fictional FMM rule example *SHOULD* copy the A-Leg Call-ID into an X-CID Header, leaked to to B-Leg for call correlation purposes:
 
 ##### On Ingress:
 
