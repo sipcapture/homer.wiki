@@ -15,7 +15,7 @@ The next two commands save the value of the SIP header matched by the “xcid-hd
 which is specified using the context element “xcid-hdr-t.header.value”, in a message scope variable called “message.saved-xcid-hdr’.
 ```
 cli fmm action add save-xcid-hdr-a save
-cli fmm action edit save-xcid-hdr-a message.saved-xcid-hdr xcid-hdr.header.value
+ cli fmm action edit save-xcid-hdr-a message.saved-from-hdr xcid-hdr-t.header.value
 ```
 
 The following two commands create an action to insert the XCID header using the ingress Call-ID as value, 
