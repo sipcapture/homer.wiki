@@ -2,7 +2,7 @@
 
 ### WARNING: THIS CODE IS NOT OFFICIAL OR TESTED! USE AT YOUR OWN RISK!
 
-This fictional FMM rule example *SHOULD* copy the A-Leg Call-ID into a B-LEG X-CID Header for correlation.
+This fictional FMM rule example *SHOULD* copy the A-Leg Call-ID into an X-CID Header for correlation, leaked to other legs:
 
 ##### On Ingress:
 
@@ -17,8 +17,6 @@ which is specified using the context element “xcid-hdr-t.header.value”, in a
 cli fmm action add save-xcid-hdr-a save
 cli fmm action edit save-xcid-hdr-a message.saved-xcid-hdr xcid-hdr.header.value
 ```
-
-##### On Egress:
 
 The following two commands create an action to insert the XCID header using the ingress Call-ID as value, 
 saved using the previously populated variable var.message.saved-xcid-hdr
