@@ -26,3 +26,18 @@ cli fmm action add insert-xcid-hdr-a insert
 cli fmm action edit insert-xcid-hdr-a header.name "X-CID" var.message.saved-xcid-hdr 
 
 ```
+
+
+--------------
+
+### Full Script:
+```
+cli fmm trigger add xcid-hdr-t sip-header
+cli fmm trigger edit xcid-hdr-t method is("INVITE") msg.type is("request") header.name is("Call-ID")
+
+cli fmm action add save-xcid-hdr-a save
+cli fmm action edit save-xcid-hdr-a message.saved-from-hdr xcid-hdr-t.header.value
+
+cli fmm action add insert-xcid-hdr-a insert
+cli fmm action edit insert-xcid-hdr-a header.name "X-CID" value var.message.saved-xcid-hdr
+```
