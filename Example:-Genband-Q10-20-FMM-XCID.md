@@ -8,6 +8,21 @@ Thanks to Wayne Mills-Kidals for contributing this snippet!
 The following rule example will be triggered by INVITES and copy the A-Leg "Call-ID" header value into a new B-LEG "X-CID" Header, useful for call correlation purposes in HOMER and HEPIC:
 
 --------------
+### HOMER Config
+##### HOMER/preferences.php
+Enable ```x-cid``` style matching:
+```
+      /* BLEG DETECTION */
+      define('BLEGDETECT', 1); 
+      define('BLEGCID', "x-cid");
+```
+##### HOMER/kamailio.cfg
+Tell HOMER to match a specific X-CID format, in our Genband case "X-Cid"
+```
+modparam("sipcapture", "callid_aleg_header", "X-Cid")
+```
+
+--------------
 
 ### FMM RULE
 
