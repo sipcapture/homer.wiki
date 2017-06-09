@@ -1,9 +1,7 @@
-# GENBAND Q10/Q10 SBC FMM X-CID
-
-### WARNING: THIS CODE IS NOT OFFICIAL OR EXTENSIVELY TESTED! 
+# GENBAND S3/Q10/Q20/Q21: FMM X-CID
 ## USE AT YOUR OWN RISK!
 
-Thanks to Wayne Mills-Kidals for contributing this snippet!
+Thanks to Wayne Mills-Kidals for contributing this snippet for S3/Q10/Q20/Q21 version 9.1+
 
 The following rule example will be triggered by INVITES and copy the A-Leg "Call-ID" header value into a new B-LEG "X-CID" Header, useful for call correlation purposes in HOMER and HEPIC:
 
