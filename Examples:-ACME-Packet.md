@@ -1,5 +1,57 @@
 ## ORACLE/ACME Packet & Homer
 
+### IPFIX (new)
+
+ORACLE /ACME PACKET Net-Net SBCs features a built in "Capture Agent" using a custom IPFIX template to export SIP messages and Statistics in realtime from the core. HEPFIX converts IPFIX to HEP for HOMER and HEPIC without requiring port mirroring and switches/probes/agents.
+
+##### HEPFIX
+Install HEPFIX to translate IPFIX to HEP:
+```
+git clone https://github.com/sipcapture/hepfix.js
+cd hepfix.js
+npm install
+```
+Configure HEPFIX with the HOMER IP:PORT details in ```config.js```
+```
+{
+  ipfix_config: {
+    debug: false,
+    IPFIX_PORT: 4739
+  },
+  hep_config: {
+    debug: false,
+    HEP_SERVER: '10.0.0.123',
+    HEP_PORT: 9060,
+    HEP_ID: 2017,
+    HEP_PASS: 'oracme'
+  }
+}
+```
+Once completed, start HEPFIX:
+```
+nodejs hepfix.js
+```
+
+Next, configure your SBC comm-monitor to point at the HEPFIX IP and PORT
+```
+comm-monitor
+    state           enabled
+    qos-enable      enabled
+    sbc-grp-id      0
+    tls-profile
+    monitor-collector
+        address               192.168.122.1
+        port                  4739
+        network-interface     wancom0:0
+```
+
+<img src="https://camo.githubusercontent.com/266f73ec9fd3e9056f7ecdbeda4390a7ffffa8b4/687474703a2f2f692e696d6775722e636f6d2f45726b6a6939502e706e67">
+
+--------------
+
+
+### IPIP (obsolete)
+
 ORACLE / ACME ACLI provides a *"packet-trace"* command which can capture [RFC2003](https://tools.ietf.org/html/rfc2003) *(IP Encapsulation within IP)* SIP signaling on the Net-Net SBC and natively mirror it to your Homer SIP Capture server. 
 
 To configure, we need to create a capture receiver:
@@ -69,6 +121,7 @@ sip-manipulation
 The following table provides a general mapping convention for ACME/ORACLE SBC CDRs
 
 ###Leg 1 Voice Quality Report
+```
 | QoS Metric        | CDR Parameter|
 | ------------- |:------------:| 
 |"POST_DIAL_DELAY"|Acme-Post-Dial-Delay (PDD MAP)|
@@ -94,8 +147,10 @@ The following table provides a general mapping convention for ACME/ORACLE SBC CD
 |"RTP_SIP_CALL_ID" | Acct-Session-Id|
 |"RTP_MOS" | Acme-Calling-MOS|
 |"RTP_R_FACTOR" | Acme-Calling-R-Factor|
+```
 
 ###Leg 2 Voice Quality Report
+```
 | QoS Metric        | CDR Parameter|
 | ------------- |:------------:| 
 |"FIRST_SWITCHED" | MAS-Setup-Time (Needs Epoch conversion)|
@@ -117,3 +172,4 @@ The following table provides a general mapping convention for ACME/ORACLE SBC CD
 |"RTP_SIP_CALL_ID" | Acct-Session-Id|
 |"RTP_MOS" | Acme-Called-MOS|
 |"RTP_R_FACTOR" | Acme-Called-R-Factor|
+```
