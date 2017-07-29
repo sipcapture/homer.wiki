@@ -5,7 +5,7 @@
 ORACLE /ACME PACKET Net-Net SBCs features a built in "Capture Agent" using a custom IPFIX template to export SIP messages and Statistics in realtime from the core. HEPFIX converts IPFIX to HEP for HOMER and HEPIC without requiring port mirroring and switches/probes/agents.
 
 ##### Setup
-Install HORACLIFIX (go) or HEPFIX (js) to translate IPFIX to HEP:
+Install either HORACLIFIX (go) or HEPFIX (js) to translate IPFIX to HEP:
 
 ###### HORACLIFIX
 ```
