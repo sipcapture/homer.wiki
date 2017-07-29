@@ -75,7 +75,7 @@ It's time to run our recipe and check for results:
 ./bin/pastash --config_file=/opt/pastash/sonus.json
 ```
 
-If everything is configured correctly and wind is on our side, paStash should convert logs to HEP-SIP.
+If everything is configured correctly and wind is on our side, paStash should start convertnig relevant Sonus logs to HEP-SIP packets over UDP. NGREP to confirm this is true before searching for received data.
 
 --------
 
