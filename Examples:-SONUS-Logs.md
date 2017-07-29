@@ -2,8 +2,7 @@
 
 The Sonus SBC does not (yet) provide dynamic means for always-on packet monitoring except switch-based port mirroring/spanning. The only available resource to fetch information from is ```weblog.log``` which can be to some extend parsed and recycled using [paStash](https://github.com/sipcapture/pastash)
 
-#### WARNING! This experimental guide is a workaround and should not be used as reliable HEP source!
-
+#### WARNING! This example setup is a workaround and might be unreliable!
 ## Requirements
 
 * [HOMER](http://sipcapture.org) or [HEPIC](http://hepic.tel)
