@@ -42,10 +42,11 @@ HEP/EEP Agent Examples:
   * [[OpenSIPS|Examples:-OpenSIPS]]
   * [[FreeSwitch|Examples:-FreeSwitch]]
   * [[Asterisk|Examples:-Asterisk]]
-  * [[ACME SBC|Examples:-ACME-Packet]]
   * [[sipgrep|Examples:-sipgrep]]
   * [[sngrep|Examples:-sngrep]]
   * [[RTPEngine|Examples:-RTPEngine]]
+  * [[Oracle ACME SBC|Examples:-ACME-Packet]]
+  * [[Sonus SBC|Examples:-SONUS-Logs]]
 
 ------------
 
