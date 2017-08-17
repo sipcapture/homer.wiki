@@ -54,6 +54,11 @@ The module supports sender (SR) and receiver (RR) reports:
 
 -------------
 
+# PJSIP X-CID Correlation for BLEG
+```
+PJSIP_HEADER(add,X-CID)=$SIPCALLID
+```
+
 # CDR Correlation Example
 
 ##### /etc/asterisk/extensions.conf
