@@ -47,6 +47,7 @@ HEP/EEP Agent Examples:
   * [[RTPEngine|Examples:-RTPEngine]]
   * [[Oracle ACME SBC|Examples:-ACME-Packet]]
   * [[Sonus SBC|Examples:-SONUS-Logs]]
+  * [[Avaya SM|Example:-AVAYA-Logs]]
 
 ------------
 
