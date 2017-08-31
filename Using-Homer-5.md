@@ -141,6 +141,31 @@ The _"SIPCAPTURE"_ plugin is responsible for interfacing with Homer's internal A
 ## Alarms
 Homer can be programmed to detect, identify, store and trigger action on events directly from the kamailio/opensips capture plan, and allows users to easily investigate attacks, scans and other abuse conditions as well as attaching and triggering specific actions to them _(ie: send an email, trap, etc)_
 
+Alarms are defined and manipulated directly within the capture script of HOMER:
+```
+if($ua =~ "(friendly-scanner|sipvicious|sipcli)") {
+	$var(atype) = 'scanner';
+sql_query("cb", "INSERT INTO alarm_data_mem (create_date, type, total, source_ip, description) VALUES(NOW(), '$var(atype)', 1, '$si', 'Friendly scanner alarm!') ON DUPLICATE KEY UPDATE total=total+1");
+	route(KILL_VICIOUS);
+}
+#Alarm for Scanner;
+           if($var(atype) == "scanner") {
+                  sql_query("cb", "DELETE FROM alarm_data_mem WHERE type='scanner' AND total < $var(avalue)");
+                  if($var(anotify) == 1) {
+                     sql_query("cb", "SELECT * FROM alarm_data_mem WHERE type='scanner' AND total  >= $var(avalue) LIMIT 2", "rd");       
+                     if($dbr(rd=>rows) > 0) {
+                           route(SEND_ALARM);
+                     } sql_result_free("rd");
+                  }
+           }
+```
+```
+route[SEND_ALARM] {
+  	exec_msg('echo "Value: $var(thvalue), Type: $var(atype), Desc: $var(aname)" | mail -s "HOMER ALERT $var(atype) - $var(thvalue)" $var(aemail)') ;
+}
+```
+
+
 <img src="http://i.imgur.com/orH5Nya.gif" width=600>
 
 
