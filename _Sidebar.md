@@ -77,6 +77,11 @@ Extra Examples:
 
 ------------
 
+HOMER Modular:
+  * [[Modular Homer & BigData|Homer-Bigdata]]
+
+------------
+
 Extra Resources:
   * [[Reading Material & Links|Reading-Material]]
 
