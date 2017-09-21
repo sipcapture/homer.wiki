@@ -38,6 +38,7 @@
 
 HEP/EEP Agent Examples:
   * [[CaptAgent|https://github.com/sipcapture/captagent/wiki/Installation]]
+  * [[HEPlify|https://github.com/sipcapture/heplify]]
   * [[Kamailio|Examples:-Kamailio]]
   * [[OpenSIPS|Examples:-OpenSIPS]]
   * [[FreeSwitch|Examples:-FreeSwitch]]
