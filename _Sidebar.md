@@ -60,7 +60,7 @@ HEP/EEP Agent Examples (LOGS):
 
 HEP/EEP Proxy:
   * [[OpenSIPS HEP Switch|Examples:-opensips-hepswitch]]
-    * [[Example HEP Switch|Examples:-opensips-hepswitch#hep-switch-example]]
+    * [[Example Route|Examples:-opensips-hepswitch#-1]]
 
 ------------
 
