@@ -30,7 +30,9 @@ in [sip_capture module](http://www.opensips.org/html/docs/modules/2.2.x/sipcaptu
 
 * the [sip_capture module](http://www.opensips.org/html/docs/modules/2.2.x/sipcapture) can turn your capturing node into a hep proxy - we have also defined a new parameter called the hep_route through which one can define a special route through which all the hep messages [should go](http://www.opensips.org/html/docs/modules/2.2.x/sipcapture#id293867). The major advantage this route brings is that the payload of the message is not parsed, saving precious time. Capturing messages from this route is not allowed since you don’t have a parsed message. Also this parameter brings you the possibility to store hep messages directly into the database, without going through the script at all.
 
-## Practical Example
+# ![](https://camo.githubusercontent.com/4c11a8ce3d35b471526781bf90d7a636a5e53488/687474703a2f2f692e696d6775722e636f6d2f5253556c4652612e676966)
+
+## HEP Switch Example
 This example kindly lifted from our friends at [irontec](https://blog.irontec.com/sip-tracing-hep-routing-en-arquitecturas-multi-tenant/)
 
 ### HEP SWITCH "hello world"
