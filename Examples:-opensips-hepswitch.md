@@ -38,7 +38,8 @@ This example kindly lifted from our friends at [irontec](https://blog.irontec.co
 ### HEP SWITCH "hello world"
 
 Scenario:
-* one or more HEP agents sending HEP traffic of various types to the OpenSIPS instance on port 9060
+* one or more HEP agents sending HEP traffic of various types
+* OpenSIPS 2.3 instance listening for HEP traffic on port 9060
 
 #### Required Modules
 First thing we will load the ```proto_hep``` and ```sipcapture``` modules in our cfg:
