@@ -30,3 +30,94 @@ in [sip_capture module](http://www.opensips.org/html/docs/modules/2.2.x/sipcaptu
 
 * the [sip_capture module](http://www.opensips.org/html/docs/modules/2.2.x/sipcapture) can turn your capturing node into a hep proxy - we have also defined a new parameter called the hep_route through which one can define a special route through which all the hep messages [should go](http://www.opensips.org/html/docs/modules/2.2.x/sipcapture#id293867). The major advantage this route brings is that the payload of the message is not parsed, saving precious time. Capturing messages from this route is not allowed since you don’t have a parsed message. Also this parameter brings you the possibility to store hep messages directly into the database, without going through the script at all.
 
+## Practical Example
+This example kindly lifted from our friends at [irontec](https://blog.irontec.com/sip-tracing-hep-routing-en-arquitecturas-multi-tenant/)
+
+### HEP SWITCH "hello world"
+
+Scenario:
+* one or more HEP agents sending HEP traffic of various types to the OpenSIPS instance on port 9060
+
+#### Required Modules
+First thing we will load the ```proto_hep``` and ```sipcapture``` modules in our cfg:
+
+```
+loadmodule "proto_hep.so"
+loadmodule "sipcapture.so"
+```
+
+Initiate our instance to listen for HEP on port 9060:
+```
+listen = hep_udp:10.10.0.156:9060
+```
+
+Next, assign our primary route for HEP packets:
+```
+modparam("sipcapture", "hep_route", "hep_route")
+```
+
+__NOTE: With no route, traffic will be pass-through directly to the HEP collector__
+
+#### CFG Logic
+
+Each received HEP packet will be sent to the defined ```hep_route``` for processing.
+We can identify the received HEP type as follows:
+```
+route[hep_route] {
+ 
+hep_get("11", "$var(vendor)", "$var(data)");
+xlog("L_DEBUG","HEP PROTO TYPE: $var(data)");
+```
+
+The resulting output:
+```
+sep 19 12:03:37 zgor-pruebas-opensips01 /usr/sbin/opensips[22924]: HEP PROTO TYPE: RTCP
+sep 19 12:03:37 zgor-pruebas-opensips01 /usr/sbin/opensips[22922]: HEP PROTO TYPE: RTCP
+sep 19 12:03:37 zgor-pruebas-opensips01 /usr/sbin/opensips[22924]: HEP PROTO TYPE: SIP
+sep 19 12:03:37 zgor-pruebas-opensips01 /usr/sbin/opensips[22925]: HEP PROTO TYPE: SIP
+```
+
+The ```SIP``` HEP type can be resumed as parsed to the normal route with the dedicated command:
+
+    1.4.7.  hep_resume_sip()
+    Break hep route execution and resume into the main request route.
+    WARNING: USE THIS FUNCTION ONLY FROM A ROUTE DEFINED USING  hep_route  PARAMETER.
+
+
+#### HEP Switching
+The following example illustrates a few actions:
+
+* HEP type identification
+* HEP SIP condition, resuming to main route forking to multiple HEP receivers
+* HEP RTCP condition, forwarding to a dedicated HEP receiver
+
+```
+route[hep_route] {
+
+      hep_get("11", "$var(vendor)", "$var(data)");
+      xlog("L_DEBUG","HEP PROTO TYPE: $var(data)");
+
+      if ($var(data) == "SIP")
+      {
+       hep_resume_sip();
+       exit;
+      }
+
+     hep_get("utf8-string", "0x0011", "$var(vendor)", "$var(correlation_id)");
+     xlog("L_DEBUG","RTCP - CallID Domain $(var(correlation_id){s.select,1,@})");
+     $du="sip:10.177.88.38:9060";
+     hep_relay();
+
+}
+
+route{
+      xlog("L_DEBUG","Request $rm desde $si con domain $rd");
+      $du="sip:10.10.0.156:1001";
+      hep_relay();
+
+      $du="sip:10.10.0.156:1002";
+      hep_relay();
+
+}
+```
+
