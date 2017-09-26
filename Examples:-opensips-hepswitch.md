@@ -33,9 +33,9 @@ in [sip_capture module](http://www.opensips.org/html/docs/modules/2.2.x/sipcaptu
 # ![](https://camo.githubusercontent.com/4c11a8ce3d35b471526781bf90d7a636a5e53488/687474703a2f2f692e696d6775722e636f6d2f5253556c4652612e676966)
 
 ## HEP Switch Example
-This example kindly lifted from our friends at [irontec](https://blog.irontec.com/sip-tracing-hep-routing-en-arquitecturas-multi-tenant/)
+This example kindly shared by our friends at [irontec](https://blog.irontec.com/sip-tracing-hep-routing-en-arquitecturas-multi-tenant/)
 
-### HEP SWITCH "hello world"
+### CFG "hello hep"
 
 Elements:
 * HEP Agent(s) sending HEP traffic of various types
