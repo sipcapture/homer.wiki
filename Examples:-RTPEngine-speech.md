@@ -26,7 +26,7 @@ The ingredients of our intercepting recipe:
 
 * OpenSIPS 2.x
 * RTPEngine 6.x
-* NodeJS + our demo application
+* NodeJS + our [Speech2Text Spooler](https://github.com/lmangani/RTPEngine-Speech2Text)
 * A free [BING Speech API Key](https://azure.microsoft.com/en-us/services/cognitive-services)
 
 ### Lazy Mode 100
