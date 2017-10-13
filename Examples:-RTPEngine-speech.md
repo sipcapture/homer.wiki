@@ -1,7 +1,6 @@
-![](https://www.sipwise.com/wp-content/themes/sipwise/assets/images/logo.svg) 
-
-Speech Recognition with OpenSIPS + RTPEngine
+Speech Recognition 
 =======================
+## HOMER + OpenSIPS + RTPEngine
 
 What if we could "read" users conversations directly in HOMER next to traces? Well, we can!
 
