@@ -61,6 +61,7 @@ HEP/EEP Agent Examples (LOGS):
 HEP/EEP Proxy:
   * [[OpenSIPS HEP Switch|Examples:-opensips-hepswitch]]
     * [[Example Route|Examples:-opensips-hepswitch#-1]]
+  * [[Speech-to-Text|Examples:-RTPEngine-speech]]
 
 ------------
 
