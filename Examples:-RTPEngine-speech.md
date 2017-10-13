@@ -2,12 +2,14 @@ Speech Recognition
 =======================
 ## HOMER + OpenSIPS + RTPEngine
 
-What if we could "read" users conversations directly in HOMER next to traces? Well, we can!
+What if we could _"read"_ users conversations directly in **HOMER** next to traces? Well...
 
-Speech recognition for VoIP has been around for ages, and the recent storm of speech recognition services keep this an evergreen subject to hack around with. In this guide, we'll assemble one of the many possible sets to create an "intercepting" SIP+RTP Proxy able to post-process recorded calls and correlate them for fun and profit.
+#### we can!
+
+Speech recognition for VoIP has been around for ages, and the recent storm of speech recognition and transcription services keep this an evergreen subject to hack around with. In this guide, we'll assemble one of the many possible sets to create an "intercepting" SIP+RTP Proxy able to post-process recorded calls and correlate them for fun and profit using the BING Speech API _(more in the future)_
 
 ## HOW?
-The latest [RTPEngine](http://www.sipwise.com/) release features recording capabilities via a new set of dedicated flags/options and recording commands we can directly control from an OpenSIPS dialplan:
+The latest [RTPEngine](http://www.sipwise.com/) release features recording capabilities via a new set of dedicated flags/options and recording commands we can directly control from an **OpenSIPS** dialplan:
 
 ```
   --recording-dir=FILE             Spool directory where PCAP call recording data goes
@@ -100,7 +102,7 @@ Allow some time for this process to take place (you can watch syslog inside the 
 
 <img src="https://i.imgur.com/dXzDllc.png" />
 
-Did it work? Share your results with us or shout out @sipcapture on twitter!
+Did it work? Any profanity detected? Share your results with us or shout out @sipcapture on twitter!
 
 ### Troubleshooting
 ##### I get no recording / transcriptions
