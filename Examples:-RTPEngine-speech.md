@@ -6,7 +6,7 @@ What if we could _"read"_ transcribed users conversations directly in **HOMER** 
 
 #### We Can!
 
-Speech recognition for VoIP has been around for ages, and the recent storm of speech recognition and transcription services keep this an evergreen subject to hack around with. In this guide, we'll assemble one of the many possible sets to create an "intercepting" SIP+RTP Proxy able to post-process recorded calls and correlate them for fun and profit using **OpenSIPS**, **RTPEngine** and the **BING Speech** API _(more in the future)_
+Speech recognition for VoIP has been around for ages, and the recent storm of hosted ML transcription services keep this an evergreen subject to hack around with. In this guide, we'll assemble one of the many possible sets to create an "intercepting" SIP+RTP Proxy able to post-process recorded calls and correlate them for fun and profit using **OpenSIPS**, **RTPEngine** and the **BING Speech** API _(more in the future)_
 
 ## HOW?
 OpenSIPS will act as a transparent proxy, hooking media streams using the latest [RTPEngine](http://www.sipwise.com/) which features recording capabilities via a new set of dedicated controls available directly at dialplan level and dedicated init options:
