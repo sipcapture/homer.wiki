@@ -41,9 +41,9 @@ The ingredients of our intercepting recipe:
 For the sake of simplicity, we'll use a container running OpenSIPS + RTPEngine recorder with open relay settings, thus able to proxy SIP towards any target system of choice - in other words, we will use a real SIP account on the other end.
 
 ##### 1: Building from Source
-In order for RTPEngine to insert and use its kernel recording modules on a given Docker system, the container must be built for the specific underlying OS kernel version - since we're at it, we'll build everything from sources! Mind this might fail when using "virtualized" Docker flavours (Virtuozzo, etc)
+In order for RTPEngine to insert and use its kernel recording modules on a given Docker system, the container must be built for the specific underlying OS kernel version - since we're at it, we'll build everything from sources! Mind this might fail when using "excessively virtualized" Docker flavors.
 
-Make sure Docker is installed, and proceed to build your container:
+Make sure a recent Docker is installed, and proceed to build your container:
 ```
 git clone -b dev https://github.com/lmangani/docker-rtpagent-speech
 cd docker-rtpagent-speech
