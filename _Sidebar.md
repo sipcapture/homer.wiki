@@ -61,8 +61,7 @@ HEP/EEP Agent Examples (LOGS):
 HEP/EEP Proxy:
   * [[OpenSIPS HEP Switch|Examples:-opensips-hepswitch]]
     * [[Example Route|Examples:-opensips-hepswitch#-1]]
-  * [[Speech-to-Text|Examples:-RTPEngine-speech]]
-
+  
 ------------
 
 Extra Examples:
@@ -76,6 +75,8 @@ Extra Examples:
   * [[SNMP Monitoring|https://github.com/sipcapture/homer-snmp]]
   * [[FreeSWITCH ESL Monitoring|https://github.com/sipcapture/hepipe.jsl]]
   * [[Kazoo Monitoring|Examples:-Kazoo]]
+  * [[Speech-to-Text-to-HEP|Examples:-RTPEngine-speech]]
+
 
 
 ------------
