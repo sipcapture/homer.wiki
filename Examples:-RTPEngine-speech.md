@@ -2,9 +2,9 @@ Speech Recognition
 =======================
 ## HOMER + OpenSIPS + RTPEngine
 
-What if we could _"read"_ users conversations directly in **HOMER** next to traces? Well...
+What if we could _"read"_ transcribed users conversations directly in **HOMER** sessions? Well...
 
-#### we can!
+#### We Can!
 
 Speech recognition for VoIP has been around for ages, and the recent storm of speech recognition and transcription services keep this an evergreen subject to hack around with. In this guide, we'll assemble one of the many possible sets to create an "intercepting" SIP+RTP Proxy able to post-process recorded calls and correlate them for fun and profit using the BING Speech API _(more in the future)_
 
