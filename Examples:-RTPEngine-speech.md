@@ -91,7 +91,7 @@ docker-compose up -d
 ```
 
 ##### 2: Make a Call!
-This is the easy part. Configure your existing SIP account to proxy through your shiny new Proxy. With a bit of luck you'll get **REGISTERED** - Next, make a call to your voicemail, yourself or a talkingh clock _(no screaming monkeys for this one tho)_
+This is the easy part. Configure your existing SIP account to proxy through your shiny new Proxy. With a pinch of luck you'll quickly get **REGISTERED** - Next, make a call to your voicemail, yourself or a friend _(no screaming monkeys for this one tho)_
 
 > Keep things short for simplicity, maybe add a few breaks between sentences, and hangup!
 
