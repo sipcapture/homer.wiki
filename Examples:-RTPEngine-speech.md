@@ -6,10 +6,10 @@ What if we could _"read"_ transcribed users conversations directly in **HOMER** 
 
 #### We Can!
 
-Speech recognition for VoIP has been around for ages, and the recent storm of speech recognition and transcription services keep this an evergreen subject to hack around with. In this guide, we'll assemble one of the many possible sets to create an "intercepting" SIP+RTP Proxy able to post-process recorded calls and correlate them for fun and profit using the BING Speech API _(more in the future)_
+Speech recognition for VoIP has been around for ages, and the recent storm of speech recognition and transcription services keep this an evergreen subject to hack around with. In this guide, we'll assemble one of the many possible sets to create an "intercepting" SIP+RTP Proxy able to post-process recorded calls and correlate them for fun and profit using **OpenSIPS**, **RTPEngine** and the **BING Speech** API _(more in the future)_
 
 ## HOW?
-The latest [RTPEngine](http://www.sipwise.com/) release features recording capabilities via a new set of dedicated flags/options and recording commands we can directly control from an **OpenSIPS** dialplan:
+OpenSIPS will act as a transparent proxy, hooking media streams using the latest [RTPEngine](http://www.sipwise.com/) which features recording capabilities via a new set of dedicated controls available directly at dialplan level and dedicated init options:
 
 ```
   --recording-dir=FILE             Spool directory where PCAP call recording data goes
@@ -17,11 +17,11 @@ The latest [RTPEngine](http://www.sipwise.com/) release features recording capab
   --recording-format=raw|eth       PCAP file format for recorded calls.
 ```
 
-In this experiment, we'll leverage this new feature to emulate and extend a ```Sip:Wise``` dangerous demo on the same subject and attempt to:
+In this experiment, we'll leverage this mix to create an intercepting proxy where we can emulate and extend a ```Sip:Wise``` dangerous demo on the same subject and do the following:
 
-* Record Complete Calls through our proxy (intercept?)
+* Record Complete Calls through our intercepting-proxy
 * Post-Process Recordings for Speech Recognition
-* Send any results in HEP format to HOMER
+* Send any Transcription results in HEP format to HOMER
 
 #### Setup
 The ingredients of our intercepting recipe:
@@ -29,7 +29,7 @@ The ingredients of our intercepting recipe:
 * OpenSIPS 2.x
 * RTPEngine 6.x
 * NodeJS + our [Speech2Text Spooler](https://github.com/lmangani/RTPEngine-Speech2Text)
-* A free [BING Speech API Key](https://azure.microsoft.com/en-us/services/cognitive-services)
+* A Free/Trial [BING Speech API Key](https://azure.microsoft.com/en-us/services/cognitive-services)
 
 ### Lazy Mode 100
 * Good news! 
