@@ -5,7 +5,7 @@ This is intended as a "work in progress" and should not be referred until offici
 ## API
 HOMER 7 ships with a NodeJS powered backend replacing the former homer-api component.
 
-## HEP Types
+## HEP
 This sections lists the new HEP Types, IDs and Payload formats utilized in HOMER 7
 
-### DNS (53)
+### Type 53: DNS
