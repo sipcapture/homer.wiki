@@ -1,6 +1,11 @@
 
 ![homer](http://i.imgur.com/ViXcGAD.png)
 
+# Quick Links
+* [OpenSIPS Homer Docker](https://github.com/sipcapture/homer-docker/tree/master/opensips)
+* [Kamailio Homer Docker](https://github.com/sipcapture/homer-docker/tree/master/kamailio)
+
+
 # HOMER 5 Docker
 https://github.com/sipcapture/homer-docker
 
