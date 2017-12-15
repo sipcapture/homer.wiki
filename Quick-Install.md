@@ -5,7 +5,9 @@
 This document provides guidance, packages and details to get HOMER 5 installed
 
 ##### Choose your preferred installation method:
-* [Install Script](https://github.com/sipcapture/homer-installer)
+* [OpenSIPS Install Script](https://github.com/sipcapture/homer-installer/tree/opensips-2.3)
+* [Kamailio Install Script](https://github.com/sipcapture/homer-installer)
+
 * [Docker Image](https://github.com/sipcapture/homer/wiki/Docker-Install)
 * [Puppet Module](https://github.com/giavac/giavac-homer)
 * [Manual Installation](https://github.com/sipcapture/homer/wiki/Quick-Install#-manual-setup-from-source-advanced)
@@ -18,7 +20,17 @@ This document provides guidance, packages and details to get HOMER 5 installed
 
 <img src="http://i.imgur.com/9AN08au.gif" width=100% height=50 >
 
-### ![](http://i.imgur.com/UnrNUnZ.png) Installer Script __(easy)__
+### ![](http://i.imgur.com/UnrNUnZ.png) Installer Script __(OpenSIPS)__
+"Quick and Dirty" installers and packages are available on the [homer-installer](https://github.com/sipcapture/homer-installer) repository
+
+To setup on vanilla/netinstall Debian8/CentOS7 simply execute:
+```
+bash <( curl -s https://raw.githubusercontent.com/sipcapture/homer-installer/opensips-2.3/homer_installer.sh )
+```
+__NOTE: Manual system and database [optimization and memory settings](https://github.com/sipcapture/homer-api/blob/master/examples/mysql/sipcapture.cnf) might be required!__
+
+
+### ![](http://i.imgur.com/UnrNUnZ.png) Installer Script __(Kamailio)__
 "Quick and Dirty" installers and packages are available on the [homer-installer](https://github.com/sipcapture/homer-installer) repository
 
 To setup on vanilla/netinstall Debian8/CentOS7 simply execute:
@@ -26,6 +38,7 @@ To setup on vanilla/netinstall Debian8/CentOS7 simply execute:
 bash <( curl -s https://cdn.rawgit.com/sipcapture/homer-installer/master/homer_installer.sh )
 ```
 __NOTE: Manual system and database [optimization and memory settings](https://github.com/sipcapture/homer-api/blob/master/examples/mysql/sipcapture.cnf) might be required!__
+
 
 
 
