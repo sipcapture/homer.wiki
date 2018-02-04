@@ -345,3 +345,19 @@ please be sure that you have activated mod_rewrite and added AllowOverride  All 
 
 https://github.com/sipcapture/homer/wiki/webHomer-settings#apache-mod_rewrite
 
+-----
+
+### Q: I see no QoS Media Statistics in the UI
+
+This might depend on your instance setting and Capture server of choice _(OpenSIPS, Kamailio)_
+
+If your `rtcp_capture` tables have a `_ yyyymmdd"`_ partition please set the following in `preferences.php`:
+```
+define('RTCP_TABLE_PARTITION', 1);
+```
+
+If your `rtcp_capture` table use a non-rotating table please set the following in `preferences.php`:
+```
+define('RTCP_TABLE_PARTITION', 0);
+```
+
