@@ -121,6 +121,15 @@ Grid preferences can be saved in the __User Profile__ using the dedicated menu o
 <img src="http://i.imgur.com/JZVsGjq.png"> 
 
 
+It is also possible to create your own __custom columns__ in the "search results".
+You will have to edit the __"columnDefs" scope__ in ```/var/www/html/homer/js/modules/pages/controllers/resultCtrl.js```
+
+Here is an example to display a new column with the cseq field (you can refer to the table "sip_capture_call_YYYYMMDD" field names if you do not know them).
+```
+{field: 'cseq', displayName: 'cseq', visible: true},
+```
+
+
 <br/><br/>
 ## Visualizers
 Homer features a growing number of "widgets" performing different functionality and feeding internal or external data sources. Widgets are independently configurable and support several charting libraries up to the user/developer preferences, tuned to the beat of the central Range Selector and automatically reacting to changes.
