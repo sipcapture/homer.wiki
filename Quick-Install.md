@@ -123,19 +123,20 @@ $ git clone https://github.com/sipcapture/homer-ui
 	    * NOTE: don't forget install ```php5-mysql``` (pdo driver)
 
 * Configure & Install rotation script:
-	* Copy and ```chmod +x``` the scripts/mysql directory on your system _(ie: /opt/sipcapture/)_
+	* Depends on what Database you choose(mysql or postgres) you need to install rotation scripts from https://github.com/sipcapture/homer-api/tree/master/scripts/mysql
+	* Copy and ```chmod +x``` the scripts/ChoosenDatabase (e.g `scripts/mysql`) directory on your system(ie: /opt/sipcapture/)_
 	* Configure Database credentials in the rotation.ini based on your system
-	* Add rotation script to cron once a day _(scripts/homer_rotate)_ at low traffic time
+	* Add rotation script to cron once a day _(scripts/DB/homer_DB_rotate)_ at low traffic time
 
         crontab -e -u root:
         
-	```30     3     *     *     *       /opt/sipcapture/homer_rotate > /dev/null 2>&1```
+	```30     3     *     *     *       /opt/sipcapture/homer_mysql_rotate > /dev/null 2>&1```
 
 	or as file /etc/cron.d/sipcapture:
 	
-	```30     3     *     *     *     root  /opt/sipcapture/homer_rotate > /dev/null 2>&1```
+	```30     3     *     *     *     root  /opt/sipcapture/homer_mysql_rotate > /dev/null 2>&1```
 
-	N.B. please run homer_rotate manual before send traffic to homer. The script should create capture tables also for current day.
+	N.B. please run homer_DB_rotate manual before send traffic to homer. The script should create capture tables also for current day.
 	
 ##### KAMAILIO:
 * Clone and Install Kamailio
