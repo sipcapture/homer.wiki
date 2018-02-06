@@ -51,13 +51,9 @@ __NOTE: Manual system and database [optimization and memory settings](https://gi
 **Warning!** The Manual Setup procedure requires ability to carefully read and interpret technical instructions, possession of linux skills, basic understanding of our solution and software elements in order to be executed, and goodwill - If you are not sure, please use one of our ready packages instead.
 
 ##### ![](http://i.imgur.com/utpYKik.png) GIT Setup
-All projects required to build HOMER can be downloaded as submodules from our master repository
 ```
-$ git clone https://github.com/sipcapture/homer.git
-$ cd homer
-$ git submodule init
-$ git submodule update --init --recursive
-$ git submodule foreach git pull origin master
+$ git clone https://github.com/sipcapture/homer-api
+$ git clone https://github.com/sipcapture/homer-ui
 ```
 -------------
 
@@ -108,16 +104,16 @@ $ git submodule foreach git pull origin master
 ##### MYSQL:
 * Create MySQL databases:
 	* create database homer_data
-           * _```mysql -u root < $GIT/homer-api/sql/homer_databases.sql```_
+           * _```mysql -u root < $GIT/homer-api/sql/mysql/homer_databases.sql```_
 	* create database homer_data
-           * _```mysql -u root < $GIT/homer-api/sql/homer_user.sql```_
+           * _```mysql -u root < $GIT/homer-api/sql/mysql/homer_user.sql```_
 * Create MySQL tables:
 	* create database homer_data
-           * _```mysql -u root homer_data < $GIT/homer-api/sql/schema_data.sql```_
+           * _```mysql -u root homer_data < $GIT/homer-api/sql/mysql/schema_data.sql```_
 	* create database homer_configuration
-           * _```mysql -u root homer_configuration < $GIT/homer-api/sql/schema_configuration.sql```_
+           * _```mysql -u root homer_configuration < $GIT/homer-api/sql/mysql/schema_configuration.sql```_
 	* create database homer_statistic
-           * _```mysql -u root homer_statistic < $GIT/homer-api/sql/schema_statistic.sql```_
+           * _```mysql -u root homer_statistic < $GIT/homer-api/sql/mysql/schema_statistic.sql```_
 	* create sipcapture user with access rights on new databases
 
 * Configure HOMER-API:
@@ -127,7 +123,7 @@ $ git submodule foreach git pull origin master
 	    * NOTE: don't forget install ```php5-mysql``` (pdo driver)
 
 * Configure & Install rotation script:
-	* Copy and ```chmod +x``` the scripts/ directory on your system _(ie: /opt/sipcapture/)_
+	* Copy and ```chmod +x``` the scripts/mysql directory on your system _(ie: /opt/sipcapture/)_
 	* Configure Database credentials in the rotation.ini based on your system
 	* Add rotation script to cron once a day _(scripts/homer_rotate)_ at low traffic time
 
