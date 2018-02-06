@@ -124,7 +124,7 @@ $ git clone https://github.com/sipcapture/homer-ui
 
 * Configure & Install rotation script:
 	* Depends on what Database you choose(mysql or postgres) you need to install rotation scripts from https://github.com/sipcapture/homer-api/tree/master/scripts/mysql
-	* Copy and ```chmod +x``` the scripts/ChoosenDatabase (e.g `scripts/mysql`) directory on your system(ie: /opt/sipcapture/)_
+	* Copy and ```chmod +x``` the scripts/ChoosenDatabase (e.g `scripts/mysql`) directory on your system (ie: `/opt/sipcapture/`)
 	* Configure Database credentials in the rotation.ini based on your system
 	* Add rotation script to cron once a day _(scripts/DB/homer_DB_rotate)_ at low traffic time
 
