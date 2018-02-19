@@ -1,6 +1,7 @@
 # Alert Management in HOMER 5.x
+Homer 5.x provides a basic but powerful method to watch statistics and generate alarms/alerts.
 
-## Preparation
+
 ### TIMER_STATS
 #### Logic
 Alert counters will be evaluated by `route[TIMER_STATS]` triggered at time intervals configured `homer` capture plan - by default, this is set to 60 seconds:
@@ -43,4 +44,5 @@ By defaults no alerts will be reported with the exclusion of scanners. To set a 
 Complete the available tabs according to your preferences, and click `Create Alarm` to save.
 
 ### Alert Display
-
+Matching Alerts will be displayed when selecting a Time-Range
+![image](https://user-images.githubusercontent.com/1423657/36387539-81fee59c-1599-11e8-84fe-35a4c2a3b958.png)
