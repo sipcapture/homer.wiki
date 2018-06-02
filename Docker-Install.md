@@ -2,12 +2,17 @@
 ![homer](http://i.imgur.com/ViXcGAD.png)
 
 # Quick Links
+* [HEPlify-Server Docker](https://github.com/sipcapture/heplify-server/tree/master/docker)
 * [OpenSIPS Homer Docker](https://github.com/sipcapture/homer-docker/tree/master/opensips)
 * [Kamailio Homer Docker](https://github.com/sipcapture/homer-docker/tree/master/kamailio)
 
 
 # HOMER 5 Docker
 https://github.com/sipcapture/homer-docker
+
+# HOMER 5 Docker + Timeseries:
+* [H5 Prometheus](https://github.com/sipcapture/heplify-server/tree/master/docker/hom5-hep-prom-graf)
+* [H5 InfluxDB](https://github.com/sipcapture/heplify-server/tree/master/docker/hom5-hep-influx)
 
 # HOMER 5 Docker Multi-Container:
 
