@@ -6,10 +6,10 @@ This document provides guidance, packages and details to get HOMER 5 installed
 
 ##### 7.0: Coming Soon!
 
-##### 5.9: Available for Docker only!
+##### 5.9: Available for Docker Compose
 Homer 5.9 is a hybrid version providing the 5.x interface alongside the 7.x Timeseries
-* [H5 Prometheus](https://github.com/sipcapture/heplify-server/tree/master/docker/hom5-hep-prom-graf)
-* [H5 InfluxDB](https://github.com/sipcapture/heplify-server/tree/master/docker/hom5-hep-influx)
+* [HOMER 5.9 +Prometheus](https://github.com/sipcapture/heplify-server/tree/master/docker/hom5-hep-prom-graf)
+* [HOMER 5.9 + InfluxDB](https://github.com/sipcapture/heplify-server/tree/master/docker/hom5-hep-influx)
 
 ##### 5.0: Choose your preferred installation method:
 * [OpenSIPS Install Script](https://github.com/sipcapture/homer-installer/tree/opensips-2.3)
