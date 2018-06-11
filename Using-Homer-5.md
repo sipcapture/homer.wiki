@@ -230,6 +230,7 @@ Custom headers _(ie: X-CID)_ can be leveraged in HOMER for session correlation:
       define('BLEGCID', "x-cid"); /* options: x-cid, b2b */
 </pre>
 
+##### Kamailio
 To define a custom header to correlate A-leg with B-leg, configure the ```callid_aleg_header``` in SIPCAPTURE module configuration ```kamailio.cfg```
 
 <pre>
@@ -240,5 +241,11 @@ The field will accept a single value or a list of headers, separated by semicolo
 <pre>
      modparam("sipcapture", "callid_aleg_header", "X-CID0;X-CID1")
 </pre> 
+
+##### OpenSIPS
+OpenSIPS provides the ability to directly manipulate the HEP object. A custom header (any) can be parsed by OpenSIPS into a variable and used as `correlation_id` in the HEP Header of the mirrored packet:
+<pre>
+hep_set("utf8-string", "0x0011",  "3", "$var(correlation_id)");
+</pre>
 
 ## To be continued....
