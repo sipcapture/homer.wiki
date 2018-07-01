@@ -5,7 +5,7 @@ This guide provides a quick application breakdown for old and new users
 ## Initial Login
 <img src="http://i.imgur.com/Y1Dwv0P.png">
 
-Login to HOMER using the [default credentials](https://github.com/sipcapture/homer-api/blob/master/sql/schema_configuration.sql#L159) initialized during setup. 
+Login to HOMER using the [default credentials](https://github.com/sipcapture/homer-api/blob/master/sql/mysql/schema_configuration.sql#L160) initialized during setup. 
 
 ##### Exercise 1: Login to Homer
 * If your initial login succeed, congratulations!
