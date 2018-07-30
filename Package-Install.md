@@ -13,6 +13,7 @@ This document provides guidance and details to get HOMER 5 installed using pre-b
 > ##### If you use HOMER in production or for business, please kindly consider [supporting the project development and documentation with a donation](https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=donation%40sipcapture%2eorg&lc=US&item_name=SIPCAPTURE&no_note=0&currency_code=EUR&bn=PP%2dDonationsBF%3abtn_donateCC_LG%2egif%3aNonHostedGuest).
 
 -------------------
+<!--
 
 ## ![](http://i.imgur.com/UnrNUnZ.png) Automated Installation _(work in progress)_
 
@@ -41,7 +42,7 @@ yum install homer-installer-5.0.5-1.x86_64.rpm
 
 
 
-<!--
+
 
 
 #### RPM: 
