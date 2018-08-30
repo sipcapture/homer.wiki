@@ -1,5 +1,5 @@
 ## ORACLE/ACME Packet & Homer
-
+<!-- 
 ### IPFIX (new)
 
 ORACLE /ACME PACKET Net-Net SBCs features a built in "Capture Agent" using a custom IPFIX template to export SIP messages and Statistics in realtime from the core. HORACLIFIX converts IPFIX to HEP for HOMER and HEPIC without requiring port mirroring and switches/probes/agents.
@@ -66,7 +66,7 @@ comm-monitor
 <img src="https://camo.githubusercontent.com/266f73ec9fd3e9056f7ecdbeda4390a7ffffa8b4/687474703a2f2f692e696d6775722e636f6d2f45726b6a6939502e706e67">
 
 --------------
-
+-->
 
 ### IPIP (obsolete)
 
