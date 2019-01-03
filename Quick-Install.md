@@ -4,7 +4,8 @@
 # __HOMER 5__ Setup
 This document provides guidance, packages and details to get HOMER 5 installed
 
-##### 7.0: Coming Soon!
+##### 7.0: Available for Docker Compose & Kubernetes
+* [HOMER 5.9 +Prometheus](https://github.com/sipcapture/homer7-docker)
 
 ##### 5.9: Available for Docker Compose
 Homer 5.9 is a hybrid version providing the 5.x interface alongside the 7.x Timeseries
