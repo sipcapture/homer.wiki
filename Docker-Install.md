@@ -1,11 +1,8 @@
 
 ![homer](http://i.imgur.com/ViXcGAD.png)
 
-# Quick Links
-* [HEPlify-Server Docker](https://github.com/sipcapture/heplify-server/tree/master/docker)
-* [OpenSIPS Homer Docker](https://github.com/sipcapture/homer-docker/tree/master/opensips)
-* [Kamailio Homer Docker](https://github.com/sipcapture/homer-docker/tree/master/kamailio)
-
+# HOMER 7 Docker
+https://github.com/sipcapture/homer7-docker
 
 # HOMER 5 Docker
 https://github.com/sipcapture/homer-docker
