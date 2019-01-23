@@ -49,6 +49,8 @@ modparam("sipcapture", "db_url", "mysql://homer:password@localhost/homer_data")
 modparam("sipcapture", "capture_on", 1)
 modparam("sipcapture", "table_name", "sip_capture")
 modparam("sipcapture", "hep_capture_on", 1)
+modparam("siptrace", "hep_capture_id", 301)
+modparam("siptrace", "hep_version", 2)
 
 #!ifdef SIPCAPTURE_MIRRORING_PORT
 /* IP to listen. Port/Portrange apply only on mirroring port capturing */
