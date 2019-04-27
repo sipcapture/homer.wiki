@@ -23,7 +23,7 @@
   {
     "source_field": "data_header.callid",
     "lookup_id": 0,
-    "lookup_type": "remote",
+    "lookup_type": "pubsub",
     "lookup_profile": "cdr",
     "lookup_field": "$source_field",
     "lookup_range": [
