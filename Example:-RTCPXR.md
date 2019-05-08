@@ -1,4 +1,4 @@
-# HEPlify-xrcollector
+# HEPlify-XRcollector
 HEPlify-XRCollector is a HEP client designed to handle SIP PUBLISH RTCP-XR voice quality reports.
 
 ## Installation
