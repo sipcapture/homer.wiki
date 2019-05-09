@@ -150,6 +150,7 @@ modparam("siptrace", "hep_mode_on", 1)
 modparam("siptrace", "trace_to_database", 0)
 modparam("siptrace", "trace_flag", 22)
 modparam("siptrace", "trace_on", 1)
+modparam("siptrace", "hep_version", 3)
 
 ####### Routing Logic ########
 
