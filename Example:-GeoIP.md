@@ -31,7 +31,7 @@ modparam("geoip", "path", "/usr/share/GeoIP/GeoIPCity.dat")
 - Disable ONLY_FULL_GROUP_BY in sql_mode in MySQL (5.7+)
 Edit your ```my.cnf``` with the following parameter:
 ```
-sql_mode = NO_ENGINE_SUBSTITUTION,STRICT_TRANS_TABLE 
+sql_mode = NO_ENGINE_SUBSTITUTION,STRICT_TRANS_TABLES 
 ```
 
 ### Test
