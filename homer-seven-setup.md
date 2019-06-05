@@ -39,7 +39,7 @@ I built this on a physical 1U Supermicro mini server with an Atom processor and 
 2. Clone the github repo  
     `git clone https://github.com/sipcapture/heplify`  
 3. Run the make file in the cloned location with the make command.  
-4. Move the files to /opt/heplify path.  
+4. Move the files to `/opt/heplify` path.  
 5. Note: Heplify capture requires root permissions to run.  
 
 **Testing**  
