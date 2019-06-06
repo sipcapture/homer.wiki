@@ -89,3 +89,69 @@ For this guide I used a Cisco switch to connect everything.  In order for the HE
 
 
 _Here is Cisco's SPAN Guide for reference:_ [SPAN Command Reference](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&cad=rja&uact=8&ved=2ahUKEwiImeTjrdPiAhVmUt8KHaQHD88QFjAAegQIAxAC&url=https%3A%2F%2Fwww.cisco.com%2Fc%2Fen%2Fus%2Ftd%2Fdocs%2Foptical%2Fcpt%2Fr9_5%2Fcommand%2Freference%2Fcpt95_cr%2Fcpt95_cr_chapter_010000.pdf&usg=AOvVaw1oApSp0fJmsIMuoNGLHP2-)
+
+
+
+***
+
+## PostgreSQL 10
+PostgreSQL is where the HEPlify-Server stores all of the raw data that it ingests from the HEPlify Capture Agent.  My suggestion is to size this appropriately to your environment.  A smaller environment will probably not need as much resources as I've specified here, whereas a larger environment will probably require more.  If you can back the database with fast disk that is helpful as well.
+
+**VM Specs**  
+Minimum 4 CPUs  
+Minimum 16GB RAM  
+Minimum 1TB Storage Space  
+
+**Package Requirements:**  
+- Epel-Release  
+`yum install -y epel-release`
+
+**Note:** Make sure your PostgreSQL Data directory is configured to point to a very large data storage space.  By default PostgreSQL will put all data into the same directory as the configuration files.
+
+### Install and Start PostgreSQL-10
+
+1. Get the postgresql-10 repo installed.  
+`rpm -Uvh https://yum.postgresql.org/10/redhat/rhel-7-x86_64/pgdg-centos10-10-2.noarch.rpm`
+		
+2. Install postgresql-10 from the repo.  
+`yum install postgresql10-server postgresql10 -y`
+		
+3. Initialize the postgresql-10 configuration.  This sets up the system databases and gets the PostgreSQL server ready to run.  
+`/usr/pgsql-10/bin/postgresql-10-setup initdb`
+		
+4. Verify the version installed.  
+`/usr/pgsql-10/bin/postgres -V`
+		
+5. Enable the services.  
+`systemctl enable postgresql-10`  
+`systemctl start postgresql-10`
+		
+6. Set the password on the postgres user account on the database server.  
+`su -l postgres`  
+`psql`  
+`\password`  
+`\q` (to quit)  
+`exit` (leave the postgres account and go back to root)
+		
+7. Modify the connection file to allow inbound connections to the postgresql services.  
+`vi /var/lib/pgsql/10/data/pg_hba.conf`  
+Add to the bottom of the file this line:  
+`host    all             all             [IP of HEPlify-Server]/32        password`  
+`host	all	all	  [IP of homer-app server]/32	password`
+		
+8. Modify the postgresql.conf configuration file and set the following variables to have a good running server.  
+* I found this PostgreSQL tuning guide: [http://linuxfinances.info/info/quickstart.html](http://linuxfinances.info/info/quickstart.html)
+* File Path: `/var/lib/pgsql/10/data/postgresql.conf`
+* `listen_addresses = '*' ` under the -Connection Settings- header.
+* `shared_buffers = 1024MB`
+* `effective_cache_size = 12GB`  
+**Note:** This will likely be most of the servers physical memory, if postgres is installed by itself.
+* `max_locks_per_transaction = 1000`
+* `data_directory = '[path to data directory]'`
+		
+9. Restart the postgresql-10 service to commit the changes.  
+`systemctl restart postgresql-10`
+		
+10. Allow the firewall to accept the inbound connections on port 5432 for PostgreSQL clients.  
+`firewall-cmd --add-port=5432/tcp --permanent`  
+`firewall-cmd --reload`
