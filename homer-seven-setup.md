@@ -155,3 +155,82 @@ Add to the bottom of the file this line:
 10. Allow the firewall to accept the inbound connections on port 5432 for PostgreSQL clients.  
 `firewall-cmd --add-port=5432/tcp --permanent`  
 `firewall-cmd --reload`
+
+
+***
+## HEPlify-Server
+
+The HEPlify-Server is the "traffic cop" of all of the data that comes into the Homer 7 stack.  It is this component which ingests all the data, then sends it out to all the other components in the proper format.
+
+**System Requirements:**  
+* 8 vCPUs
+* 16GB RAM
+* 100GB Storage
+
+**Package Requirements**  
+* epel-release
+* libpcap-devel
+* Go programming language
+
+### Installation
+1. Install the required components.  
+`yum install epel-release libpcap-devel`  
+`yum install go -y`  
+
+2. Install the PostgreSQL Client.
+* Get the postgresql-10 repo installed.  
+`rpm -Uvh https://yum.postgresql.org/10/redhat/rhel-7-x86_64/pgdg-centos10-10-2.noarch.rpm`  
+* Install postgresql-10 client.  
+`yum install postgresql10 -y`
+
+
+**Install the Heplify-Server Binaries**
+
+1. cd into /opt
+	
+2. Clone the github repo into the /opt directory.  
+`git clone https://github.com/sipcapture/heplify-server`
+		
+3. Build the services using Go.  
+`go build cmd/heplify-server/heplify-server.go`
+		
+4. Modify the configuration file to point to the proper Postgres services.  
+`cp /opt/heplify-server/example/homer7_config/heplify-server.toml /opt/heplify-server/`  
+`vi /opt/heplify-server/heplify-server.toml`  
+- Set `DBAddr` to `"[ip of postgres]:5432"`
+- Set `DBUser` and `DBPass` according to what you configured when setting up the PostgreSQL-10 database user.
+- Set `DBWorker` equal to the number of CPUs in the system.
+- Set `ESDiscovery` to `false` if you do not plan on using Elasticsearch.
+- Set `LogDbg` to `"hep,sql"`
+- Set `LogLvl` to `"warning"`
+- Set `DiscardMethod` to `["OPTIONS","NOTIFY"]`
+- Set `PromAddr` to `"0.0.0.0:9096"`
+
+***
+
+**Note:** A good guide on all of the HEPlify-Server configuration parameters can be found in the Wiki here: [HEPLIFY-SERVER-Settings](https://github.com/sipcapture/homer/wiki/HEPLIFY-SERVER-Settings)
+
+***
+
+5. Setup the system service to run the heplify-server binary when the system loads.  
+`cp /opt/heplify-server/example/heplify-server.service /etc/systemd/system/`  
+`systemctl daemon-reload`  
+`systemctl enable heplify-server`  
+`systemctl start heplify-server`  
+
+* You can verify the service is running with `systemctl status heplify-server`
+
+* You can verify that the service is able to connect to the postgre server by looking at the `/opt/heplify-server/heplify-server.log` file.
+
+6. Open the required firewall ports so the Heplify capture agent can send data in.  
+`firewall-cmd add-port=9060/udp --permanent`  
+`firewall-cmd --reload`  
+
+**Note:** If needed, do this same thing on any other firewall to allow the connectivity through.  Port 9060/UDP is the port that the HEPlify capture agent sends to by default.
+
+
+If everything is working properly the **Heplify-Server** service is now ready to ingest data from the Heplify capture agent service.  You can verify this by using the `tail` command to look at the `heplify-server.log` file.  If working properly you will see the packets flowing through this file.
+
+`tail -f /opt/heplify-server.log`
+
+You can verify that PostgreSQL is writing data into the database by using the `top` command.  There should be postmaster commands running in the output.
