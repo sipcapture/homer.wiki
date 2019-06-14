@@ -234,3 +234,75 @@ If everything is working properly the **Heplify-Server** service is now ready to
 `tail -f /opt/heplify-server.log`
 
 You can verify that PostgreSQL is writing data into the database by using the `top` command.  There should be postmaster commands running in the output.
+
+
+***
+## VictoriaMetrics and Prometheus
+
+VictoriaMetrics takes the place of InfluxDB to store the time series data for long periods of time, and Prometheus is used to ingest that data from the HEPlify-server and send it into the VictoriaMetrics database.  It makes sense to put both of these on the same server since Prometheus is the process that will feed VictoriaMetrics the data.
+
+
+**System Requirements:**
+* 4 vCPUs
+* 8GB RAM
+* 1TB Storage
+
+**Package Requirements**
+* EPEL  
+``yum install epel-release -y``  
+* Go programming language  
+``yum install go -y``
+
+
+### VictoriaMetrics Install
+
+VictoriaMetrics Source Information: [https://github.com/VictoriaMetrics/VictoriaMetrics/wiki/Single-server-VictoriaMetrics#how-to-build-from-sources](https://github.com/VictoriaMetrics/VictoriaMetrics/wiki/Single-server-VictoriaMetrics#how-to-build-from-sources)
+* Please reference this for sizing and scaling information.
+
+**Installing with Yum package manager**
+- There is an unofficial Yum repository that stores the most recent VictoriaMetrics services for install.
+- Source: [https://copr.fedorainfracloud.org/coprs/antonpatsev/VictoriaMetrics/](https://copr.fedorainfracloud.org/coprs/antonpatsev/VictoriaMetrics/)  
+
+1. This installs the victoriametrics binaries into /usr/local/bin  
+``yum -y install yum-plugin-copr``  
+``yum copr enable antonpatsev/VictoriaMetrics``  
+``yum makecache``  
+``yum -y install victoriametrics``
+
+2. Open the necessary Firewall port(s).  
+``firewall-cmd --add-port=8428/tcp --permanent``  
+``firewall-cmd --reload``
+
+3. Create a directory to store the VictoriaMetrics database data.  If possible this should be placed into large fast storage, and mounted accordingly.  
+``mkdir /data``
+
+4. Start VictoriaMetrics from the command line.
+* By default I will use the following arguments.  
+``-storageDataPath /data``  (Defines the path to the data directory.)  
+``-retentionPeriod 1``  (Defines the retention period in months.  Anything over this will be deleted.)  
+``victoriametrics -storageDataPath /data -retentionPeriod 1``
+
+5. Create a system service file to run the VictoriaMetrics binaries as a service.
+* Create file /etc/systemd/system/victoriametrics.service
+* Add the following content.
+
+			[Unit]
+			Description=VictoriaMetrics Server
+			After=network.target
+			
+			[Service]
+			WorkingDirectory=/usr/local/bin
+			ExecStart=/usr/local/bin/victoriametrics -storageDataPath /data -retentionPeriod 1
+			Restart=on-failure
+			RestartSec=10s
+			Type=simple
+			
+			[Install]
+			WantedBy=multi-user.target
+
+6. Start the service.  
+``systemctl daemon-reload``  
+``systemctl enable victoriametrics``  
+``systemctl start victoriametrics``
+
+
