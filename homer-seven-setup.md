@@ -306,3 +306,80 @@ VictoriaMetrics Source Information: [https://github.com/VictoriaMetrics/Victoria
 ``systemctl start victoriametrics``
 
 
+### Prometheus Install
+
+For Prometheus to scrape the data from the HEPlify-server services, that server has to be configured to allow connections on the Prometheus port.  By default this is port 9096 in the configuration file, defined by the **PromAddr** variable.  
+
+- Do the following on the HEPlify-server host to allow this connectivity.  
+``firewall-cmd --add-port=9096/tcp --permanent``  
+``firewall-cmd --reload``  
+
+This is the document I followed to install Prometheus: [https://www.fosslinux.com/10398/how-to-install-and-configure-prometheus-on-centos-7.htm](https://www.fosslinux.com/10398/how-to-install-and-configure-prometheus-on-centos-7.htm)
+
+1. Download the most recent version of Prometheus from the official download site, [https://prometheus.io/download/](https://prometheus.io/download/)
+- As of May 2019 this is the command.  
+``wget https://github.com/prometheus/prometheus/releases/download/v2.10.0/prometheus-2.10.0.linux-amd64.tar.gz``
+			
+2. Create a new user that the prometheus service will run under.  
+``useradd --no-create-home --shell /bin/false prometheus``
+			
+3. Create the required directory structure.  
+``mkdir /etc/prometheus``  
+``mkdir /var/lib/prometheus``  
+``chown prometheus:prometheus /var/lib/prometheus``
+			
+4. Extract the prometheus tarball.  
+``tar -zxvf prometheus-2.10.0.linux-amd64.tar.gz``
+			
+5. Copy the Prometheus binaries to ``/usr/local/bin/``  
+``cp prometheus-2.10.0.linux-amd64/prometheus /usr/local/bin/``  
+``cp prometheus-2.10.0.linux-amd64/promtool /usr/local/bin/``  
+			
+6.Change the ownership of the copied files to the prometheus user and group.  
+``chown prometheus:prometheus /usr/local/bin/prometheus``  
+``chown prometheus:prometheus /usr/local/bin/promtool``
+			
+7. Copy consoles and console_libraries to ``/etc/prometheus``  
+``cp -r prometheus-2.10.0.linux-amd64/consoles /etc/prometheus``  
+``cp -r prometheus-2.10.0.linux-amd64/console_libraries /etc/prometheus``  
+			
+8. Change ownership of the ``/etc/prometheus`` directory to the prometheus user and group.  
+``chown -R prometheus:prometheus /etc/prometheus``
+	
+9. Now that the binaries have been installed we need to create the configuration file and setup the service file.  You can get a baseline configuration file from the Homer docker image on the HEPlify-server server.  Use this as the baseline configuration and change the following variable accordingly.
+- Path: ``/opt/heplify-server/docker/hep-prom-graf/prometheus/prometheus.yml``
+- Set ``external_labels`` value to whatever make sense to you.  This is the label that the Prometheus service will put on the time series.
+- Set the ``job_name`` - targets value to the IP address of the HEPlify-server system.
+- Add this to the end of the file to write the data into the VictoriaMetrics storage system.
+
+				remote_write:
+				  - url: http://127.0.0.1:8428/api/v1/write
+				    queue_config:
+				      max_samples_per_send: 10000
+				
+10. Change the ownership of the prometheus.yml file to the prometheus user and group.  
+``chown prometheus:prometheus /etc/prometheus/prometheus.yml``
+			
+11. Create a service file so the prometheus service can run on system startup.  
+``vi /etc/systemd/system/prometheus.service``  
+
+			[Unit]
+			Description=Prometheus
+			Wants=network-online.target
+			After=network-online.target victoriametrics.service
+
+			[Service]
+			User=prometheus
+			Group=prometheus
+			Type=simple
+			ExecStart=/usr/local/bin/prometheus --config.file /etc/prometheus/prometheus.yml --storage.tsdb.path /var/lib/prometheus/ --web.console.templates=/etc/prometheus/consoles --web.console.libraries=/etc/prometheus/console_libraries
+			
+			[Install]
+			WantedBy=multi-user.target
+			
+12. Start the service and enable it.  
+``systemctl daemon-reload``  
+``systemctl start prometheus``  
+``systemctl enable prometheus``
+	
+13. Make sure the service is running and working using ``systemctl status prometheus``
