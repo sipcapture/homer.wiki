@@ -1,7 +1,22 @@
 # HOMER 7
 
+***
+
+## Table of Contents
+1. [HEPlify Capture Agent](https://github.com/sipcapture/homer/wiki/homer-seven-setup/_edit#the-heplify-capture-agent)
+2. [PostgreSQL-10](https://github.com/sipcapture/homer/wiki/homer-seven-setup/_edit#postgresql-10)
+3. [HEPlify-Server](https://github.com/sipcapture/homer/wiki/homer-seven-setup/_edit#heplify-server)
+4. [VictoriaMetrics and Prometheus](https://github.com/sipcapture/homer/wiki/homer-seven-setup/_edit#victoriametrics-and-prometheus)
+5. [Homer Web App](https://github.com/sipcapture/homer/wiki/homer-seven-setup/_edit#homer-web-app)
+6. [Grafana](https://github.com/sipcapture/homer/wiki/homer-seven-setup/_edit#grafana)
+7. [Useful Information and References](https://github.com/sipcapture/homer/wiki/homer-seven-setup/_edit#useful-information)
+
+
+***
+
+
 ## Overview of Components
-There are quite a few components which make up a complete Homer 7 stack.  Below is the list for this guide.
+There are quite a few components which make up a complete Homer 7 stack.  Below is the list for this guide.  These are the links to each individual component for easy reference.
 
 - [HEPlify Capture Agent](https://github.com/sipcapture/heplify)
 - [HEPlify Server](https://github.com/sipcapture/heplify-server)
@@ -526,3 +541,153 @@ Add this code:
 6. Enable nginx and start it.  
 ``systemctl enable nginx``  
 ``systemctl start nginx``
+
+
+***
+
+## Grafana
+The Grafana services will be installed on the same server as the Homer WUI server.  Grafana is the service capable of reading the VictoriaMetrics data and displaying it in a human-viewable fashion.
+
+Grafana RPM Install Guide: [https://grafana.com/docs/installation/rpm/](https://grafana.com/docs/installation/rpm/)
+
+### Installation
+
+Install Via YUM Repository
+
+1. Add the following to a new file at ``/etc/yum.repos.d/grafana.repo``
+
+		[grafana]
+		name=grafana
+		baseurl=https://packages.grafana.com/oss/rpm
+		repo_gpgcheck=1
+		enabled=1
+		gpgcheck=1
+		gpgkey=https://packages.grafana.com/gpg.key
+		sslverify=1
+		sslcacert=/etc/pki/tls/certs/ca-bundle.crt
+
+2. Install using ``yum install grafana``
+	
+3. Start the Grafana service and enable it for boot.  
+``systemctl start grafana-server``  
+``systemctl enable grafana-server``  
+		
+4. Grafana runs on port 3000 by default, so open this in the firewall.  
+``firewall-cmd --add-port=3000/tcp --permanent``  
+``firewall-cmd --reload``  
+
+
+### Initial Connection and Datasource Setup
+
+You can now browse to the Grafana server for the first time.  The default username and password are both "admin" and you will be required to set a new admin password on first login.
+
+``http://homer-IP:3000``
+		
+Once connected add the VictoriaMetrics datasource like any other Prometheus datasource.  
+- Go to Add Datasource
+- Select Prometheus
+- Accept the default name of "Prometheus".
+- Set the HTTP URL to ``http://<victoriametrics_ip>:8428``
+- Leave all other values at their defaults and click on "Save & Test" to complete.
+- If all goes well you should see a green "Datasource is Working" message.
+
+
+### Loading in the Homer Dashboards
+
+The Homer Grafana dashboards can be found in the Homer Docker image GitHub source.  
+
+**Source:** https://github.com/sipcapture/homer-docker/tree/master/heplify-server/hom7-hep-prom-graf/grafana/provisioning/dashboards
+
+The ones that seem to work best with Homer7 are the following.  
+- QOS_RTCP.json
+- SIP_Calls_Registers.json
+- SIP_Error_Rates.json
+- SIP_KPI.json
+- SIP_Methods_Responses.json
+- SIP_Overview.json
+			
+To load the dashboards in browse to Dashboards > Manage  
+- Click the _Import_ button
+- Click the _Upload .json File_ button
+- Select the .json file to import
+- In the Options window select the Prometheus datasource, then click the _Import_ button to finish.
+- Repeat this process to load in the other dashboards.
+
+
+### Attach Grafana to Postgres
+
+Source: https://grafana.com/docs/features/datasources/postgres/
+
+It is best practice to only allow the Grafana reader user to have SELECT permissions on the PostgreSQL databases.  Log into the database server using the psql client and configure a new user account for this.  Note that "schema" below refers to the specific database you want to query.  
+``psql``  
+``CREATE USER grafanareader WITH PASSWORD 'password';``  
+``GRANT CONNECT ON DATABASE homer_data TO grafanareader;``  
+``GRANT USAGE ON SCHEMA public TO grafanareader;``  
+``GRANT SELECT ON ALL TABLES IN SCHEMA public TO grafanareader;``  
+``\q`` (quit)
+
+Next the pg_hba.conf file needs to be modified to allow connectivity from the Grafana server IP address. If Grafana is being hosted on the same server as the Homer web-app then this is already done.
+
+Open the Grafana dashboard and go to Configuration > Data Sources  
+- Click _Add data source_
+- Select _PostgreSQL_
+- Give the Data Source a good name
+- Set the PostgreSQL Connection values
+- _Host_ = <ip_of_postgre>:5432
+- _Database_ = homer_data
+- _User_ = grafanareader
+- _Password_ = <password specified above>
+- _SSL Mode_ = disable (set this based on whether you're using SSL certificates for communication)
+- Set the PostgreSQL details value  
+``Version = 10``
+- Click _Save & Test_
+
+If all of this works you'll receive a green bar with "Database Connection OK"
+
+
+
+***
+
+That's it!  If you've followed this guide carefully, you should have a working Homer 7 stack collecting and reporting on data.
+
+
+***
+
+## Useful Information
+
+Here is some other useful information that I have collected for everyone's reference.
+
+### KPIs
+Key Performance Indicators which can be looked up here: https://tools.ietf.org/html/rfc6076
+
+**Session Establishment Ratio (SER)**
+
+>    This metric is used to detect the ability of a terminating UA or
+>    downstream proxy to successfully establish sessions per new session
+>    INVITE requests.
+
+
+**Session Establishment Effectiveness Ratio (SEER)**
+
+>    This metric is complimentary to SER, but is intended to exclude the
+>    potential effects of an individual user of the target UA from the
+>    metric.
+
+
+**Session Completion Ratio (SCR)**
+
+>    A session completion is defined as a SIP dialog, which completes
+>    without failing due to a lack of response from an intended proxy or
+>    UA.
+
+**Ineffective Registration Attempts (IRAs)**
+
+>    Ineffective registration attempts are utilized to detect failures or
+>    impairments causing the inability of a registrar to receive a UA
+>    REGISTER request.
+
+
+**Ineffective Session Attempts (ISAs)**
+
+>    Ineffective session attempts occur when a proxy or agent internally
+>    releases a setup request with a failed or overloaded condition.
