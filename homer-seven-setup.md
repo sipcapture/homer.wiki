@@ -383,3 +383,146 @@ This is the document I followed to install Prometheus: [https://www.fosslinux.co
 ``systemctl enable prometheus``
 	
 13. Make sure the service is running and working using ``systemctl status prometheus``
+
+
+***
+
+## Homer Web App
+This is the Web application which displays the Homer WUI to the user.
+
+**System Requirements:** (A little beefier because Grafana will also be installed on this server.)
+- 2 vCPUs
+- 8GB RAM
+- 40GB Storage
+	
+**Note:** Because this will be running java nodes, make sure that you install the java binaries on system install.
+
+
+**Package Requirements**
+- EPEL  
+``yum install epel-release -y``  
+- Go programming language  
+``yum install go -y``  
+
+1. Allow the web port through the firewall.  By default this is port 80.  
+``firewall-cmd --add-port=80/tcp --permanent``  
+``firewall-cmd --reload``
+
+2. Clone the GitHub repository to ``/opt/homer-app``  
+``cd /opt``  
+``git clone https://github.com/sipcapture/homer-app``
+
+3. Install NVM from GitHub (Source: https://github.com/nvm-sh/nvm#installation-and-update)  
+``curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.34.0/install.sh | bash``  
+- Log out of the server connection and reconnect to finish this piece.
+
+4. Get the current Homer-App node version.  
+``cat /opt/homer-app/.node_version``  
+
+5. Install a matching node version accordingly.  
+``nvm install 8.9.1``
+
+6. Install npm dependencies.  
+``cd /opt/homer-app``  
+``npm install webpack@3.1.0``  
+``npm install less@2.3.1``  
+``npm install popper.js@1.14.7``  
+``npm install @babel/core@7.0.0-beta.40``  
+``npm install pg@7.11.0``  
+``npm install && npm install -g knex eslint eslint-plugin-html eslint-plugin-json eslint-config-google``
+
+7. Configure the Postgres Database connection in the ``config.js`` file.  
+``vi /opt/homer-app/config.js``  
+Set **host:** value to the IP address of the PostgreSQL server.  
+Set **user:** and **password:** values to a user with access to the ``homer_data`` and ``homer_config`` databases.  These are automatically generated the first time you run the heplify-server service.
+
+- This is an example of what the configuration block will look like for the PostgreSQL configuration.
+
+			const pgsql = {
+			  host: '[postgre_server_ip]',
+			  user: '[postgre_user]',
+			  port: 5432,
+			  password: '[postgre_password]',
+			  charset: 'utf8',
+			  timezone: 'utc',
+			  pool: {
+			    afterCreate: function(connection, callback) {
+			      connection.query('SET timezone = "UTC";', function(err) {
+			        callback(err, connection);
+			      });
+			    },
+			  },
+			};
+
+
+8. Build the app bundle using webpack.  Do this within the ``/opt/homer-app`` directory.  
+``npm run build``
+
+You can now test the install by running ``npm start`` within the ``/opt/homer-app`` directory.  Then browse to the server web address.  
+- Default username: **admin**
+- Default password: **sipcapture**
+
+9. Setting up the homer-app as a service.  
+- Add the following service file in ``/etc/systemd/system/``
+- Name: homer-app.service   
+Put this in the file:
+
+			[Unit]
+			Description=Homer 7 UI
+			After=network.target
+			
+			[Service]
+			WorkingDirectory=/opt/homer-app
+			ExecStart=/root/.nvm/versions/node/v8.9.1/bin/node --max_old_space_size=2048 /opt/homer-app/bootstrap.js
+			Restart=on-failure
+			RestartSec=10s
+			Type=simple
+			
+			[Install]
+			WantedBy=multi-user.target
+			
+10. Reload the systemctl services and start the service.  
+``systemctl daemon-reload``  
+``systemctl enable homer-app``  
+``systemctl start homer-app``  
+
+You can now browse to the server IP in order to verify that it's working properly.
+
+
+### Running with Nginx
+
+1. Install the nginx service.  
+``yum install nginx -y``
+
+If you have Selinux running, make sure you set the following variable otherwise nginx will not be able to redirect properly.  
+``setsebool -P httpd_can_network_connect 1``
+
+2. Set the homer-app configuration to use a non-standard web port to stop it from advertising outside the server.  Reconfigure the /opt/homer-app/server/config.js file.
+
+- Under export default {  
+``http_port: 8080``  
+``https_port: 8443``  
+
+3. Restart the homer-app service.
+
+4. Configure nginx:
+
+5. Create a new configuration file for the homer app under ``/etc/nginx/conf.d``  
+``vi /etc/nginx/conf.d/homer-app.conf``  
+Add this code:
+
+				server {
+				    listen 80;
+				    server_name <hostname_of_homer>;
+				
+				    location / {
+				        proxy_set_header   X-Forwarded-For $remote_addr;
+				        proxy_set_header   Host $http_host;
+				        proxy_pass         http://127.0.0.1:8080;
+				    }
+				}
+
+				
+6. Enable nginx and start it.  
+``systemctl enable nginx``  
+``systemctl start nginx``
