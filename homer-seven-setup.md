@@ -3,13 +3,13 @@
 ***
 
 ## Table of Contents
-1. [HEPlify Capture Agent](https://github.com/sipcapture/homer/wiki/homer-seven-setup/_edit#the-heplify-capture-agent)
-2. [PostgreSQL-10](https://github.com/sipcapture/homer/wiki/homer-seven-setup/_edit#postgresql-10)
-3. [HEPlify-Server](https://github.com/sipcapture/homer/wiki/homer-seven-setup/_edit#heplify-server)
-4. [VictoriaMetrics and Prometheus](https://github.com/sipcapture/homer/wiki/homer-seven-setup/_edit#victoriametrics-and-prometheus)
-5. [Homer Web App](https://github.com/sipcapture/homer/wiki/homer-seven-setup/_edit#homer-web-app)
-6. [Grafana](https://github.com/sipcapture/homer/wiki/homer-seven-setup/_edit#grafana)
-7. [Useful Information and References](https://github.com/sipcapture/homer/wiki/homer-seven-setup/_edit#useful-information)
+1. [HEPlify Capture Agent](https://github.com/sipcapture/homer/wiki/homer-seven-setup/#the-heplify-capture-agent)
+2. [PostgreSQL-10](https://github.com/sipcapture/homer/wiki/homer-seven-setup/#postgresql-10)
+3. [HEPlify-Server](https://github.com/sipcapture/homer/wiki/homer-seven-setup/#heplify-server)
+4. [VictoriaMetrics and Prometheus](https://github.com/sipcapture/homer/wiki/homer-seven-setup/#victoriametrics-and-prometheus)
+5. [Homer Web App](https://github.com/sipcapture/homer/wiki/homer-seven-setup/#homer-web-app)
+6. [Grafana](https://github.com/sipcapture/homer/wiki/homer-seven-setup/#grafana)
+7. [Useful Information and References](https://github.com/sipcapture/homer/wiki/homer-seven-setup/#useful-information)
 
 
 ***
