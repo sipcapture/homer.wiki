@@ -833,3 +833,18 @@ Key Performance Indicators which can be looked up here: https://tools.ietf.org/h
 
 >    Ineffective session attempts occur when a proxy or agent internally
 >    releases a setup request with a failed or overloaded condition.
+
+
+## The Homer Dashboard
+
+The Homer dashboard allows you to grab all the signaling details for a set of calls.  Searching is a little non-intuitive.  Here are some suggestions to make use of the search features.
+
+- Set the Time appropriately on the top-left of the screen where it says "Today".  My suggestion is to use a specific time frame.
+- Next enter either the To number or the From number in the Search query and click on Search.  This will bring up a new window with all of the results from the query.
+- **To** searches work best.
+- From the resulting values you can click on the **SID** to bring up the details from the call. 
+
+- **Flow** = SIP Ladder
+- **QoS** = RTCP QoS Values
+- **Loki** allows you to search the Loki log server for all of the resulting logs and drill down into specific packet information on the RTCP values.
+- **Export** allows you to export the information into a PCAP file.
