@@ -9,7 +9,8 @@
 4. [VictoriaMetrics and Prometheus](https://github.com/sipcapture/homer/wiki/homer-seven-setup/#victoriametrics-and-prometheus)
 5. [Homer Web App](https://github.com/sipcapture/homer/wiki/homer-seven-setup/#homer-web-app)
 6. [Grafana](https://github.com/sipcapture/homer/wiki/homer-seven-setup/#grafana)
-7. [Useful Information and References](https://github.com/sipcapture/homer/wiki/homer-seven-setup/#useful-information)
+7. [Loki and Promtail](https://github.com/sipcapture/homer/wiki/homer-seven-setup/#loki-and-promtail)
+8. [Useful Information and References](https://github.com/sipcapture/homer/wiki/homer-seven-setup/#useful-information)
 
 
 ***
@@ -644,6 +645,147 @@ Open the Grafana dashboard and go to Configuration > Data Sources
 
 If all of this works you'll receive a green bar with "Database Connection OK"
 
+
+***
+
+## Loki and Promtail
+Loki is Grafana's log ingestion server.
+
+Loki Source: https://github.com/grafana/loki#loki-like-prometheus-but-for-logs
+
+
+**System Requirements**  
+- 2 vCPUs
+- 4GB RAM
+- 500GB Storage
+
+
+**Package Requirements**
+- EPEL  
+``yum install epel-release -y``  
+- Go programming language  
+``yum install go -y``
+
+
+### Installing Loki
+
+1. Use Go to grab the loki files and get them installed.  
+``go get github.com/grafana/loki`` 
+``cd $HOME/go/src/github.com/grafana/loki/cmd/loki``  
+
+2. Get the dependencies as well.  
+``go get -d ./…``
+``go build ./cmd/loki``
+		
+3. Install promtail next.  
+``go build ./cmd/promtail``
+
+4. Copy the resulting built packages to ``/opt/loki``  
+``cp -r $HOME/go/src/github.com/grafana/loki /opt/loki``
+		
+
+### Running Loki and Promtail
+
+1. First create the folders in the file system where you want to store the Loki data.  
+``mkdir /var/loki``  
+``mkdir /var/loki/index /var/loki/chunks``
+		
+2. Modify the configuration file in ``/opt/loki/cmd/loki/loki-local-config.yaml`` and make the following changes.  
+``boltdb directory: /var/loki/index``  
+``filesystem directory: /var/loki/chunks``
+
+**Note:** Make sure you modify these so they reside in a large file storage space.  If you have a lot of voice traffic these logs will very quickly fill up your disk space.
+		
+3. Run Loki by using command ``/opt/loki -config.file=/opt/loki/cmd/loki/loki-local-config.yaml``  If all goes well this will generate the tables and indexes in the filesystem.
+
+4. Set up Service Files
+
+- Create a service file so the Loki service can run on system startup.
+``vi /etc/systemd/system/loki.service``
+		
+		[Unit]
+		Description=Grafana Loki
+		Wants=network-online.target
+		After=network-online.target 
+		
+		[Service]
+		WorkingDirectory=/opt/loki
+		ExecStart=/opt/loki/loki -config.file=/opt/loki/cmd/loki/loki-local-config.yaml
+		Restart=on-failure
+		RestartSec=10s
+		Type=simple
+		
+		[Install]
+		WantedBy=multi-user.target
+
+- Start the loki service.    		
+``systemctl daemon-reload``  
+``systemctl start loki``  
+``systemctl enable loki``  
+
+- Create a service file so the Promtail service can run on system startup.  
+``vi /etc/systemd/system/promtail.service``
+		
+		[Unit]
+		Description=Grafana Promtail
+		Wants=network-online.target
+		After=network-online.target loki.service
+		
+		[Service]
+		WorkingDirectory=/opt/loki
+		ExecStart=/opt/loki/promtail -config.file=/opt/loki/cmd/promtail/promtail-local-config.yaml
+		Restart=on-failure
+		RestartSec=10s
+		Type=simple
+		
+		[Install]
+		WantedBy=multi-user.target
+	
+- Start the promtail service.  
+``systemctl daemon-reload``  
+``systemctl start promtail``  
+``systemctl enable promtail``
+	
+**Note:** It is important that the Promtail service start After the Loki service, otherwise the datasource may become unstable in Grafana.
+	
+
+5. Open the Firewall Ports  
+- Loki needs to have port TCP/3100 open in order to receive data.  
+``firewall-cmd --add-port=3100/tcp --permanent``  
+``firewall-cmd --reload``
+	
+
+### Sending Data into Loki
+
+Now that Loki is up and running we need to send data into it.  This is done on the HEPlify-server.  You need to modify the heplify-server.toml file on the HEPlify Server.
+
+- Set the ``LokiURL`` value to ``"http://<loki_server_ip>:3100/api/prom/push"``
+- Set the ``LokiHEPFilter`` value to ``[1,5,100]``
+- Restart the heplify-server service.
+
+
+### Connect Grafana to Loki
+
+- On the Grafana web interface go to Configuration > Data Sources
+
+1. Click **Add data source**
+2. Select **Loki** from the data source type list.
+3. Give the Datasource a name, or accept the default Loki name.
+4. Under **HTTP URL** enter: ``http://<loki_server_ip>:3100``
+5. Click on **Save & Test**  
+If this works properly you will get a nice green message that states "Data source connected and labels found."
+
+
+### Viewing Data in Grafana
+
+To view the data that Loki generates you need to go to the Explore feature, then select the Loki datasource in the drop-down on the top.  Then click on Log labels and select the job ID that you'd like to see.
+
+
+### Connect Homer Web to Loki
+
+Log into the Homer web-app as an admin and go to **Preferences**.  
+- Select **advanced**  
+- Modify the **lokiserver** connection to point to the IP address of the Loki server.
 
 
 ***
