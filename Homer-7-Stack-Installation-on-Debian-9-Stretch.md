@@ -6,32 +6,25 @@ HEPlify Capture needs to be installed on the system you would like to capture th
 * PCAP Libraries
 
 ### Installation
-1. Install your prerequisites.
-
+1. Install your prerequisites.  
     `apt install git make libpcap-dev curl sudo`
-2. Install Golang. 
-    `cd /usr/src/`
-    `curl -O https://dl.google.com/go/go1.12.5.linux-amd64.tar.gz`
-    `tar xvf go1.12.5.linux-amd64.tar.gz`
-    `sudo chown -R root:root ./go`
-    `sudo mv go /usr/local`
+2. Install Golang.   
+    `cd /usr/src/`  
+    `curl -O https://dl.google.com/go/go1.12.5.linux-amd64.tar.gz`  
+    `tar xvf go1.12.5.linux-amd64.tar.gz`  
+    `sudo chown -R root:root ./go`  
+    `sudo mv go /usr/local`  
 
 * First, set Go's root value, which tells Go where to look for its files:
-    `vim ~/.profile`
-
-    `export GOPATH=$HOME/work`
-
-    `export PATH=$PATH:/usr/local/go/bin:$GOPATH/bin`
-
-* Next, refresh your profile by running:
-
-`source ~/.profile`
-
-2. Clone the github repo  
-    `git clone https://github.com/sipcapture/heplify`  
-3. Run the make file in the cloned location with the `make` command.
-    `cd heplify && make` 
-4. Move the files to `/opt/heplify` path.  
+    `vim ~/.profile`  
+    `export GOPATH=$HOME/work`  
+    `export PATH=$PATH:/usr/local/go/bin:$GOPATH/bin`  
+* Next, refresh your profile by running:  
+     `source ~/.profile`
+3. Clone the github repo  
+    `cd /opt/ && git clone https://github.com/sipcapture/heplify`  
+4. Run the make file in the cloned location with the `make` command.  
+    `cd heplify && make`   
 5. Note: Heplify capture requires root permissions to run.  
 
 **Testing**  
