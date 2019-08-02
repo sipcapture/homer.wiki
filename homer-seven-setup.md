@@ -2,6 +2,17 @@
 
 ***
 
+## Major Changes
+1. Capture Server was changed from Kamailio to Heplify-Server. 
+2. PostgreSQL was used instead of MySQL due to better partitioning, native JSON support. 
+3. Support Natively different Metrics Stacks. (Prometheus, Loki, ElasticSearch...) 
+4. Better APIs
+
+***
+
+
+***
+
 ## Table of Contents
 1. [HEPlify Capture Agent](https://github.com/sipcapture/homer/wiki/homer-seven-setup/#the-heplify-capture-agent)
 2. [PostgreSQL-10](https://github.com/sipcapture/homer/wiki/homer-seven-setup/#postgresql-10)
@@ -29,13 +40,13 @@ There are quite a few components which make up a complete Homer 7 stack.  Below 
 - [Loki and Promtail](https://github.com/grafana/loki)
 
 ### Operating System Note
-A quick note regarding the other components used in this guide.  My operating system of choice is CentOS 7, and as such I have referenced and used RPM and YUM repos wherever possible to make updating components easier in the future.  This should work fine for most RedHat distributions.  If you prefer to use a different Linux distribution, please adjust accordingly and/or feel free to suggest the required edits so as to make this guide as complete as possible.
+Centos7 was used to as preferred OS for this installation but should work fine for the most RedHat distributions.  If you prefer to use a different Linux distribution, please adjust accordingly and/or feel free to suggest the required edits so as to make this guide as complete as possible.
 
 
 ***
 
 ## The HEPlify Capture Agent
-As anyone knows, you can't gather information without someone and/or something listening for it.  The HEPlify Capture Agent does just that, then sends the data to the HEPlify-Server to be ingested and sent out to the other components of the stack.
+As anyone knows, you can't gather information without someone and/or something listening for it.  HEPlify Capture needs to be installed on the system you would like to capture the traffic on. The HEPlify Capture captures the data, sends it to the HEPlify-Server to be ingested which sent it out to the other components of the stack.
 
 ### OS and Hardware Requirements
 **Hardware:**
