@@ -61,22 +61,6 @@ You should now be able to start the heplify capture by running the heplify execu
 - Validate that the service is running by using `systemctl status heplify`
 - The log is written to /opt/heplify/heplify.log
 
-### Setting up the Mirror Port on the Switch
-For this guide I used a Cisco switch to connect everything.  In order for the HEPlify Capture Agent to receive the data from the VoIP services the traffic needs to be mirrored into the agent.  Here are the commands for most Cisco switches.
-
-- Configure the source for the monitor session.  This is the interface or interfaces from which you would like to capture the data.  You can add multiples to this list if needed.
-
-`monitor session 1 source interface GigabitEthernet 0/0/x`  
-
-- Configure the destination for the monitor session.  This should be the 2nd NIC port connected to the HEPlify Capture Agent hardware.
-
-`monitor session 1 destination interface GigabitEthernet 0/0/y`
-
-
-_Here is Cisco's SPAN Guide for reference:_ [SPAN Command Reference](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&cad=rja&uact=8&ved=2ahUKEwiImeTjrdPiAhVmUt8KHaQHD88QFjAAegQIAxAC&url=https%3A%2F%2Fwww.cisco.com%2Fc%2Fen%2Fus%2Ftd%2Fdocs%2Foptical%2Fcpt%2Fr9_5%2Fcommand%2Freference%2Fcpt95_cr%2Fcpt95_cr_chapter_010000.pdf&usg=AOvVaw1oApSp0fJmsIMuoNGLHP2-)
-
-
-
 ***
 
 ## PostgreSQL 10
@@ -87,31 +71,24 @@ Minimum 4 CPUs
 Minimum 16GB RAM  
 Minimum 1TB Storage Space  
 
-**Package Requirements:**  
-- Epel-Release  
-`yum install -y epel-release`
-
 **Note:** Make sure your PostgreSQL Data directory is configured to point to a very large data storage space.  By default PostgreSQL will put all data into the same directory as the configuration files.
 
 ### Install and Start PostgreSQL-10
 
-1. Get the postgresql-10 repo installed.  
-`rpm -Uvh https://yum.postgresql.org/10/redhat/rhel-7-x86_64/pgdg-centos10-10-2.noarch.rpm`
+1. Add the key.  
+`wget -q https://www.postgresql.org/media/keys/ACCC4CF8.asc -O- | sudo apt-key add -`
+
+2. Add repository  
+`echo "deb http://apt.postgresql.org/pub/repos/apt/ stretch-pgdg main" > /etc/apt/sources.list.d/postgresql.list`
+
+3. Install postgresql-10 from the repo.  
+`apt-get update && apt-get install -y postgresql-10`
 		
-2. Install postgresql-10 from the repo.  
-`yum install postgresql10-server postgresql10 -y`
+4. Enable the services.  
+`systemctl enable postgresql`  
+`systemctl start postgresql`
 		
-3. Initialize the postgresql-10 configuration.  This sets up the system databases and gets the PostgreSQL server ready to run.  
-`/usr/pgsql-10/bin/postgresql-10-setup initdb`
-		
-4. Verify the version installed.  
-`/usr/pgsql-10/bin/postgres -V`
-		
-5. Enable the services.  
-`systemctl enable postgresql-10`  
-`systemctl start postgresql-10`
-		
-6. Set the password on the postgres user account on the database server.  
+5. Set the password on the postgres user account on the database server.  
 `su -l postgres`  
 `psql`  
 `\password`  
@@ -135,13 +112,8 @@ Add to the bottom of the file this line:
 * `data_directory = '[path to data directory]'`
 		
 9. Restart the postgresql-10 service to commit the changes.  
-`systemctl restart postgresql-10`
+`systemctl restart postgresql`
 		
-10. Allow the firewall to accept the inbound connections on port 5432 for PostgreSQL clients.  
-`firewall-cmd --add-port=5432/tcp --permanent`  
-`firewall-cmd --reload`
-
-
 ***
 ## HEPlify-Server
 
@@ -153,21 +125,8 @@ The HEPlify-Server is the "traffic cop" of all of the data that comes into the H
 * 100GB Storage
 
 **Package Requirements**  
-* epel-release
-* libpcap-devel
+* libpcap-dev
 * Go programming language
-
-### Installation
-1. Install the required components.  
-`yum install epel-release libpcap-devel`  
-`yum install go -y`  
-
-2. Install the PostgreSQL Client.
-* Get the postgresql-10 repo installed.  
-`rpm -Uvh https://yum.postgresql.org/10/redhat/rhel-7-x86_64/pgdg-centos10-10-2.noarch.rpm`  
-* Install postgresql-10 client.  
-`yum install postgresql10 -y`
-
 
 **Install the Heplify-Server Binaries**
 
@@ -207,13 +166,6 @@ The HEPlify-Server is the "traffic cop" of all of the data that comes into the H
 
 * You can verify that the service is able to connect to the postgre server by looking at the `/opt/heplify-server/heplify-server.log` file.
 
-6. Open the required firewall ports so the Heplify capture agent can send data in.  
-`firewall-cmd add-port=9060/udp --permanent`  
-`firewall-cmd --reload`  
-
-**Note:** If needed, do this same thing on any other firewall to allow the connectivity through.  Port 9060/UDP is the port that the HEPlify capture agent sends to by default.
-
-
 If everything is working properly the **Heplify-Server** service is now ready to ingest data from the Heplify capture agent service.  You can verify this by using the `tail` command to look at the `heplify-server.log` file.  If working properly you will see the packets flowing through this file.
 
 `tail -f /opt/heplify-server.log`
@@ -233,8 +185,7 @@ VictoriaMetrics takes the place of InfluxDB to store the time series data for lo
 * 1TB Storage
 
 **Package Requirements**
-* EPEL  
-``yum install epel-release -y``  
+
 * Go programming language  
 ``yum install go -y``
 
@@ -389,32 +340,17 @@ This is the Web application which displays the Homer WUI to the user.
 - Go programming language  
 ``yum install go -y``  
 
-1. Allow the web port through the firewall.  By default this is port 80.  
-``firewall-cmd --add-port=80/tcp --permanent``  
-``firewall-cmd --reload``
-
-2. Clone the GitHub repository to ``/opt/homer-app``  
+1. Clone the GitHub repository to ``/opt/homer-app``  
 ``cd /opt``  
 ``git clone https://github.com/sipcapture/homer-app``
 
-3. Install NVM from GitHub (Source: https://github.com/nvm-sh/nvm#installation-and-update)  
-``curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.34.0/install.sh | bash``  
-- Log out of the server connection and reconnect to finish this piece.
+2. Install NVM from GitHub (Source: https://github.com/nvm-sh/nvm#installation-and-update)  
+``curl -sL https://deb.nodesource.com/setup_10.x | bash -``  
+``apt-get install -y nodejs
 
-4. Get the current Homer-App node version.  
-``cat /opt/homer-app/.node_version``  
-
-5. Install a matching node version accordingly.  
-``nvm install 8.9.1``
-
-6. Install npm dependencies.  
+3. Install npm dependencies.  
 ``cd /opt/homer-app``  
-``npm install webpack@3.1.0``  
-``npm install less@2.3.1``  
-``npm install popper.js@1.14.7``  
-``npm install @babel/core@7.0.0-beta.40``  
-``npm install pg@7.11.0``  
-``npm install && npm install -g knex eslint eslint-plugin-html eslint-plugin-json eslint-config-google``
+``npm install --unsafe-perm  && npm install --unsafe-perm -g knex eslint eslint-plugin-html eslint-plugin-json eslint-config-google``
 
 7. Configure the Postgres Database connection in the ``config.js`` file.  
 ``vi /opt/homer-app/config.js``  
@@ -473,46 +409,6 @@ Put this in the file:
 
 You can now browse to the server IP in order to verify that it's working properly.
 
-
-### Running with Nginx
-
-1. Install the nginx service.  
-``yum install nginx -y``
-
-If you have Selinux running, make sure you set the following variable otherwise nginx will not be able to redirect properly.  
-``setsebool -P httpd_can_network_connect 1``
-
-2. Set the homer-app configuration to use a non-standard web port to stop it from advertising outside the server.  Reconfigure the /opt/homer-app/server/config.js file.
-
-- Under export default {  
-``http_port: 8080``  
-``https_port: 8443``  
-
-3. Restart the homer-app service.
-
-4. Configure nginx:
-
-5. Create a new configuration file for the homer app under ``/etc/nginx/conf.d``  
-``vi /etc/nginx/conf.d/homer-app.conf``  
-Add this code:
-
-				server {
-				    listen 80;
-				    server_name <hostname_of_homer>;
-				
-				    location / {
-				        proxy_set_header   X-Forwarded-For $remote_addr;
-				        proxy_set_header   Host $http_host;
-				        proxy_pass         http://127.0.0.1:8080;
-				    }
-				}
-
-				
-6. Enable nginx and start it.  
-``systemctl enable nginx``  
-``systemctl start nginx``
-
-
 ***
 
 ## Grafana
@@ -541,12 +437,7 @@ Install Via YUM Repository
 3. Start the Grafana service and enable it for boot.  
 ``systemctl start grafana-server``  
 ``systemctl enable grafana-server``  
-		
-4. Grafana runs on port 3000 by default, so open this in the firewall.  
-``firewall-cmd --add-port=3000/tcp --permanent``  
-``firewall-cmd --reload``  
-
-
+		 
 ### Initial Connection and Datasource Setup
 
 You can now browse to the Grafana server for the first time.  The default username and password are both "admin" and you will be required to set a new admin password on first login.
