@@ -184,10 +184,8 @@ VictoriaMetrics takes the place of InfluxDB to store the time series data for lo
 * 8GB RAM
 * 1TB Storage
 
-**Package Requirements**
-
-* Go programming language  
-``yum install go -y``
+**Package Requirements** 
+``apt-get install gcc``
 
 
 ### VictoriaMetrics Install
@@ -196,29 +194,23 @@ VictoriaMetrics Source Information: [https://github.com/VictoriaMetrics/Victoria
 * Please reference this for sizing and scaling information.
 
 **Installing with Yum package manager**
-- There is an unofficial Yum repository that stores the most recent VictoriaMetrics services for install.
-- Source: [https://copr.fedorainfracloud.org/coprs/antonpatsev/VictoriaMetrics/](https://copr.fedorainfracloud.org/coprs/antonpatsev/VictoriaMetrics/)  
+- 
 
 1. This installs the victoriametrics binaries into /usr/local/bin  
-``yum -y install yum-plugin-copr``  
-``yum copr enable antonpatsev/VictoriaMetrics``  
-``yum makecache``  
-``yum -y install victoriametrics``
+``cd /opt/``  
+``git clone https://github.com/VictoriaMetrics/VictoriaMetrics.git``  
+``cd VictoriaMetrics && make victoria-metrics``  
 
-2. Open the necessary Firewall port(s).  
-``firewall-cmd --add-port=8428/tcp --permanent``  
-``firewall-cmd --reload``
-
-3. Create a directory to store the VictoriaMetrics database data.  If possible this should be placed into large fast storage, and mounted accordingly.  
+2. Create a directory to store the VictoriaMetrics database data.  If possible this should be placed into large fast storage, and mounted accordingly.  
 ``mkdir /data``
 
-4. Start VictoriaMetrics from the command line.
+3. Start VictoriaMetrics from the command line.
 * By default I will use the following arguments.  
 ``-storageDataPath /data``  (Defines the path to the data directory.)  
 ``-retentionPeriod 1``  (Defines the retention period in months.  Anything over this will be deleted.)  
 ``victoriametrics -storageDataPath /data -retentionPeriod 1``
 
-5. Create a system service file to run the VictoriaMetrics binaries as a service.
+4. Create a system service file to run the VictoriaMetrics binaries as a service.
 * Create file /etc/systemd/system/victoriametrics.service
 * Add the following content.
 
@@ -236,7 +228,7 @@ VictoriaMetrics Source Information: [https://github.com/VictoriaMetrics/Victoria
 			[Install]
 			WantedBy=multi-user.target
 
-6. Start the service.  
+5. Start the service.  
 ``systemctl daemon-reload``  
 ``systemctl enable victoriametrics``  
 ``systemctl start victoriametrics``
@@ -246,9 +238,6 @@ VictoriaMetrics Source Information: [https://github.com/VictoriaMetrics/Victoria
 
 For Prometheus to scrape the data from the HEPlify-server services, that server has to be configured to allow connections on the Prometheus port.  By default this is port 9096 in the configuration file, defined by the **PromAddr** variable.  
 
-- Do the following on the HEPlify-server host to allow this connectivity.  
-``firewall-cmd --add-port=9096/tcp --permanent``  
-``firewall-cmd --reload``  
 
 This is the document I followed to install Prometheus: [https://www.fosslinux.com/10398/how-to-install-and-configure-prometheus-on-centos-7.htm](https://www.fosslinux.com/10398/how-to-install-and-configure-prometheus-on-centos-7.htm)
 
