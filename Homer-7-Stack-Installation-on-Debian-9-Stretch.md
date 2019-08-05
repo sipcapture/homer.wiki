@@ -100,9 +100,6 @@ This is the Web application which displays the Homer WUI to the user.
 - 8GB RAM
 - 40GB Storage
 	
-**Note:** Because this will be running java nodes, make sure that you install the java binaries on system install.
-
-
 **Package Requirements**
 
 ``apt-get install curl git sudo software-properties-common make g++``  
