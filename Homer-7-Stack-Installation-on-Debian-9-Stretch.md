@@ -44,7 +44,7 @@ Minimum 1TB Storage Space
 
 **Package Requirements**
 
-``apt-get install sudo``  
+`apt-get install sudo`  
 
 **Note:** Make sure your PostgreSQL Data directory is configured to point to a very large data storage space.  By default PostgreSQL will put all data into the same directory as the configuration files.
 
@@ -63,7 +63,7 @@ Minimum 1TB Storage Space
 `systemctl enable postgresql`  
 `systemctl start postgresql`
 		
-5. Set the password on the postgres user account on the database server.  
+5. Create the database and set appropriate permissions.  
 `sudo su - postgres`  
 `createuser homer --pwprompt`  
 `createdb -O homer homer_config`  
@@ -102,28 +102,24 @@ This is the Web application which displays the Homer WUI to the user.
 	
 **Package Requirements**
 
-``apt-get install curl git sudo software-properties-common make g++``  
+`apt-get install curl git sudo software-properties-common make g++`  
 
-1. Clone the GitHub repository to ``/opt/homer-app``  
-``cd /opt``  
-``git clone https://github.com/sipcapture/homer-app``
+1. Clone the GitHub repository to `/opt/homer-app`  
+`cd /opt`  
+`git clone https://github.com/sipcapture/homer-app`
 
 2. Install NVM from GitHub (Source: https://github.com/nvm-sh/nvm#installation-and-update)  
-``curl -sL https://deb.nodesource.com/setup_10.x | bash -``  
-``apt-get install -y nodejs``  
+`curl -sL https://deb.nodesource.com/setup_10.x | bash -`  
+`apt-get install -y nodejs`  
 
 3. Install npm dependencies.  
-``cd /opt/homer-app``  
-``npm install --unsafe-perm  && npm install --unsafe-perm -g knex eslint eslint-plugin-html eslint-plugin-json eslint-config-google``
+`cd /opt/homer-app`  
+`npm install --unsafe-perm  && npm install --unsafe-perm -g knex eslint eslint-plugin-html eslint-plugin-json eslint-config-google`
 
-4. Create `homer_data` and `homer_config` databases and insert default data by using below commands. 
-``knex migrate:latest``
-``knex seed:run``
-
-5. Configure the Postgres Database connection in the ``config.js`` file.  
-``vi /opt/homer-app/config.js``  
+5. Configure the Postgres Database connection in the `config.js` file.  
+`vi /opt/homer-app/config.js`  
 Set **host:** value to the IP address of the PostgreSQL server.  
-Set **user:** and **password:** values to a user with access to the ``homer_data`` and ``homer_config`` databases.  
+Set **user:** and **password:** values to a user with access to the `homer_data` and `homer_config` databases. 
 
 - This is an example of what the configuration block will look like for the PostgreSQL configuration.
 
@@ -143,16 +139,15 @@ Set **user:** and **password:** values to a user with access to the ``homer_data
 			  },
 			};
 
+5. Create `homer_data` and `homer_config` databases and insert default data by using below commands.   
+`knex migrate:latest`  
+`knex seed:run` 
 
-6. Build the app bundle using webpack.  Do this within the ``/opt/homer-app`` directory.  
-``npm run build``
-
-You can now test the install by running ``npm start`` within the ``/opt/homer-app`` directory.  Then browse to the server web address.  
-- Default username: **admin**
-- Default password: **sipcapture**
+6. Build the app bundle using webpack.  Do this within the `/opt/homer-app` directory.  
+`npm run build`
 
 7. Setting up the homer-app as a service.  
-- Add the following service file in ``/etc/systemd/system/``
+- Add the following service file in `/etc/systemd/system/`
 - Name: `homer-app.service`  
 Put this in the file:
 
@@ -171,9 +166,9 @@ Put this in the file:
 			WantedBy=multi-user.target
 			
 10. Reload the systemctl services and start the service.  
-``systemctl daemon-reload``  
-``systemctl enable homer-app``  
-``systemctl start homer-app``  
+`systemctl daemon-reload`  
+`systemctl enable homer-app`  
+`systemctl start homer-app`  
 
 You can now browse to the server IP in order to verify that it's working properly.
 
@@ -190,9 +185,24 @@ The HEPlify-Server is the "traffic cop" of all of the data that comes into the H
 * libpcap-dev
 * Go programming language
 
+Install Golang.   
+    `cd /usr/src/`  
+    `curl -O https://dl.google.com/go/go1.12.7.linux-amd64.tar.gz`  
+    `tar xvf go1.12.7.linux-amd64.tar.gz`  
+    `sudo chown -R root:root ./go`  
+    `sudo mv go /usr/local`  
+
+* First, set Go's root value, which tells Go where to look for its files:
+    `vim ~/.profile`  
+    `export GOPATH=$HOME/work`  
+    `export PATH=$PATH:/usr/local/go/bin:$GOPATH/bin`  
+* Next, refresh your profile by running:  
+     `source ~/.profile`  
+
 **Install the Heplify-Server Binaries**
 
-1. cd into /opt
+1. cd to opt  
+`cd /opt`
 	
 2. Clone the github repo into the /opt directory.  
 `git clone https://github.com/sipcapture/heplify-server`
@@ -230,7 +240,7 @@ The HEPlify-Server is the "traffic cop" of all of the data that comes into the H
 
 If everything is working properly the **Heplify-Server** service is now ready to ingest data from the Heplify capture agent service.  You can verify this by using the `tail` command to look at the `heplify-server.log` file.  If working properly you will see the packets flowing through this file.
 
-`tail -f /opt/heplify-server.log`
+`tail -f /opt/heplify-server/heplify-server.log`
 
 You can verify that PostgreSQL is writing data into the database by using the `top` command.  There should be postmaster commands running in the output.
 
@@ -253,16 +263,16 @@ K – Kapacitor A data processing engine.  It can process both stream and batch 
 **Package Requirements** 
 
 1. Add repository for the TICK Stack  
-`` echo "deb https://repos.influxdata.com/debian stretch stable" | sudo tee /etc/apt/sources.list.d/influxdb.list``    
+` echo "deb https://repos.influxdata.com/debian stretch stable" | sudo tee /etc/apt/sources.list.d/influxdb.list`    
 
 2. Install the TICK Stack.  
-``sudo apt-get update && sudo apt-get install influxdb kapacitor telegraf chronograf``
+`sudo apt-get update && sudo apt-get install influxdb kapacitor telegraf chronograf`
 
 3. Start and Enable the Services.  
-``sudo systemctl start influxdb && sudo systemctl enable influxdb``  
-``sudo systemctl start telegraf && sudo systemctl enable telegraf``  
-``sudo systemctl start kapacitor && sudo systemctl enable kapacitor``  
-``sudo systemctl start chronograf && sudo systemctl enable chronograf``  
+`sudo systemctl start influxdb && sudo systemctl enable influxdb`  
+`sudo systemctl start telegraf && sudo systemctl enable telegraf`  
+`sudo systemctl start kapacitor && sudo systemctl enable kapacitor`  
+`sudo systemctl start chronograf && sudo systemctl enable chronograf`  
 
 
 
@@ -276,19 +286,7 @@ HEPlify Capture needs to be installed on the system you would like to capture th
 ### Installation
 1. Install your prerequisites.  
     `apt install git make libpcap-dev curl sudo`
-2. Install Golang.   
-    `cd /usr/src/`  
-    `curl -O https://dl.google.com/go/go1.12.7.linux-amd64.tar.gz`  
-    `tar xvf go1.12.7.linux-amd64.tar.gz`  
-    `sudo chown -R root:root ./go`  
-    `sudo mv go /usr/local`  
 
-* First, set Go's root value, which tells Go where to look for its files:
-    `vim ~/.profile`  
-    `export GOPATH=$HOME/work`  
-    `export PATH=$PATH:/usr/local/go/bin:$GOPATH/bin`  
-* Next, refresh your profile by running:  
-     `source ~/.profile`
 3. Clone the github repo  
     `cd /opt/ && git clone https://github.com/sipcapture/heplify`  
 4. Run the make file in the cloned location with the `make` command.  
