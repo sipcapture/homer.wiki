@@ -64,11 +64,13 @@ Minimum 1TB Storage Space
 `systemctl start postgresql`
 		
 5. Set the password on the postgres user account on the database server.  
-`su -l postgres`  
+`sudo su - postgres`  
+`createuser homer --pwprompt`  
+`createdb -O homer homer_config`  
+`createdb -O homer homer_data`  
 `psql`  
-`\password`  
-`\q` (to quit)  
-`exit` (leave the postgres account and go back to root)
+`postgres=# GRANT ALL PRIVILEGES ON DATABASE "homer_config" to homer;`  
+`postgres=# GRANT ALL PRIVILEGES ON DATABASE "homer_data" to homer;`  
 		
 7. Modify the connection file to allow inbound connections to the postgresql services(If postgresql is on different server than homer-app and heplify-server).  
 `vi /etc/postgresql/10/main/pg_hba.conf`  
