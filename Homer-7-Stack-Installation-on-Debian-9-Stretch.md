@@ -42,6 +42,10 @@ Minimum 4 CPUs
 Minimum 16GB RAM  
 Minimum 1TB Storage Space  
 
+**Package Requirements**
+
+``apt-get install sudo``  
+
 **Note:** Make sure your PostgreSQL Data directory is configured to point to a very large data storage space.  By default PostgreSQL will put all data into the same directory as the configuration files.
 
 ### Install and Start PostgreSQL-10
@@ -49,7 +53,7 @@ Minimum 1TB Storage Space
 1. Add the key.  
 `wget -q https://www.postgresql.org/media/keys/ACCC4CF8.asc -O- | sudo apt-key add -`
 
-2. Add repository  
+2. Add repository.  
 `echo "deb http://apt.postgresql.org/pub/repos/apt/ stretch-pgdg main" > /etc/apt/sources.list.d/postgresql.list`
 
 3. Install postgresql-10 from the repo.  
@@ -66,15 +70,15 @@ Minimum 1TB Storage Space
 `\q` (to quit)  
 `exit` (leave the postgres account and go back to root)
 		
-7. Modify the connection file to allow inbound connections to the postgresql services.  
-`vi /var/lib/pgsql/10/data/pg_hba.conf`  
+7. Modify the connection file to allow inbound connections to the postgresql services(If postgresql is on different server than homer-app and heplify-server).  
+`vi /etc/postgresql/10/main/pg_hba.conf`  
 Add to the bottom of the file this line:  
 `host    all             all             [IP of HEPlify-Server]/32        password`  
 `host	all	all	  [IP of homer-app server]/32	password`
 		
 8. Modify the postgresql.conf configuration file and set the following variables to have a good running server.  
 * I found this PostgreSQL tuning guide: [http://linuxfinances.info/info/quickstart.html](http://linuxfinances.info/info/quickstart.html)
-* File Path: `/var/lib/pgsql/10/data/postgresql.conf`
+* File Path: `/etc/postgresql/10/main/postgresql.conf`
 * `listen_addresses = '*' ` under the -Connection Settings- header.
 * `shared_buffers = 1024MB`
 * `effective_cache_size = 12GB`  
@@ -89,7 +93,7 @@ Add to the bottom of the file this line:
 ## Homer Web App
 This is the Web application which displays the Homer WUI to the user.
 
-**System Requirements:** (A little beefier because Grafana will also be installed on this server.)
+**System Requirements:**
 - 2 vCPUs
 - 8GB RAM
 - 40GB Storage
@@ -99,7 +103,7 @@ This is the Web application which displays the Homer WUI to the user.
 
 **Package Requirements**
 
-``apt-get install cmake gcc g++ sudo``  
+``apt-get install curl git sudo software-properties-common make g++``  
 
 1. Clone the GitHub repository to ``/opt/homer-app``  
 ``cd /opt``  
