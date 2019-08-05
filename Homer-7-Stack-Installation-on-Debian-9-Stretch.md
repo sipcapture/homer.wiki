@@ -5,7 +5,7 @@
 ## Major Changes
 1. Capture Server was changed from Kamailio to Heplify-Server. 
 2. PostgreSQL was used instead of MySQL due to better partitioning, native JSON support. 
-3. Support Natively different Metrics Stacks. (Prometheus, Loki, ElasticSearch...) 
+3. Support Natively different Metrics Stacks. (TICK, Prometheus, Loki, ElasticSearch...) 
 4. Better APIs
 
 ***
