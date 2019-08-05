@@ -274,7 +274,7 @@ K – Kapacitor A data processing engine.  It can process both stream and batch 
 `sudo systemctl start kapacitor && sudo systemctl enable kapacitor`  
 `sudo systemctl start chronograf && sudo systemctl enable chronograf`  
 
-
+**Note:** You need to configure Scrapper in chronograf to get stats from the Heplify-Server.  
 
 ## The HEPlify Capture Agent
 HEPlify Capture needs to be installed on the system you would like to capture the traffic on. The HEPlify Capture captures the data, sends it to the HEPlify-Server to be ingested which sent it out to the other components of the stack.
