@@ -5,10 +5,9 @@
 ## Major Changes
 1. Capture Server was changed from Kamailio to Heplify-Server. 
 2. PostgreSQL was used instead of MySQL due to better partitioning, native JSON support. 
-3. Support Natively different Metrics Stacks. (TICK, Prometheus, Loki, ElasticSearch...) 
+3. Supports Natively different Metrics Stacks. (TICK, Prometheus, Loki, ElasticSearch...) 
 4. Better APIs
 
-***
 ***
 
 ## Table of Contents
@@ -33,7 +32,7 @@ There are quite a few components which make up a complete Homer 7 stack.  Below 
 - [Telegraf](https://www.influxdata.com/time-series-platform/telegraf/)
 - [HEPlify Capture Agent](https://github.com/sipcapture/heplify)
 
-
+***
 ## PostgreSQL 10
 PostgreSQL is where the HEPlify-Server stores all of the raw data that it ingests from the HEPlify Capture Agent.  My suggestion is to size this appropriately to your environment.  A smaller environment will probably not need as much resources as I've specified here, whereas a larger environment will probably require more.  If you can back the database with fast disk that is helpful as well.
 
@@ -63,7 +62,7 @@ Minimum 1TB Storage Space
 `systemctl enable postgresql`  
 `systemctl start postgresql`
 		
-5. Create the database and set appropriate permissions.  
+5. Create the homer databases and set appropriate permissions.  
 `sudo su - postgres`  
 `createuser homer --pwprompt`  
 `createdb -O homer homer_config`  
@@ -91,7 +90,6 @@ Add to the bottom of the file this line:
 9. Restart the postgresql-10 service to commit the changes.  
 `systemctl restart postgresql`
 		
-***
 ## Homer Web App
 This is the Web application which displays the Homer WUI to the user.
 
@@ -104,13 +102,14 @@ This is the Web application which displays the Homer WUI to the user.
 
 `apt-get install curl git sudo software-properties-common make g++`  
 
-1. Clone the GitHub repository to `/opt/homer-app`  
+1. Install NVM.   
+`curl -sL https://deb.nodesource.com/setup_10.x | bash -`  
+`apt-get install -y nodejs`  
+
+2. Clone the GitHub repository to `/opt/homer-app`  
 `cd /opt`  
 `git clone https://github.com/sipcapture/homer-app`
 
-2. Install NVM from GitHub (Source: https://github.com/nvm-sh/nvm#installation-and-update)  
-`curl -sL https://deb.nodesource.com/setup_10.x | bash -`  
-`apt-get install -y nodejs`  
 
 3. Install npm dependencies.  
 `cd /opt/homer-app`  
@@ -139,7 +138,7 @@ Set **user:** and **password:** values to a user with access to the `homer_data`
 			  },
 			};
 
-5. Create `homer_data` and `homer_config` databases and insert default data by using below commands.   
+5. Insert default data by using below commands.   
 `knex migrate:latest`  
 `knex seed:run` 
 
@@ -208,7 +207,7 @@ Install Golang.
 `git clone https://github.com/sipcapture/heplify-server`
 		
 3. Build the services using Go.  
-`go build cmd/heplify-server/heplify-server.go`
+`cd /opt/heplify-server && go build cmd/heplify-server/heplify-server.go`
 		
 4. Modify the configuration file to point to the proper Postgres services.  
 `cp /opt/heplify-server/example/homer7_config/heplify-server.toml /opt/heplify-server/`  
