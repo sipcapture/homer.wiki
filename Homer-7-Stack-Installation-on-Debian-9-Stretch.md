@@ -12,92 +12,27 @@
 ***
 
 ## Table of Contents
-1. [HEPlify Capture Agent](https://github.com/sipcapture/homer/wiki/homer-seven-setup/#the-heplify-capture-agent)
-2. [PostgreSQL-10](https://github.com/sipcapture/homer/wiki/homer-seven-setup/#postgresql-10)
+1. [PostgreSQL-10](https://github.com/sipcapture/homer/wiki/homer-seven-setup/#postgresql-10)
+2. [Homer Web App](https://github.com/sipcapture/homer/wiki/homer-seven-setup/#homer-web-app)
 3. [HEPlify-Server](https://github.com/sipcapture/homer/wiki/homer-seven-setup/#heplify-server)
 4. [TICK STack](https://www.influxdata.com/time-series-platform/)
-5. [Homer Web App](https://github.com/sipcapture/homer/wiki/homer-seven-setup/#homer-web-app)
+5. [HEPlify Capture Agent](https://github.com/sipcapture/homer/wiki/homer-seven-setup/#the-heplify-capture-agent)
 6. [Useful Information and References](https://github.com/sipcapture/homer/wiki/homer-seven-setup/#useful-information)
 
-
 ***
-
 
 ## Overview of Components
 There are quite a few components which make up a complete Homer 7 stack.  Below is the list for this guide.  These are the links to each individual component for easy reference.
 
-- [HEPlify Capture Agent](https://github.com/sipcapture/heplify)
-- [HEPlify Server](https://github.com/sipcapture/heplify-server)
 - [PostgreSQL 10+](https://www.postgresql.org/)
 - [Homer-app](https://github.com/sipcapture/homer-app)
+- [HEPlify Server](https://github.com/sipcapture/heplify-server)
 - [Influxdb](https://www.influxdata.com/)
 - [Chronograf](https://www.influxdata.com/time-series-platform/chronograf/)
 - [Kapacitor](https://www.influxdata.com/time-series-platform/kapacitor/)
 - [Telegraf](https://www.influxdata.com/time-series-platform/telegraf/)
+- [HEPlify Capture Agent](https://github.com/sipcapture/heplify)
 
-## The HEPlify Capture Agent
-HEPlify Capture needs to be installed on the system you would like to capture the traffic on. The HEPlify Capture captures the data, sends it to the HEPlify-Server to be ingested which sent it out to the other components of the stack.
-
-**OS Packages:**
-* The Go programming Language.
-* PCAP Libraries
-
-### Installation
-1. Install your prerequisites.  
-    `apt install git make libpcap-dev curl sudo`
-2. Install Golang.   
-    `cd /usr/src/`  
-    `curl -O https://dl.google.com/go/go1.12.7.linux-amd64.tar.gz`  
-    `tar xvf go1.12.7.linux-amd64.tar.gz`  
-    `sudo chown -R root:root ./go`  
-    `sudo mv go /usr/local`  
-
-* First, set Go's root value, which tells Go where to look for its files:
-    `vim ~/.profile`  
-    `export GOPATH=$HOME/work`  
-    `export PATH=$PATH:/usr/local/go/bin:$GOPATH/bin`  
-* Next, refresh your profile by running:  
-     `source ~/.profile`
-3. Clone the github repo  
-    `cd /opt/ && git clone https://github.com/sipcapture/heplify`  
-4. Run the make file in the cloned location with the `make` command.  
-    `cd heplify && make`   
-5. Note: Heplify capture requires root permissions to run.  
-
-**Testing**  
-You should now be able to start the heplify capture by running the heplify executable file.  The output should be sent to the screen, and the heplify.log file should show the most recent information.
-
-**Service Installation**
-
-- Copy the example service file to the proper spot in the file system.  
-`cp /opt/heplify/example/heplify.service /etc/systemd/system/`  
-
-- Modify the executable path in the file to match what you want to be capturing.  This is where you would modify it to specify which physical interface to listen on, as well as what server to send the captured packets to.
-- This is what the production hep capture service file looks like.  Note that `[interface_name]` is the system name of the interface which will be listening and will be the monitor destination below.
-		
-		[Unit]
-		Description=Captures packets from wire and sends them to Homer
-		After=network.target
-		
-		[Service]
-		WorkingDirectory=/opt/heplify
-		ExecStart=/opt/heplify/heplify -i [interface_name] -hs [ip_of_heplify_server]:9060 -m SIPRTCP
-		ExecStop=/bin/kill ${MAINPID}
-		Restart=on-failure
-		RestartSec=10s
-		Type=simple
-		
-		[Install]
-		WantedBy=multi-user.target
-		
-- Enable the service.  
-`systemctl daemon-reload`  
-`systemctl enable heplify`  
-`systemctl start heplify`
-- Validate that the service is running by using `systemctl status heplify`
-- The log is written to /opt/heplify/heplify.log
-
-***
 
 ## PostgreSQL 10
 PostgreSQL is where the HEPlify-Server stores all of the raw data that it ingests from the HEPlify Capture Agent.  My suggestion is to size this appropriately to your environment.  A smaller environment will probably not need as much resources as I've specified here, whereas a larger environment will probably require more.  If you can back the database with fast disk that is helpful as well.
@@ -151,6 +86,90 @@ Add to the bottom of the file this line:
 `systemctl restart postgresql`
 		
 ***
+## Homer Web App
+This is the Web application which displays the Homer WUI to the user.
+
+**System Requirements:** (A little beefier because Grafana will also be installed on this server.)
+- 2 vCPUs
+- 8GB RAM
+- 40GB Storage
+	
+**Note:** Because this will be running java nodes, make sure that you install the java binaries on system install.
+
+
+**Package Requirements**
+
+``apt-get install cmake gcc g++ sudo``  
+
+1. Clone the GitHub repository to ``/opt/homer-app``  
+``cd /opt``  
+``git clone https://github.com/sipcapture/homer-app``
+
+2. Install NVM from GitHub (Source: https://github.com/nvm-sh/nvm#installation-and-update)  
+``curl -sL https://deb.nodesource.com/setup_10.x | bash -``  
+``apt-get install -y nodejs``  
+
+3. Install npm dependencies.  
+``cd /opt/homer-app``  
+``npm install --unsafe-perm  && npm install --unsafe-perm -g knex eslint eslint-plugin-html eslint-plugin-json eslint-config-google``
+
+7. Configure the Postgres Database connection in the ``config.js`` file.  
+``vi /opt/homer-app/config.js``  
+Set **host:** value to the IP address of the PostgreSQL server.  
+Set **user:** and **password:** values to a user with access to the ``homer_data`` and ``homer_config`` databases.  These are automatically generated the first time you run the heplify-server service.
+
+- This is an example of what the configuration block will look like for the PostgreSQL configuration.
+
+			const pgsql = {
+			  host: '[postgre_server_ip]',
+			  user: '[postgre_user]',
+			  port: 5432,
+			  password: '[postgre_password]',
+			  charset: 'utf8',
+			  timezone: 'utc',
+			  pool: {
+			    afterCreate: function(connection, callback) {
+			      connection.query('SET timezone = "UTC";', function(err) {
+			        callback(err, connection);
+			      });
+			    },
+			  },
+			};
+
+
+8. Build the app bundle using webpack.  Do this within the ``/opt/homer-app`` directory.  
+``npm run build``
+
+You can now test the install by running ``npm start`` within the ``/opt/homer-app`` directory.  Then browse to the server web address.  
+- Default username: **admin**
+- Default password: **sipcapture**
+
+9. Setting up the homer-app as a service.  
+- Add the following service file in ``/etc/systemd/system/``
+- Name: homer-app.service   
+Put this in the file:
+
+			[Unit]
+			Description=Homer 7 UI
+			After=network.target
+			
+			[Service]
+			WorkingDirectory=/opt/homer-app
+			ExecStart=/root/.nvm/versions/node/v8.9.1/bin/node --max_old_space_size=2048 /opt/homer-app/bootstrap.js
+			Restart=on-failure
+			RestartSec=10s
+			Type=simple
+			
+			[Install]
+			WantedBy=multi-user.target
+			
+10. Reload the systemctl services and start the service.  
+``systemctl daemon-reload``  
+``systemctl enable homer-app``  
+``systemctl start homer-app``  
+
+You can now browse to the server IP in order to verify that it's working properly.
+
 ## HEPlify-Server
 
 The HEPlify-Server is the "traffic cop" of all of the data that comes into the Homer 7 stack.  It is this component which ingests all the data, then sends it out to all the other components in the proper format.
@@ -238,89 +257,71 @@ K – Kapacitor A data processing engine.  It can process both stream and batch 
 ``sudo systemctl start kapacitor && sudo systemctl enable kapacitor``  
 ``sudo systemctl start chronograf && sudo systemctl enable chronograf``  
 
-## Homer Web App
-This is the Web application which displays the Homer WUI to the user.
-
-**System Requirements:** (A little beefier because Grafana will also be installed on this server.)
-- 2 vCPUs
-- 8GB RAM
-- 40GB Storage
-	
-**Note:** Because this will be running java nodes, make sure that you install the java binaries on system install.
 
 
-**Package Requirements**
+## The HEPlify Capture Agent
+HEPlify Capture needs to be installed on the system you would like to capture the traffic on. The HEPlify Capture captures the data, sends it to the HEPlify-Server to be ingested which sent it out to the other components of the stack.
 
-``apt-get install cmake gcc g++ sudo``  
+**OS Packages:**
+* The Go programming Language.
+* PCAP Libraries
 
-1. Clone the GitHub repository to ``/opt/homer-app``  
-``cd /opt``  
-``git clone https://github.com/sipcapture/homer-app``
+### Installation
+1. Install your prerequisites.  
+    `apt install git make libpcap-dev curl sudo`
+2. Install Golang.   
+    `cd /usr/src/`  
+    `curl -O https://dl.google.com/go/go1.12.7.linux-amd64.tar.gz`  
+    `tar xvf go1.12.7.linux-amd64.tar.gz`  
+    `sudo chown -R root:root ./go`  
+    `sudo mv go /usr/local`  
 
-2. Install NVM from GitHub (Source: https://github.com/nvm-sh/nvm#installation-and-update)  
-``curl -sL https://deb.nodesource.com/setup_10.x | bash -``  
-``apt-get install -y nodejs``  
+* First, set Go's root value, which tells Go where to look for its files:
+    `vim ~/.profile`  
+    `export GOPATH=$HOME/work`  
+    `export PATH=$PATH:/usr/local/go/bin:$GOPATH/bin`  
+* Next, refresh your profile by running:  
+     `source ~/.profile`
+3. Clone the github repo  
+    `cd /opt/ && git clone https://github.com/sipcapture/heplify`  
+4. Run the make file in the cloned location with the `make` command.  
+    `cd heplify && make`   
+5. Note: Heplify capture requires root permissions to run.  
 
-3. Install npm dependencies.  
-``cd /opt/homer-app``  
-``npm install --unsafe-perm  && npm install --unsafe-perm -g knex eslint eslint-plugin-html eslint-plugin-json eslint-config-google``
+**Testing**  
+You should now be able to start the heplify capture by running the heplify executable file.  The output should be sent to the screen, and the heplify.log file should show the most recent information.
 
-7. Configure the Postgres Database connection in the ``config.js`` file.  
-``vi /opt/homer-app/config.js``  
-Set **host:** value to the IP address of the PostgreSQL server.  
-Set **user:** and **password:** values to a user with access to the ``homer_data`` and ``homer_config`` databases.  These are automatically generated the first time you run the heplify-server service.
+**Service Installation**
 
-- This is an example of what the configuration block will look like for the PostgreSQL configuration.
+- Copy the example service file to the proper spot in the file system.  
+`cp /opt/heplify/example/heplify.service /etc/systemd/system/`  
 
-			const pgsql = {
-			  host: '[postgre_server_ip]',
-			  user: '[postgre_user]',
-			  port: 5432,
-			  password: '[postgre_password]',
-			  charset: 'utf8',
-			  timezone: 'utc',
-			  pool: {
-			    afterCreate: function(connection, callback) {
-			      connection.query('SET timezone = "UTC";', function(err) {
-			        callback(err, connection);
-			      });
-			    },
-			  },
-			};
+- Modify the executable path in the file to match what you want to be capturing.  This is where you would modify it to specify which physical interface to listen on, as well as what server to send the captured packets to.
+- This is what the production hep capture service file looks like.  Note that `[interface_name]` is the system name of the interface which will be listening and will be the monitor destination below.
+		
+		[Unit]
+		Description=Captures packets from wire and sends them to Homer
+		After=network.target
+		
+		[Service]
+		WorkingDirectory=/opt/heplify
+		ExecStart=/opt/heplify/heplify -i [interface_name] -hs [ip_of_heplify_server]:9060 -m SIPRTCP
+		ExecStop=/bin/kill ${MAINPID}
+		Restart=on-failure
+		RestartSec=10s
+		Type=simple
+		
+		[Install]
+		WantedBy=multi-user.target
+		
+- Enable the service.  
+`systemctl daemon-reload`  
+`systemctl enable heplify`  
+`systemctl start heplify`
+- Validate that the service is running by using `systemctl status heplify`
+- The log is written to /opt/heplify/heplify.log
 
-
-8. Build the app bundle using webpack.  Do this within the ``/opt/homer-app`` directory.  
-``npm run build``
-
-You can now test the install by running ``npm start`` within the ``/opt/homer-app`` directory.  Then browse to the server web address.  
-- Default username: **admin**
-- Default password: **sipcapture**
-
-9. Setting up the homer-app as a service.  
-- Add the following service file in ``/etc/systemd/system/``
-- Name: homer-app.service   
-Put this in the file:
-
-			[Unit]
-			Description=Homer 7 UI
-			After=network.target
-			
-			[Service]
-			WorkingDirectory=/opt/homer-app
-			ExecStart=/root/.nvm/versions/node/v8.9.1/bin/node --max_old_space_size=2048 /opt/homer-app/bootstrap.js
-			Restart=on-failure
-			RestartSec=10s
-			Type=simple
-			
-			[Install]
-			WantedBy=multi-user.target
-			
-10. Reload the systemctl services and start the service.  
-``systemctl daemon-reload``  
-``systemctl enable homer-app``  
-``systemctl start homer-app``  
-
-You can now browse to the server IP in order to verify that it's working properly.
+***
 
 ***
 ## Useful Information
