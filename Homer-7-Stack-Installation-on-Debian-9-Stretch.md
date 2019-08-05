@@ -1,3 +1,40 @@
+# HOMER 7
+
+***
+
+## Major Changes
+1. Capture Server was changed from Kamailio to Heplify-Server. 
+2. PostgreSQL was used instead of MySQL due to better partitioning, native JSON support. 
+3. Support Natively different Metrics Stacks. (Prometheus, Loki, ElasticSearch...) 
+4. Better APIs
+
+***
+***
+
+## Table of Contents
+1. [HEPlify Capture Agent](https://github.com/sipcapture/homer/wiki/homer-seven-setup/#the-heplify-capture-agent)
+2. [PostgreSQL-10](https://github.com/sipcapture/homer/wiki/homer-seven-setup/#postgresql-10)
+3. [HEPlify-Server](https://github.com/sipcapture/homer/wiki/homer-seven-setup/#heplify-server)
+4. [TICK STack](https://www.influxdata.com/time-series-platform/)
+5. [Homer Web App](https://github.com/sipcapture/homer/wiki/homer-seven-setup/#homer-web-app)
+6. [Useful Information and References](https://github.com/sipcapture/homer/wiki/homer-seven-setup/#useful-information)
+
+
+***
+
+
+## Overview of Components
+There are quite a few components which make up a complete Homer 7 stack.  Below is the list for this guide.  These are the links to each individual component for easy reference.
+
+- [HEPlify Capture Agent](https://github.com/sipcapture/heplify)
+- [HEPlify Server](https://github.com/sipcapture/heplify-server)
+- [PostgreSQL 10+](https://www.postgresql.org/)
+- [Homer-app](https://github.com/sipcapture/homer-app)
+- [Influxdb](https://www.influxdata.com/)
+- [Chronograf](https://www.influxdata.com/time-series-platform/chronograf/)
+- [Kapacitor](https://www.influxdata.com/time-series-platform/kapacitor/)
+- [Telegraf](https://www.influxdata.com/time-series-platform/telegraf/)
+
 ## The HEPlify Capture Agent
 HEPlify Capture needs to be installed on the system you would like to capture the traffic on. The HEPlify Capture captures the data, sends it to the HEPlify-Server to be ingested which sent it out to the other components of the stack.
 
