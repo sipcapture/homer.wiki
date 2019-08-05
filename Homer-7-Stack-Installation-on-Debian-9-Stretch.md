@@ -10,8 +10,8 @@ HEPlify Capture needs to be installed on the system you would like to capture th
     `apt install git make libpcap-dev curl sudo`
 2. Install Golang.   
     `cd /usr/src/`  
-    `curl -O https://dl.google.com/go/go1.12.5.linux-amd64.tar.gz`  
-    `tar xvf go1.12.5.linux-amd64.tar.gz`  
+    `curl -O https://dl.google.com/go/go1.12.7.linux-amd64.tar.gz`  
+    `tar xvf go1.12.7.linux-amd64.tar.gz`  
     `sudo chown -R root:root ./go`  
     `sudo mv go /usr/local`  
 
@@ -29,7 +29,6 @@ HEPlify Capture needs to be installed on the system you would like to capture th
 
 **Testing**  
 You should now be able to start the heplify capture by running the heplify executable file.  The output should be sent to the screen, and the heplify.log file should show the most recent information.
-
 
 **Service Installation**
 
@@ -189,7 +188,6 @@ K – Kapacitor A data processing engine.  It can process both stream and batch 
 * 1TB Storage
 
 **Package Requirements** 
-- 
 
 1. Add repository for the TICK Stack  
 `` echo "deb https://repos.influxdata.com/debian stretch stable" | sudo tee /etc/apt/sources.list.d/influxdb.list``    
@@ -215,10 +213,8 @@ This is the Web application which displays the Homer WUI to the user.
 
 
 **Package Requirements**
-- EPEL  
-``yum install epel-release -y``  
-- Go programming language  
-``yum install go -y``  
+
+``apt-get install cmake gcc g++ sudo``  
 
 1. Clone the GitHub repository to ``/opt/homer-app``  
 ``cd /opt``  
@@ -226,7 +222,7 @@ This is the Web application which displays the Homer WUI to the user.
 
 2. Install NVM from GitHub (Source: https://github.com/nvm-sh/nvm#installation-and-update)  
 ``curl -sL https://deb.nodesource.com/setup_10.x | bash -``  
-``apt-get install -y nodejs
+``apt-get install -y nodejs``  
 
 3. Install npm dependencies.  
 ``cd /opt/homer-app``  
@@ -332,7 +328,6 @@ Key Performance Indicators which can be looked up here: https://tools.ietf.org/h
 
 ***
 
-
 ## The Homer Dashboard
 
 The Homer dashboard allows you to grab all the signaling details for a set of calls.  Searching is a little non-intuitive.  Here are some suggestions to make use of the search features.
@@ -340,9 +335,8 @@ The Homer dashboard allows you to grab all the signaling details for a set of ca
 - Set the Time appropriately on the top-left of the screen where it says "Today".  My suggestion is to use a specific time frame.
 - Next enter either the To number or the From number in the Search query and click on Search.  This will bring up a new window with all of the results from the query.
 - **To** searches work best.
-- From the resulting values you can click on the **SID** to bring up the details from the call. 
+- From the resulting values, you can click on the **SID** to bring up the details from the call. 
 
 - **Flow** = SIP Ladder
 - **QoS** = RTCP QoS Values
-- **Loki** allows you to search the Loki log server for all of the resulting logs and drill down into specific packet information on the RTCP values.
 - **Export** allows you to export the information into a PCAP file.
