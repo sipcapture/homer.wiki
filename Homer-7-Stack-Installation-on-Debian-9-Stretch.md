@@ -117,10 +117,14 @@ This is the Web application which displays the Homer WUI to the user.
 ``cd /opt/homer-app``  
 ``npm install --unsafe-perm  && npm install --unsafe-perm -g knex eslint eslint-plugin-html eslint-plugin-json eslint-config-google``
 
-7. Configure the Postgres Database connection in the ``config.js`` file.  
+4. Create `homer_data` and `homer_config` databases and insert default data by using below commands. 
+``knex migrate:latest``
+``knex seed:run``
+
+5. Configure the Postgres Database connection in the ``config.js`` file.  
 ``vi /opt/homer-app/config.js``  
 Set **host:** value to the IP address of the PostgreSQL server.  
-Set **user:** and **password:** values to a user with access to the ``homer_data`` and ``homer_config`` databases.  These are automatically generated the first time you run the heplify-server service.
+Set **user:** and **password:** values to a user with access to the ``homer_data`` and ``homer_config`` databases.  
 
 - This is an example of what the configuration block will look like for the PostgreSQL configuration.
 
@@ -141,16 +145,16 @@ Set **user:** and **password:** values to a user with access to the ``homer_data
 			};
 
 
-8. Build the app bundle using webpack.  Do this within the ``/opt/homer-app`` directory.  
+6. Build the app bundle using webpack.  Do this within the ``/opt/homer-app`` directory.  
 ``npm run build``
 
 You can now test the install by running ``npm start`` within the ``/opt/homer-app`` directory.  Then browse to the server web address.  
 - Default username: **admin**
 - Default password: **sipcapture**
 
-9. Setting up the homer-app as a service.  
+7. Setting up the homer-app as a service.  
 - Add the following service file in ``/etc/systemd/system/``
-- Name: homer-app.service   
+- Name: `homer-app.service`  
 Put this in the file:
 
 			[Unit]
@@ -159,7 +163,7 @@ Put this in the file:
 			
 			[Service]
 			WorkingDirectory=/opt/homer-app
-			ExecStart=/root/.nvm/versions/node/v8.9.1/bin/node --max_old_space_size=2048 /opt/homer-app/bootstrap.js
+			ExecStart=/usr/bin/node --max_old_space_size=2048 /opt/homer-app/bootstrap.js
 			Restart=on-failure
 			RestartSec=10s
 			Type=simple
