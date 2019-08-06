@@ -334,7 +334,7 @@ Barebone HEP Packet Generator for SIP-less Devs and Unit Testing. Setup can be v
 2. Install.  
 `cd /usr/src/hepgen.js && npm install`
 		
-3. Send the traffic using below command. Please replace `127.0.0.1` with your heplify-server actual IP. 
+3. Send the traffic using below command. Please replace `127.0.0.1` with your heplify-server actual IP.   
 `node hepgen.js -s 127.0.0.1 -p 9060 -c "./config/b2bcall_rtcp.js"`  
 
 Login to your Homer-UI, Adjust time ranges and you should be good to see Call with QOS tab. 
@@ -352,46 +352,4 @@ Key Performance Indicators which can be looked up here: https://tools.ietf.org/h
 
 >    This metric is used to detect the ability of a terminating UA or
 >    downstream proxy to successfully establish sessions per new session
->    INVITE requests.
-
-
-**Session Establishment Effectiveness Ratio (SEER)**
-
->    This metric is complimentary to SER, but is intended to exclude the
->    potential effects of an individual user of the target UA from the
->    metric.
-
-
-**Session Completion Ratio (SCR)**
-
->    A session completion is defined as a SIP dialog, which completes
->    without failing due to a lack of response from an intended proxy or
->    UA.
-
-**Ineffective Registration Attempts (IRAs)**
-
->    Ineffective registration attempts are utilized to detect failures or
->    impairments causing the inability of a registrar to receive a UA
->    REGISTER request.
-
-
-**Ineffective Session Attempts (ISAs)**
-
->    Ineffective session attempts occur when a proxy or agent internally
->    releases a setup request with a failed or overloaded condition.
-
-
-***
-
-## The Homer Dashboard
-
-The Homer dashboard allows you to grab all the signaling details for a set of calls.  Searching is a little non-intuitive.  Here are some suggestions to make use of the search features.
-
-- Set the Time appropriately on the top-left of the screen where it says "Today".  My suggestion is to use a specific time frame.
-- Next enter either the To number or the From number in the Search query and click on Search.  This will bring up a new window with all of the results from the query.
-- **To** searches work best.
-- From the resulting values, you can click on the **SID** to bring up the details from the call. 
-
-- **Flow** = SIP Ladder
-- **QoS** = RTCP QoS Values
-- **Export** allows you to export the information into a PCAP file.
+>    INVITE requests
