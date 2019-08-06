@@ -337,7 +337,8 @@ Barebone HEP Packet Generator for SIP-less Devs and Unit Testing. Setup can be v
 3. Send the traffic using below command. Please replace `127.0.0.1` with your heplify-server actual IP. 
 `node hepgen.js -s 127.0.0.1 -p 9060 -c "./config/b2bcall_rtcp.js"`  
 
-Login to your Homer-UI, you should be able to see Stats like below. 
+Login to your Homer-UI, Adjust time ranges and you should be good to see Call with QOS tab. 
+
 
 ***
 ## Useful Information
