@@ -325,7 +325,19 @@ You should now be able to start the heplify capture by running the heplify execu
 - Validate that the service is running by using `systemctl status heplify`
 - The log is written to /opt/heplify/heplify.log
 
-***
+## TESTING(HEPGEN)
+Barebone HEP Packet Generator for SIP-less Devs and Unit Testing. Setup can be verified using Hepgen testing tool. 
+  	
+1. Clone the github repo into the /usr/src/ directory.  
+`cd /usr/src/ && git clone https://github.com/sipcapture/hepgen.js.git`
+		
+2. Install.  
+`cd /usr/src/hepgen.js && npm install`
+		
+3. Send the traffic using below command. Please replace `127.0.0.1` with your heplify-server actual IP. 
+`node hepgen.js -s 127.0.0.1 -p 9060 -c "./config/b2bcall_rtcp.js"`  
+
+Login to your Homer-UI, you should be able to see Stats like below. 
 
 ***
 ## Useful Information
