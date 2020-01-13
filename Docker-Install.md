@@ -1,7 +1,7 @@
 
 ![homer](http://i.imgur.com/ViXcGAD.png)
 
-# HOMER 7 Docker
+# HOMER 7.7 Docker
 https://github.com/sipcapture/homer7-docker
 
 <!--
