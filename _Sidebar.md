@@ -10,7 +10,7 @@
 
 ------------
 
-* * [[Using Homer 7|Using-Homer-7]]
+* [[Using Homer 7|Using-Homer-7]]
 
 
 ------------
