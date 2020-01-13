@@ -4,6 +4,7 @@
 # HOMER 7 Docker
 https://github.com/sipcapture/homer7-docker
 
+<!--
 # HOMER 5 Docker
 https://github.com/sipcapture/homer-docker
 
@@ -156,3 +157,5 @@ docker build --tag="sipcapture/homer-docker:local" ./everything/
 docker run -t -i sipcapture/homer-docker:local --name homer5
 docker exec -it homer5 bash
 ```
+
+-->
