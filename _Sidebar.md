@@ -6,7 +6,12 @@
 * [[How-to Install|Quick-Install]]
 * [[How-to Install (Docker)|Docker-Install]]
 <!-- * [[How-to Install (Packages)|Package-Install]] -->
-* [[How-to Update (5.x only)|Manual-Update]]
+<!-- * [[How-to Update (5.x only)|Manual-Update]] -->
+
+------------
+
+* * [[Using Homer 7|Using-Homer-7]]
+
 
 ------------
 
