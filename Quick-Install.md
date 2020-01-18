@@ -17,7 +17,6 @@ Install the latest package
   * `apt install heplify`
 ###### HOMER/HEP Server
   * `apt install heplify-server`
-###### HOMER/HEP Application
   * `apt install homer-app`
 
 
@@ -31,7 +30,6 @@ curl -s https://packagecloud.io/install/repositories/qxip/sipcapture/script.rpm.
   * `yum install heplify`
 ###### HOMER/HEP Server
   * `yum install heplify-server`
-###### HOMER/HEP Application
   * `yum install homer-app`
 
 
