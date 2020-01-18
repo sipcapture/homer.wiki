@@ -1,30 +1,39 @@
-# HOMER 5 DB NODES
+# HOMER 7 DB NODES
+### Database Data
+The data connections allow `homer-app` to communicate with one or more db nodes to fetch data results.
+The `database_data` element can contain one or more objects reflecting each unique node:
 
-## Introduction
-HOMER is by default configured in ```SINGLE_NODE``` mode where the API refers to its own database for querying. For more complex setups, external database nodes can be configured and enabled for UI searches.
-
-## Single Node (default)
-Single node is enabled by default in [configuration.php](https://github.com/sipcapture/homer-api/blob/master/api/configuration_example.php#L15)
-
+##### Single Node
 ```
-define('SINGLE_NODE', 1);
+  "database_data": {
+    "LocalNode": {
+      "help": "Settings for PGSQL Database (data)",
+      "node": "LocalNode",
+      "user": "homer_user",
+      "pass": "homer_password",
+      "name": "homer_data",
+      "host": "127.0.0.1"
+    }
+  }
 ```
-
-
-## Multi Node (optional)
-
-To enable multi-node support, edit the following parameter in [configuration.php](https://github.com/sipcapture/homer-api/blob/master/api/configuration_example.php#L15)
-
+##### Multi Node
 ```
-define('SINGLE_NODE', 0);
+  "database_data": {
+    "LocalNode": {
+      "help": "Settings for PGSQL Database (data)",
+      "node": "LocalNode",
+      "user": "homer_user",
+      "pass": "homer_password",
+      "name": "homer_data",
+      "host": "127.0.0.1"
+    },
+    "RemoteNode": {
+      "help": "Settings for PGSQL Database (data)",
+      "node": "RemoteNode",
+      "user": "homer_user",
+      "pass": "homer_password",
+      "name": "homer_data",
+      "host": "127.0.0.2"
+    }
+  }
 ```
-
-Next, using the **Admin Panel** of your HOMER-UI add your mysql nodes into the database. Doublecheck your details and make sure your IPs and authentication credentials being correct.
-
-![](http://i.imgur.com/WvQdba0.png)
-_Doublecheck your details and authentication credentials being correct!_
-
-You will be able to perform searches across different nodes via the dedicated selector:
-
-![](http://i.imgur.com/HgRCUWR.png)
-
