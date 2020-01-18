@@ -3,9 +3,39 @@
 # __HOMER__ Setup
 This document provides guidance, packages and details to get HOMER installed & running
 
-_CURRENTLY BEING UPDATED FOR HOMER 7.7_
+_WIP: CURRENTLY BEING UPDATED FOR HOMER 7.7.x_
 
-Quick Links:
+### Using Packages:
+
+##### Debian
+Install the `sipcapture `repository for Debian Stretch:
+```
+curl -s https://packagecloud.io/install/repositories/qxip/sipcapture/script.deb.sh | sudo bash
+```
+Install the latest package
+###### HOMER/HEP Agent
+  * `apt install heplify`
+###### HOMER/HEP Server
+  * `apt install heplify-server`
+###### HOMER/HEP Application
+  * `apt install homer-app`
+
+
+##### CentOS
+Install the `sipcapture `repository for CentOS/EL 7:
+```
+curl -s https://packagecloud.io/install/repositories/qxip/sipcapture/script.rpm.sh | sudo bash
+```
+
+###### HOMER/HEP Agent
+  * `yum install heplify`
+###### HOMER/HEP Server
+  * `yum install heplify-server`
+###### HOMER/HEP Application
+  * `yum install homer-app`
+
+
+### Quick Links:
 
 * [LATEST README](https://github.com/sipcapture/homer)
 
