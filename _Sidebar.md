@@ -1,6 +1,6 @@
 [[Homer Wiki|Home]]
 
-<img src="http://i.imgur.com/NFTIglx.gif" width=120/><br>
+<img src="https://user-images.githubusercontent.com/1423657/55069501-8348c400-5084-11e9-9931-fefe0f9874a7.png" width=120/><br>
 <img src="http://i.imgur.com/4LI7EJl.png" width=120 />
 
 * [[How-to Install|Quick-Install]]
