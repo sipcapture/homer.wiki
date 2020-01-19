@@ -1,4 +1,4 @@
-[[Homer 5 Wiki|Home]]
+[[Homer Wiki|Home]]
 
 <img src="http://i.imgur.com/NFTIglx.gif" width=120/><br>
 <img src="http://i.imgur.com/4LI7EJl.png" width=120 />
@@ -14,7 +14,7 @@
 
 
 ------------
-
+<!--
 * [[Using Homer 5|Using-Homer-5]]
     * [[Dashboards|Using-Homer-5#dashboard]]
     * [[Administration|Using-Homer-5#administration]]
@@ -30,7 +30,7 @@
     * [[Correlation|Using-Homer-5#session-correlation]]
     * [[QoS Reports|Using-Homer-5-QoS-Reports]]
     * [[Rison Parameters|Using-Homer-5-Rison-Search]]
-
+-->
 
 ------------
 
@@ -81,13 +81,6 @@ Extra Examples:
   * [[FreeSWITCH ESL Monitoring|https://github.com/sipcapture/hepipe.jsl]]
   * [[Kazoo Monitoring|Examples:-Kazoo]]
   * [[Speech-to-Text-to-HEP|Examples:-RTPEngine-speech]]
-
-
-
-------------
-
-HOMER Modular:
-  * [[Modular Homer & BigData|Homer-Bigdata]]
 
 ------------
 
