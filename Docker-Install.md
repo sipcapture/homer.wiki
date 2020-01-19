@@ -1,7 +1,5 @@
-
-![homer](http://i.imgur.com/ViXcGAD.png)
-
 # HOMER 7.7 Docker
+We provide a number of pre-configured `docker-compose` recipe to bootstrap `Homer` and its components in seconds:
 https://github.com/sipcapture/homer7-docker
 
 <!--
