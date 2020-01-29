@@ -17,7 +17,9 @@ Install the latest package
   * `apt install heplify`
 ###### HOMER/HEP Server
   * `apt install heplify-server`
+    * configure `/opt/heplify-server/heplify-server.toml`
   * `apt install homer-app`
+    * configure `/usr/local/homer/etc/webapp_config.json`
 
 
 ##### CentOS
@@ -30,7 +32,9 @@ curl -s https://packagecloud.io/install/repositories/qxip/sipcapture/script.rpm.
   * `yum install heplify`
 ###### HOMER/HEP Server
   * `yum install heplify-server`
+    * configure `/opt/heplify-server/heplify-server.toml`
   * `yum install homer-app`
+    * configure `/usr/local/homer/etc/webapp_config.json`
 
 
 ### Quick Links:
