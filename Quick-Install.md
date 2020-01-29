@@ -5,9 +5,9 @@ This document provides guidance, packages and details to get HOMER installed & r
 
 _WIP: CURRENTLY BEING UPDATED FOR HOMER 7.7.x_
 
-### Using Packages:
+#### Using Packages:
 
-#### Debian
+### Debian
 Install the `sipcapture `repository for Debian Stretch:
 ```
 curl -s https://packagecloud.io/install/repositories/qxip/sipcapture/script.deb.sh | sudo bash
@@ -22,7 +22,7 @@ Install the latest package
     * configure `/usr/local/homer/etc/webapp_config.json`
 
 
-#### CentOS
+### CentOS
 Install the `sipcapture `repository for CentOS/EL 7:
 ```
 curl -s https://packagecloud.io/install/repositories/qxip/sipcapture/script.rpm.sh | sudo bash
