@@ -16,7 +16,7 @@ This document provides guidance, packages and details to get HOMER installed & r
 
 _Found an problem with this guide? Please open an [issue](https://github.com/sipcapture/homer/issues) and help us improve!_
 
------------------
+<img src="https://camo.githubusercontent.com/0c29c4b70ff4b2958555ae30d3885eb4c34e5878/687474703a2f2f692e696d6775722e636f6d2f39414e303861752e676966"/>
 
 ## 🎁 Manual Install:
 Homer and its components can easily be installed manually in just minutes.
@@ -90,7 +90,7 @@ systemctl start homer-app
 You should now be able to access your HOMER instance on port `9080` and send HEPv3 traffic to port `9060`
 
 <br>
------------------
+<img src="https://camo.githubusercontent.com/0c29c4b70ff4b2958555ae30d3885eb4c34e5878/687474703a2f2f692e696d6775722e636f6d2f39414e303861752e676966"/>
 
 ##  📑 Quick Install:
 A script is provided to deploy the baseline elements with minimal interaction on a vanilla server:
@@ -107,7 +107,7 @@ chmod +x homer_installer.sh
 ```
 
 
------------------
+<img src="https://camo.githubusercontent.com/0c29c4b70ff4b2958555ae30d3885eb4c34e5878/687474703a2f2f692e696d6775722e636f6d2f39414e303861752e676966"/>
 
 ## 🐋 Docker Install:
 A set of `docker-compose` bundles is provided to bootstrap a full Homer 7.7 deployment including optional elements:
