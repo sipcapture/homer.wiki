@@ -129,7 +129,7 @@ docker-compose up -d
   * Loki:3100 _(admin/admin)_
   * Alertmanager:9093 _(admin/admin)_
 
------------------
+<img src="https://camo.githubusercontent.com/0c29c4b70ff4b2958555ae30d3885eb4c34e5878/687474703a2f2f692e696d6775722e636f6d2f39414e303861752e676966"/>
 
 ## 📞 Capture Agents
 Ready to ship data to Homer? Install a HEP Capture Agent based on your needs and preferences:
@@ -141,12 +141,13 @@ Ready to ship data to Homer? Install a HEP Capture Agent based on your needs and
 * **Native**:
   [Native HEP Agents](https://github.com/sipcapture/homer/wiki) are available in OpenSIPS, Kamailio, Asterisk, Freeswitch, RTP:Engine and many more. Consult the Wiki to get specific examples for your platform.
 
------------------
+<img src="https://camo.githubusercontent.com/0c29c4b70ff4b2958555ae30d3885eb4c34e5878/687474703a2f2f692e696d6775722e636f6d2f39414e303861752e676966"/>
 
 ## 📈 Grafana Integration
 Deploying HOMER alongside Grafana? Import the [HOMER Preset Dashboards & Widgets](https://github.com/sipcapture/homer7-docker/tree/7.7/heplify-server/hom7-prom-all/grafana/provisioning/dashboards) to get started with standard KPIs.
 
-------------------
+<img src="https://camo.githubusercontent.com/0c29c4b70ff4b2958555ae30d3885eb4c34e5878/687474703a2f2f692e696d6775722e636f6d2f39414e303861752e676966"/>
+
 
 Made with ❤️ by Humans
 
