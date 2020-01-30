@@ -86,12 +86,12 @@ git clone https://github.com/sipcapture/homer7-docker
 cd homer7-docker/heplify-server/hom7-prom-all
 docker-compose up -d
 ```
-#### Usage
-  * [Homer]:9080 (admin/sipcapture)
-  * [Grafana]:3000 (admin/admin)
-  * [Prometheus]:9090 (admin/admin)
-  * [Loki]:3100 (admin/admin)
-  * [Alertmanager]:9093 (admin/admin)
+#### Access & Usage
+  * Homer:9080 _(admin/sipcapture)_
+  * Grafana:3000 _(admin/admin)_
+  * Prometheus:9090 _(admin/admin)_
+  * Loki:3100 _(admin/admin)_
+  * Alertmanager:9093 _(admin/admin)_
 
 -----------------
 
