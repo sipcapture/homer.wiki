@@ -64,8 +64,10 @@ curl -s https://packagecloud.io/install/repositories/qxip/sipcapture/script.rpm.
 A script is provided to deploy the baseline elements with minimal interaction on a vanilla server:
 [https://github.com/sipcapture/homer-installer](https://github.com/sipcapture/homer-installer)
 
+Quick install currently supports `debian 9` and `centos 7` based operating systems.
+
 ### Instructions
-Make sure the script is executed as `root` on a `netinstall` vanilla server using `Debian 9` or `CentOS 7` derivates:
+Make sure the script is executed as `root` on a `netinstall` vanilla server:
 ```
 wget https://github.com/sipcapture/homer-installer/raw/master/homer_installer.sh
 chmod +x homer_installer.sh
