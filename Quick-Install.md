@@ -5,7 +5,7 @@ This document provides guidance, packages and details to get HOMER installed & r
 
 _WIP: CURRENTLY BEING UPDATED FOR HOMER 7.7.x_
 
-#### Using Packages:
+## Manual Install:
 
 ### Debian
 Install the `sipcapture `repository for Debian Stretch:
@@ -50,10 +50,10 @@ curl -s https://packagecloud.io/install/repositories/qxip/sipcapture/script.rpm.
       * InfluxDB API _(optional)_
       * Loki API _(optional)_
 
+## Quick Install:
+A script is provided to deploy the baseline elements with minimal interaction on a vanilla server:
+[https://github.com/sipcapture/homer-installer](https://github.com/sipcapture/homer-installer)
 
-### Quick Links:
-
-* [LATEST README](https://github.com/sipcapture/homer)
 
 
 *(C) 2008-2020 [SIPCAPTURE](http://sipcapture.org) & [QXIP BV](http://qxip.net)*
