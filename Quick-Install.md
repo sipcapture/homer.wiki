@@ -7,7 +7,8 @@ This document provides guidance, packages and details to get HOMER installed & r
 2. 📑 [Quick Install](#quick-install) _(easier)_
 3. 🐋 [Docker Install](#docker-install) _(easiest)_
 
-_WORK IN PROGRESS: CURRENTLY BEING UPDATED FOR HOMER 7.7.x - ISSUE REPORTS ARE WELCOME!_
+
+_WORK IN PROGRESS: CURRENTLY BEING UPDATED FOR HOMER 7.7.x_
 
 -----------------
 
@@ -95,6 +96,18 @@ docker-compose up -d
   * Prometheus:9090 _(admin/admin)_
   * Loki:3100 _(admin/admin)_
   * Alertmanager:9093 _(admin/admin)_
+
+-----------------
+
+## 📞 Capture Agents
+Ready to ship data to Homer? Install a HEP Capture Agent based on your needs and preferences:
+* [HEPlify](https://github.com/sipcapture/heplify):
+  CA developed in go, portable, near zero configuration
+* [CaptAgent](https://github.com/sipcapture/captagent): 
+  CA developed in C, ideal for complex configurations
+  
+* **Native**:
+  [Native HEP Agents](https://github.com/sipcapture/homer/wiki) are available in OpenSIPS, Kamailio, Asterisk, Freeswitch, RTP:Engine and many more. Consult the Wiki to get specific examples for your platform.
 
 -----------------
 
