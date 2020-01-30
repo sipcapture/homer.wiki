@@ -82,6 +82,8 @@ systemctl start homer-app
 
 #### Done!
 You should now be able to access your HOMER instance on port `9080` and send HEPv3 traffic to port `9060`
+
+<br>
 -----------------
 
 ##  📑 Quick Install:
