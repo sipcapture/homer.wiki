@@ -3,9 +3,9 @@
 # __HOMER__ Setup
 This document provides guidance, packages and details to get HOMER installed & running
 
-1. 🎁 [Manual Install](#manual-install) _(easy)_
-2. 📑 [Quick Install](#quick-install) _(easier)_
-3. 🐋 [Docker Install](#docker-install) _(easiest)_
+1. 🎁 [Manual Install](#-manual-install) _(easy)_
+2. 📑 [Quick Install](#-quick-install) _(easier)_
+3. 🐋 [Docker Install](#-docker-install) _(easiest)_
 
 
 _WORK IN PROGRESS: CURRENTLY BEING UPDATED FOR HOMER 7.7.x_
