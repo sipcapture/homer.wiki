@@ -13,6 +13,7 @@ _WIP: CURRENTLY BEING UPDATED FOR HOMER 7.7.x_
 -----------------
 
 ## Manual Install:
+Homer and its components can easily be installed manually in just minutes.
 
 ### Debian
 Install the `sipcapture `repository for Debian Stretch:
@@ -64,6 +65,7 @@ A script is provided to deploy the baseline elements with minimal interaction on
 [https://github.com/sipcapture/homer-installer](https://github.com/sipcapture/homer-installer)
 
 ### Instructions
+Make sure the script is executed as `root` on a `netinstall` vanilla server using `Debian 9` or `CentOS 7` derivates:
 ```
 wget https://github.com/sipcapture/homer-installer/raw/master/homer_installer.sh
 chmod +x homer_installer.sh
