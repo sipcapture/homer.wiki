@@ -36,12 +36,10 @@ curl -s https://packagecloud.io/install/repositories/qxip/sipcapture/script.rpm.
 ### Quick Configuration
   * Configure Homer Capture Server
     `/opt/heplify-server/heplify-server.toml`
-    * database connections
-    * optional elements
+    * [Example Configuration](https://github.com/sipcapture/heplify-server/blob/master/example/homer7_config/heplify-server.toml)
   * Configure Homer Application 
     `/usr/local/homer/etc/webapp_config.json`
-    * database connections
-    * optional elements
+    * [Example Configuration](https://github.com/sipcapture/homer-app/blob/master/etc/webapp_config.json)
 
 
 ### Quick Links:
