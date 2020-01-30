@@ -5,6 +5,11 @@ This document provides guidance, packages and details to get HOMER installed & r
 
 _WIP: CURRENTLY BEING UPDATED FOR HOMER 7.7.x_
 
+1. [Manual](#manual-install)
+2. [Scripted](#quick-install)
+
+-----------------
+
 ## Manual Install:
 
 ### Debian
@@ -49,6 +54,8 @@ curl -s https://packagecloud.io/install/repositories/qxip/sipcapture/script.rpm.
       * Prometheus API _(optional)_
       * InfluxDB API _(optional)_
       * Loki API _(optional)_
+
+-----------------
 
 ## Quick Install:
 A script is provided to deploy the baseline elements with minimal interaction on a vanilla server:
