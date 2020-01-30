@@ -37,9 +37,18 @@ curl -s https://packagecloud.io/install/repositories/qxip/sipcapture/script.rpm.
   * Configure Homer Capture Server
     `/opt/heplify-server/heplify-server.toml`
     * [Example Configuration](https://github.com/sipcapture/heplify-server/blob/master/example/homer7_config/heplify-server.toml)
+    * Configure DB connectors
+      * Postgres
+      * Loki _(optional)_
+      * Prometheus Metrics Endpoint
   * Configure Homer Application 
     `/usr/local/homer/etc/webapp_config.json`
     * [Example Configuration](https://github.com/sipcapture/homer-app/blob/master/etc/webapp_config.json)
+    * Configure DB connectors
+      * Postgres
+      * Prometheus API _(optional)_
+      * InfluxDB API _(optional)_
+      * Loki API _(optional)_
 
 
 ### Quick Links:
