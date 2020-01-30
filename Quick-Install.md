@@ -40,7 +40,7 @@ curl -s https://packagecloud.io/install/repositories/qxip/sipcapture/script.rpm.
   * `yum install homer-app`
 
 
-#### Configuration
+#### 📝 Configuration
   * Configure Homer Capture Server
     `/opt/heplify-server/heplify-server.toml`
     * [Example Configuration](https://github.com/sipcapture/heplify-server/blob/master/example/homer7_config/heplify-server.toml)
