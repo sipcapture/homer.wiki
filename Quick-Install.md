@@ -63,11 +63,35 @@ curl -s https://packagecloud.io/install/repositories/qxip/sipcapture/script.rpm.
 A script is provided to deploy the baseline elements with minimal interaction on a vanilla server:
 [https://github.com/sipcapture/homer-installer](https://github.com/sipcapture/homer-installer)
 
+### Instructions
+```
+wget https://github.com/sipcapture/homer-installer/raw/master/homer_installer.sh
+chmod +x homer_installer.sh
+./homer_installer.sh
+```
+
+
 -----------------
 
 ## Docker Install:
 A set of `docker-compose` bundles is provided to bootstrap a full Homer 7.7 deployment including optional elements:
 [https://github.com/sipcapture/homer7-docker](https://github.com/sipcapture/homer7-docker/tree/7.7/heplify-server)
+
+### Instructions
+This procedure requires `docker` and `docker-compose` installed on the target system.
+
+#### Deployment
+```
+git clone https://github.com/sipcapture/homer7-docker
+cd homer7-docker/heplify-server/hom7-prom-all
+docker-compose up -d
+```
+#### Usage
+  * [Homer]:9080 (admin/sipcapture)
+  * [Grafana]:3000 (admin/admin)
+  * [Prometheus]:9090 (admin/admin)
+  * [Loki]:3100 (admin/admin)
+  * [Alertmanager]:9093 (admin/admin)
 
 -----------------
 
