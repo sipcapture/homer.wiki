@@ -1,4 +1,4 @@
-
+<img src="https://user-images.githubusercontent.com/1423657/55069501-8348c400-5084-11e9-9931-fefe0f9874a7.png" width=120/><br>
 
 # __HOMER__ Setup
 This document provides guidance, packages and details to get HOMER installed & running
@@ -11,7 +11,7 @@ _WORK IN PROGRESS: CURRENTLY BEING UPDATED FOR HOMER 7.7.x - ISSUE REPORTS ARE W
 
 -----------------
 
-## Manual Install:
+## 🎁 Manual Install:
 Homer and its components can easily be installed manually in just minutes.
 
 ### Debian
@@ -59,7 +59,7 @@ curl -s https://packagecloud.io/install/repositories/qxip/sipcapture/script.rpm.
 
 -----------------
 
-## Quick Install:
+##  📑 Quick Install:
 A script is provided to deploy the baseline elements with minimal interaction on a vanilla server:
 [https://github.com/sipcapture/homer-installer](https://github.com/sipcapture/homer-installer)
 
@@ -76,7 +76,7 @@ chmod +x homer_installer.sh
 
 -----------------
 
-## Docker Install:
+## 🐋 Docker Install:
 A set of `docker-compose` bundles is provided to bootstrap a full Homer 7.7 deployment including optional elements:
 [https://github.com/sipcapture/homer7-docker](https://github.com/sipcapture/homer7-docker/tree/7.7/heplify-server)
 
