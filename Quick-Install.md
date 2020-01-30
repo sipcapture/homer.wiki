@@ -5,8 +5,10 @@ This document provides guidance, packages and details to get HOMER installed & r
 
 _WIP: CURRENTLY BEING UPDATED FOR HOMER 7.7.x_
 
-1. [Manual](#manual-install)
-2. [Scripted](#quick-install)
+1. [Manual Install](#manual-install) _(easy)_
+2. [Quick Install](#quick-install) _(easier)_
+3. [Docker Install](#docker-install) _(easiest)_
+
 
 -----------------
 
@@ -61,6 +63,13 @@ curl -s https://packagecloud.io/install/repositories/qxip/sipcapture/script.rpm.
 A script is provided to deploy the baseline elements with minimal interaction on a vanilla server:
 [https://github.com/sipcapture/homer-installer](https://github.com/sipcapture/homer-installer)
 
+-----------------
+
+## Docker Install:
+A set of `docker-compose` bundles is provided to bootstrap a full Homer 7.7 deployment including optional elements:
+[https://github.com/sipcapture/homer7-docker](https://github.com/sipcapture/homer7-docker/tree/7.7/heplify-server)
+
+-----------------
 
 
 *(C) 2008-2020 [SIPCAPTURE](http://sipcapture.org) & [QXIP BV](http://qxip.net)*
