@@ -3,9 +3,14 @@
 # __HOMER__ Setup
 This document provides guidance, packages and details to get HOMER installed & running
 
-1. 🎁 [Manual Install](#-manual-install) _(easy)_
-2. 📑 [Quick Install](#-quick-install) _(easier)_
-3. 🐋 [Docker Install](#-docker-install) _(easiest)_
+* 🎁 [Manual Install](#-manual-install) _(easy)_
+* 📑 [Quick Install](#-quick-install) _(easier)_
+* 🐋 [Docker Install](#-docker-install) _(easiest)_
+
+### Extras
+* 📞 [HEP Capture Agents](#-capture-agents)
+* 📈 [HEP Grafana Integration](#-grafana-integration)
+
 
 
 _WORK IN PROGRESS: CURRENTLY BEING UPDATED FOR HOMER 7.7.x_
@@ -136,6 +141,11 @@ Ready to ship data to Homer? Install a HEP Capture Agent based on your needs and
   [Native HEP Agents](https://github.com/sipcapture/homer/wiki) are available in OpenSIPS, Kamailio, Asterisk, Freeswitch, RTP:Engine and many more. Consult the Wiki to get specific examples for your platform.
 
 -----------------
+
+## 📈 Grafana Integration
+Deploying HOMER alongside Grafana? Import the [HOMER Preset Dashboards & Widgets](https://github.com/sipcapture/homer7-docker/tree/7.7/heplify-server/hom7-prom-all/grafana/provisioning/dashboards) to get started with standard KPIs.
+
+------------------
 
 Made with ❤️ by Humans
 
