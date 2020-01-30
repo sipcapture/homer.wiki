@@ -14,7 +14,7 @@ This document provides guidance, packages and details to get HOMER installed & r
 
 
 
-_WORK IN PROGRESS: CURRENTLY BEING UPDATED FOR HOMER 7.7.x_
+_Found an problem with this guide? Please open an [issue](https://github.com/sipcapture/homer/issues) and help us improve!_
 
 -----------------
 
