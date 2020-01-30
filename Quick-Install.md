@@ -3,11 +3,12 @@
 # __HOMER__ Setup
 This document provides guidance, packages and details to get HOMER installed & running
 
+### Server
 * 🎁 [Manual Install](#-manual-install) _(easy)_
 * 📑 [Quick Install](#-quick-install) _(easier)_
 * 🐋 [Docker Install](#-docker-install) _(easiest)_
 
-### Extras
+#### Clients & Integrations
 * 📞 [HEP Capture Agents](#-capture-agents)
 * 📈 [HEP Grafana Integration](#-grafana-integration)
 
