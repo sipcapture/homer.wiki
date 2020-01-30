@@ -59,12 +59,12 @@ curl -s https://packagecloud.io/install/repositories/qxip/sipcapture/script.rpm.
       * Loki API _(optional)_
 
 #### ⏳ Initialization
+Adjust with your database credentials, and execute the following commands to setup the backend components:
 
 ##### Create Homer DBs
 ```
 homer-app -create-config-db -database-root-user=postgres -database-host=localhost -database-root-password=postgres -database-homer-user=homer_user
 homer-app -create-data-db -database-root-user=postgres -database-host=localhost -database-root-password=postgres -database-homer-user=homer_user
-systemctl start homer-app
 ```
 
 ##### Create Tables, Populate defaults, Upgrade
