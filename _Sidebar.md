@@ -13,7 +13,6 @@
 * [[Using Homer 7|Using-Homer-7]]
 
 
-------------
 <!--
 * [[Using Homer 5|Using-Homer-5]]
     * [[Dashboards|Using-Homer-5#dashboard]]
