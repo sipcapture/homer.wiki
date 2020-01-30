@@ -41,7 +41,7 @@ curl -s https://packagecloud.io/install/repositories/qxip/sipcapture/script.rpm.
   * `yum install homer-app`
 
 
-#### 📝 Configuration
+#### 🔧 Configuration
   * Configure Homer Capture Server
     `/opt/heplify-server/heplify-server.toml`
     * [Example Configuration](https://github.com/sipcapture/heplify-server/blob/master/example/homer7_config/heplify-server.toml)
@@ -58,6 +58,30 @@ curl -s https://packagecloud.io/install/repositories/qxip/sipcapture/script.rpm.
       * InfluxDB API _(optional)_
       * Loki API _(optional)_
 
+#### ⏳ Initialization
+
+##### Create Homer DBs
+````
+homer-app -create-config-db -database-root-user=postgres -database-host=localhost -database-root-password=postgres -database-homer-user=homer_user
+homer-app -create-data-db -database-root-user=postgres -database-host=localhost -database-root-password=postgres -database-homer-user=homer_user
+systemctl start homer-app
+```
+
+##### Create Tables, Populate defaults, Upgrade
+```
+homer-app -create-table-db-config 
+homer-app -populate-table-db-config 
+homer-app -upgrade-table-db-config 
+```
+
+#### 🔖 Start Services
+```
+systemctl start heplify-server
+systemctl start homer-app
+```
+
+#### Done!
+You should now be able to access your HOMER instance on port `9080` and send HEPv3 traffic to port `9060`
 -----------------
 
 ##  📑 Quick Install:
