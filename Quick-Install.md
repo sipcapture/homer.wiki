@@ -146,6 +146,9 @@ Ready to ship data to Homer? Install a HEP Capture Agent based on your needs and
 ## 📈 Grafana Integration
 Deploying HOMER alongside Grafana? Import the [HOMER Preset Dashboards & Widgets](https://github.com/sipcapture/homer7-docker/tree/7.7/heplify-server/hom7-prom-all/grafana/provisioning/dashboards) to get started with standard KPIs.
 
+<img src="https://user-images.githubusercontent.com/20154956/39880524-57838c04-547e-11e8-8dec-262184192742.png">
+
+
 <img src="https://camo.githubusercontent.com/0c29c4b70ff4b2958555ae30d3885eb4c34e5878/687474703a2f2f692e696d6775722e636f6d2f39414e303861752e676966"/>
 
 
