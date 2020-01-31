@@ -89,6 +89,8 @@ systemctl start homer-app
 #### Done!
 You should now be able to access your HOMER instance on port `9080` and send HEPv3 traffic to port `9060`
 
+![image](https://user-images.githubusercontent.com/1423657/73536888-5513dd80-4427-11ea-82aa-b2ce53192a63.png)
+
 <br>
 <img src="https://camo.githubusercontent.com/0c29c4b70ff4b2958555ae30d3885eb4c34e5878/687474703a2f2f692e696d6775722e636f6d2f39414e303861752e676966"/>
 
@@ -128,6 +130,11 @@ docker-compose up -d
   * Prometheus:9090 _(admin/admin)_
   * Loki:3100 _(admin/admin)_
   * Alertmanager:9093 _(admin/admin)_
+
+#### Done!
+You should now be able to access your HOMER instance on port `9080` and send HEPv3 traffic to port `9060`
+
+![image](https://user-images.githubusercontent.com/1423657/73536888-5513dd80-4427-11ea-82aa-b2ce53192a63.png)
 
 <img src="https://camo.githubusercontent.com/0c29c4b70ff4b2958555ae30d3885eb4c34e5878/687474703a2f2f692e696d6775722e636f6d2f39414e303861752e676966"/>
 
