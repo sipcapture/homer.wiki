@@ -1,4 +1,4 @@
-# HOMER 5 API
+# HOMER 5 API (OUTDATED!)
 
 For full documentation, please install and consult the dedicated [APIDOC](https://github.com/sipcapture/homer-api/tree/master/apidoc) available on the [API repository](https://github.com/sipcapture/homer-api). A Few basic illustrative examples are available on the main [repository](https://github.com/sipcapture/homer/tree/master/utils/scripts)
 
