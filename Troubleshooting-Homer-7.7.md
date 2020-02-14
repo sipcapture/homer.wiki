@@ -11,6 +11,14 @@ or use our packagecloud.io repository (https://github.com/sipcapture/homer/wiki/
 
 So. You run the latest versions and you still have issues, than you go to next steps:
 
+**If you did upgrade from Homer 7.0 to Homer 7.7. Please reinit your configuration database:**
+
+`./homer-app -populate-table-db-config -force-populate`
+
+or if you have some users, only couple tables:
+
+`./homer-app -populate-table-db-config -force-populate -populate-table=mapping_schema -populate-table=global_settings -populate-table=user_settings -populate-table=hepsub_mapping_schema`
+
 ***
 ## Database inspection:
 
