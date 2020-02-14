@@ -11,7 +11,7 @@ or use our packagecloud.io repository (https://github.com/sipcapture/homer/wiki/
 
 So. You run the latest versions and you still have issues, than you go to next steps:
 
-**If you are upgrading from Homer 7.0 to Homer 7.7. Please reinit your configuration database:**
+**If you are upgrading Homer 7.0 to Homer 7.7. Please reinit your configuration database:**
 
 `./homer-app -populate-table-db-config -force-populate`
 
