@@ -15,7 +15,7 @@ So. You run the latest versions and you still have issues, than you go to next s
 
 `./homer-app -populate-table-db-config -force-populate`
 
-or if you have some users, only couple tables:
+or if you have some users and don't loose them, upgrade only these tables:
 
 `./homer-app -populate-table-db-config -force-populate -populate-table=mapping_schema -populate-table=global_settings -populate-table=user_settings -populate-table=hepsub_mapping_schema`
 
