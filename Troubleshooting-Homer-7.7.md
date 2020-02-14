@@ -99,7 +99,7 @@ and check the reply of this api request and analyze the data. Check if you have 
 Congratulation, probably you found a bug, and you can submit an issue
 - Submit version of your homer-app/UI/heplify/heplify-server
 - How did you install the applications (package / installer script / self compiling)
-- How you send data / SIP/ RTCP/ RTP / LOG
+- How do you send data to Homer (SIP/ RTCP/ RTP / LOG)
 - Small network topology description
 - any additonal information that can help us understand and solve your issue
 
