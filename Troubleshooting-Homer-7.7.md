@@ -1,11 +1,16 @@
 Guys, please if you have some issues, provide a little bit more information. We couldn't guess or read your mind remotely. 
 
 ## Latest versions:
-First of all, please be sure that you have the latest version of homer-app/homer-ui/heplify-server:
+First of all, please be sure that you have the latest version of homer-app / homer-ui / heplify-server:
 
 https://github.com/sipcapture/homer-app/releases/latest
 https://github.com/sipcapture/homer-ui/releases/latest
 https://github.com/sipcapture/heplify-server/releases/latest
+
+## version desync : homer-app vs homer-ui
+The homer-app is an API server. The homer-ui is a UI (JS/HTML) that communicate with the homer-API using JSON/Rest protocol. The packages(rpm/deb) of homer-app contains always the actual version of UI. If you have installed homer-app (binary) manualy (download from repo or compiled from sources), this means you have to upgrade/install homer-ui also manualy (check how it to do on https://github.com/sipcapture/homer-ui). Once you have compiled it, copy the dist files to the dist directory of homer-app, usualy this is /usr/local/homer/dist but also can be different and depends on your webapp_conf.json: https://github.com/sipcapture/homer-app/blob/master/etc/webapp_config.json#L48)
+
+
 
 or use our packagecloud.io repository (https://github.com/sipcapture/homer/wiki/Quick-Install#-manual-install)
 
