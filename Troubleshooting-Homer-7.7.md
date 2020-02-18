@@ -10,7 +10,15 @@ First of all, please be sure that you have the latest version of homer-app / hom
 [Heplify-Server](https://github.com/sipcapture/heplify-server/releases/latest)
 
 ## version desync : homer-app vs homer-ui
-The homer-app is an API server. The homer-ui is an UI (JS/HTML) that communicate with the homer-API by using JSON/Rest protocol. The packages (rpm/deb) of homer-app contain always the actual version of UI (minimized and gziped). If you have installed the homer-app (binary) manualy (download from a repo or compiled from sources), this means you have to upgrade/install the homer-ui also manualy (check how it to do on https://github.com/sipcapture/homer-ui). Once you have compiled it, copy the dist files to the dist directory of homer-app, usualy this is /usr/local/homer/dist, (to be sure, check your webapp_conf.json: https://github.com/sipcapture/homer-app/blob/master/etc/webapp_config.json#L48)
+The homer-app is an API server (backend). The homer-ui is an UI frontend (JS/HTML). The frontend communicates with the homer-API by using JSON/Rest protocol. The packages (rpm/deb) of homer-app contain always the actual version of UI (minimized and gziped). If you have installed the homer-app (binary) manualy (download from a repo or compiled from sources), this means you have to upgrade/install the homer-ui also manualy (check how it to do on https://github.com/sipcapture/homer-ui). Once you have compiled it, copy the dist files to the dist directory of homer-app, usualy it's /usr/local/homer/dist, (to be sure, check your webapp_conf.json: https://github.com/sipcapture/homer-app/blob/master/etc/webapp_config.json#L48). If you are lazy or don't know how to use npm to compile javascript, you can copy already prepared js.gz files from the dist of homer-ui:
+
+https://github.com/sipcapture/homer-ui/tree/master/dist/homer-ui
+
+```
+git clone https://github.com/sipcapture/homer-ui homer-ui
+cp -Rp homer-ui/dist/homer-ui/* /usr/local/homer/dist/
+
+```
 
 
 
