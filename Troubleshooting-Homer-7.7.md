@@ -10,13 +10,14 @@ First of all, please be sure that you have the latest version of homer-app / hom
 [Heplify-Server](https://github.com/sipcapture/heplify-server/releases/latest)
 
 ## version desync : homer-app vs homer-ui
-The homer-app is an API server (backend). The homer-ui is an UI frontend (JS/HTML). The frontend communicates with the homer-API by using JSON/Rest protocol. The packages (rpm/deb) of homer-app contain always the actual version of UI (minimized and gziped). If you have installed the homer-app (binary) manualy (download from a repo or compiled from sources), this means you have to upgrade/install the homer-ui also manualy (check how it to do on https://github.com/sipcapture/homer-ui). Once you have compiled it, copy the dist files to the dist directory of homer-app, usualy it's /usr/local/homer/dist, (to be sure, check your webapp_conf.json: https://github.com/sipcapture/homer-app/blob/master/etc/webapp_config.json#L48). If you are lazy or don't know how to use npm to compile javascript, you can copy already prepared js.gz files from the dist of homer-ui:
+The homer-app is an API server (backend). The homer-ui is an UI frontend (JS/HTML). The frontend communicates with the homer-API by using JSON/Rest protocol. The packages (rpm/deb) of homer-app contain always the actual version of UI (minimized and gziped). If you have installed the homer-app (binary) manualy (download from a repo or compiled from sources), this means you have to upgrade/install the homer-ui also manualy (check how it to do using sources, go to https://github.com/sipcapture/homer-ui). Once you have compiled it, copy the dist files to the dist directory of homer-app, usualy it's /usr/local/homer/dist, (to be sure, check your webapp_conf.json: https://github.com/sipcapture/homer-app/blob/master/etc/webapp_config.json#L48). If you are lazy or don't know how to use npm to compile javascript, you can download the latest compiled version of the frontend:  https://github.com/sipcapture/homer-app/releases/latest .
 
-https://github.com/sipcapture/homer-app/tree/master/dist/
 
+1.1.32 - an example here. Please use the latest version!
 ```
-git clone https://github.com/sipcapture/homer-app homer-app
-cp -Rp homer-app/dist/* /usr/local/homer/dist/
+wget https://github.com/sipcapture/homer-app/releases/download/1.1.32/homer-ui-7.7.028.tgz
+tar xzf homer-ui-7.7.028.tgz
+cp -Rp dist/* /usr/local/homer/dist/
 
 ```
 
