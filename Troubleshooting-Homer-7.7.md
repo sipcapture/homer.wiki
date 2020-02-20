@@ -79,7 +79,7 @@ if you see 0 rows = you didn't send any HEP data or again wrong configuration (h
 
 Again **non RTCP non LOG, you send SIP** 
 
-(if you are not sure - capture packets with wireshark/ngrep/tcpdump (ports: 9060 or 9063) and do analyze with https://github.com/sipcapture/hep-wireshark . In worse case check if you have HEPv3 in the headers of packets)
+(if you are not sure - capture packets with wireshark/ngrep/tcpdump (ports: 9060 or 9063) and do analyze with https://github.com/sipcapture/hep-wireshark . In worse case, check if you have HEPv3 (ASCII) at the begin of packet's payload)
 
 ***
 ## Debug in web console
