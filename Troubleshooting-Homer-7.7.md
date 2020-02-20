@@ -54,7 +54,7 @@ it will show you if you have any tables in your database:
 
 - you didn't install postgress or it's not up.
 - you didn't create database (see the https://github.com/sipcapture/homer/wiki/Quick-Install#-initialization)
-- you didn't run heplify-server or there is any issues with connectivity (wrong credentials, wrong path to the config or firewall), because heplify-server will create the tables on first start and will do the partition rotation job.
+- you didn't run heplify-server or there is any issues with connectivity (wrong credentials, a wrong path to the config of heplify-server ( heplify-server.toml ) or any firewall/iptable, because your heplify-server will create the tables on first start and will do the partition rotation job.
 
 **Oh, I have tables:**
 
