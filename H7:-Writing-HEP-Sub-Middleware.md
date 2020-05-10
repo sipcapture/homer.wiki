@@ -25,7 +25,7 @@ In order to use HEPSUB you need to create an API key from the HOMER interface:
 
 Once the key is available, complete the configuration using file `config.js`
 
-```json
+```
 {
   backend: 'http://my.homer.hostname:80/api/v3/agent/subscribe',
   token: 'xEvLmrcXhMKAjIPILgycOJHVVxZfohztYDELNzKjLUeKWIuiksFdVWzZcMHnnmztDMsmkqCCFdypTVYK',
