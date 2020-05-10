@@ -2,10 +2,12 @@
 
 HOMER 7.7 does a lot of things, but there are cases where we need to get our own logic "in the loop" to provide users with additional details about the traffic, users, or elements they are working with. 
 
-To make this as easy as fun as possible, we have created `hepsub`, a simple mechanism to attach middleware APIs into the natural HOMER workflow.
+To make this as easy as fun as possible, we have created `hepsub`, a simple mechanism to attach middleware APIs into the natural HOMER workflow. Each HEPsub Agent will publish its API to HOMER and can act as data provider or proxy to other data it subscribes to.
+
 
 ## Quick Example
 Here's a quick "hello world" example to display the power of HEPSUB directly on the server.
+
 
 #### Requirements
 * Homer 7.7+
