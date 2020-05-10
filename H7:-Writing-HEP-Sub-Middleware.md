@@ -1,6 +1,6 @@
 # HEPSUB
 
-HOMER 7.7 does a lot of things, but there are cases where we need to get our own logic "in the loop" to provide users with argumented details resolving information about the traffic, users, or elements they are working with. 
+HOMER 7.7 does a lot of things, but there are cases where we need to get our own logic "in the loop" to provide users with additional details about the traffic, users, or elements they are working with. 
 
 To make this as easy as fun as possible, we have created `hepsub`, a simple mechanism to attach middleware APIs into the natural HOMER workflow.
 
