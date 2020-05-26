@@ -1,22 +1,25 @@
 # HOMER LUA Scripting
-One of the major
+One of the major new features in HOMER 7.7 is lightening speed packet manipulation in HEPlify-server using LUA scripts, enabling unprecedented flexibility processing HEP messages to extract custom headers, anonymize or encrypt user data, tag traffic based on custom logic and beyond - limited by your imagination and performing at native speed. This idea has been incubating for a few years and @adubovikov now released it to the public for all to enjoy!
 
+*So how does this work?*
 
-## Requirements
+### Requirements
 * heplify-version git
 * liblua5.1-dev
 
-## Configuration
+### Configuration
+A few simple steps are required to enable and configure your first HEP Lua script.
 
-### Heplify-Server
+#### Heplify-Server
 ##### TOML
-Enable scripting and configure your entrypoint lua script:
+Enable scripting and configure your entrypoint lua script, by default inside the `lua` directory:
 ```
 ScriptEnable   = true
 ScriptFile     = "lua/heplify.lua"
 ```
 ##### Script
-The is the default script executed
+The entrypoint script will be called for each matching HEP packet on its way to the core. The following default example provides a few usage examples for HEP Type 1 (SIP) to extract with Regex, Add custom tags and Replace existing fields, all commented inline.
+
 ```
 -- this function will be executed first
 function init()
@@ -68,8 +71,8 @@ function init()
         -- attach to HEP message
 	HEP.api.setCustomHeaders(headers)
 	
-	-- Modify or Anonymize any header and value . I.e. FromUser, "tester", X-CID
-	-- Or replace full SIP messsage (RAW)
+	-- Modify or Anonymize any header and value from Standard Headers List (below)
+	-- Or encrypt or replace the full SIP messsage (RAW) with an entirely different content.
 	-- HEP.api.applyHeader("RAW", "SIP 2/0")
 
 	return 
@@ -77,12 +80,14 @@ function init()
 end
 ```
 
+That's it, You're ready to go! - If you find this powerful feature interesting and use it in your setup, please contribute your scripts or changes back to the community to grow a fantastic library of HEPxperiments!
 
 ----
 
 
 ### Standard Header List
-The following headers can be directly manipulated. For custom extractions, use Regex against the RAW header.
+The following headers can be directly manipulated. <br>
+For custom extractions, use Regex against the RAW header.
 ```
         case header == "Via":
 	case header == "FromUser":
