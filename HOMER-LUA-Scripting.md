@@ -1,4 +1,6 @@
 # HOMER LUA Scripting
+One of the major
+
 
 ## Requirements
 * heplify-version git
@@ -74,3 +76,30 @@ function init()
 
 end
 ```
+
+
+----
+
+
+### Standard Header List
+The following headers can be directly manipulated. For custom extractions, use Regex against the RAW header.
+```
+        case header == "Via":
+	case header == "FromUser":
+	case header == "FromHost":
+	case header == "FromTag":
+	case header == "ToUser":
+	case header == "ToHost":
+	case header == "ToTag":
+	case header == "Call-ID":
+	case header == "X-CID":
+	case header == "ContactUser":
+	case header == "ContactHost":
+	case header == "User-Agent":
+	case header == "Server":
+	case header == "AuthorizationUsername":
+	case header == "Proxy-AuthorizationUsername":
+	case header == "PAIUser":
+	case header == "PAIHost":
+	case header == "RAW":
+``
