@@ -5,7 +5,7 @@ One of hottest features in **HOMER 7** is *lightspeed packet manipulation* using
 
 This feature delivers unprecedented power and flexibility in processing **HEP** messages to extract custom headers, anonymize or encrypt user data, tag traffic based on custom logic and beyond only limited by your imagination and skills - all performing at native speed! 
 
-This idea has been incubating for a few years and @adubovikov now released it to heplify-server for all to enjoy! ❤️ 
+This idea has been incubating for a few years and @adubovikov now released it to heplify-server ❤️ 
 
 --------
 
