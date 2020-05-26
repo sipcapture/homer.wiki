@@ -25,7 +25,7 @@ Enable scripting and configure your entrypoint LuaJIT script, by default inside 
 ScriptEnable   = true
 ScriptFile     = "lua/heplify.lua"
 ```
-##### Script
+#### Script
 The entrypoint LuaJIT script will be called for each matching HEP packet on its way to the core. The following default example provides a few usage examples for *HEP Type 1* (SIP) to extract a custom header using Regex, Add custom tags and Replace existing message fields, all commented -- inline.
 
 ```
