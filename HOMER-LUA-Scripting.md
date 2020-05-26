@@ -66,7 +66,7 @@ function init()
 	-- Create lua table 
 	local headers = {}
         -- Attach a custom tag/header
-	headers["X-test"] = "Super TEST Header"
+	headers["X-test"] = "Inject a Tag/Header"
 
 
 	-- Extract CSEQ using regex and store to headers array
