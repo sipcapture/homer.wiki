@@ -65,6 +65,7 @@ function init()
 
 	-- Create lua table 
 	local headers = {}
+
         -- Attach a custom tag/header
 	headers["X-test"] = "Inject a Tag/Header"
 
