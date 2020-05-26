@@ -1,7 +1,11 @@
 <img src="https://user-images.githubusercontent.com/1423657/55069501-8348c400-5084-11e9-9931-fefe0f9874a7.png" width=200>
 
 # HOMER LUA Scripting
-One of the major new features in **HOMER 7.7** is *lightening speed packet manipulation* in **HEPlify-server** using Lua scripts, enabling unprecedented flexibility processing HEP messages to extract custom headers, anonymize or encrypt user data, tag traffic based on custom logic and beyond - limited by your imagination and performing at native speed. This idea has been incubating for a few years and @adubovikov now released it to the public for all to enjoy!
+One of the major new features in **HOMER 7.7** is *lightening speed packet manipulation* in **HEPlify-server** using Lua scripts :boom:
+
+This features delivers unprecedented flexibility processing HEP messages to extract custom headers, anonymize or encrypt user data, tag traffic based on custom logic and beyond only limited by your usecases - and performing at native speed. 
+
+This idea has been incubating for a few years and @adubovikov now released it to the public for all to enjoy! ❤️ 
 
 *So how does this work?*
 
@@ -13,7 +17,7 @@ One of the major new features in **HOMER 7.7** is *lightening speed packet manip
 A few simple steps are required to enable and configure your first HEP Lua script.
 
 #### Heplify-Server
-##### TOML
+###### TOML
 Enable scripting and configure your entrypoint lua script, by default inside the `lua` directory:
 ```
 ScriptEnable   = true
