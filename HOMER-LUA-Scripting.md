@@ -82,6 +82,7 @@ function init()
 	
 	-- Modify or Anonymize any header and value from Standard Headers List (below)
 	-- Or encrypt or replace the full SIP messsage (RAW) with an entirely different content.
+        -- HEP.api.applyHeader("FromUser", "Anonymized")
 	-- HEP.api.applyHeader("RAW", "SIP 2/0")
 
 	return 
