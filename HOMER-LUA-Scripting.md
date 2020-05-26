@@ -89,7 +89,9 @@ function init()
 
 end
 ```
-Thinking of complex logic and routing? The entrypoint script can also include and use sub-scripts.
+
+* Checkout the list of [standard preparsed headers](#standard-header-list)
+* Thinking of complex logic and routing? The entrypoint script can also include and use sub-scripts.
 
 ### Done
 That's it, You're ready to go!
