@@ -3,7 +3,7 @@
 # HOMER LUA Scripting
 One of the major new features in **HOMER 7.7** is *lightening speed packet manipulation* in **HEPlify-server** using **Lua scripting* :boom:
 
-This features delivers unprecedented flexibility processing HEP messages to extract custom headers, anonymize or encrypt user data, tag traffic based on custom logic and beyond only limited by your usecases - and performing at native speed. 
+This features delivers unprecedented flexibility processing **HEP** messages to extract custom headers, anonymize or encrypt user data, tag traffic based on custom logic and beyond only limited by your imagination and skills - all performing at native speed! 
 
 This idea has been incubating for a few years and @adubovikov now released it to the public for all to enjoy! ❤️ 
 
