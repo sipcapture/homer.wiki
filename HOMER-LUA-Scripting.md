@@ -7,7 +7,9 @@ This feature delivers unprecedented power and flexibility in processing **HEP** 
 
 This idea has been incubating for a few years and @adubovikov now released it to heplify-server for all to enjoy! ❤️ 
 
-*So how does this work?*
+--------
+
+### *So how does this work?*
 
 ### Requirements
 * heplify-version git
