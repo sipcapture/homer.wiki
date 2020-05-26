@@ -12,7 +12,7 @@ This idea has been incubating for a few years and @adubovikov now released it to
 ### *So how does this work?*
 
 ### Requirements
-* heplify-version w/ LuaJIT ([git](https://github.com/sipcapture/heplify-server/tree/script_lua))
+* heplify-server w/ LuaJIT ([git](https://github.com/sipcapture/heplify-server/tree/script_lua))
 * liblua5.1-dev
 
 ### Configuration
