@@ -1,7 +1,7 @@
 # HOMER LUA Scripting
 
 ## Requirements
-* heplify-version x.xx+
+* heplify-version git
 * liblua5.1-dev
 
 ## Configuration
