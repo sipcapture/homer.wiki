@@ -11,8 +11,8 @@
 ------------
 
 * [[Using Homer 7|Using-Homer-7]]
-   * [[Troubleshooting-Homer-7]]
-   * [[HOMER-LUA-Scripting]]
+   * [[Troubleshooting|Troubleshooting-Homer-7.7]]
+   * [[LuaJIT Scripting|HOMER-LUA-Scripting]]
 
 <!--
 * [[Using Homer 5|Using-Homer-5]]
