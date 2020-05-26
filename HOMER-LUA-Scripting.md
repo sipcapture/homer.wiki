@@ -12,7 +12,7 @@ This idea has been incubating for a few years and @adubovikov now released it to
 ### *So how does this work?*
 
 ### Requirements
-* heplify-version git
+* heplify-version (git)
 * liblua5.1-dev
 
 ### Configuration
