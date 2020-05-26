@@ -92,7 +92,9 @@ end
 Thinking of complex logic and routing? The entrypoint script can also include and use sub-scripts.
 
 ### Done
-That's it, You're ready to go! - If you find this powerful feature interesting and use it in your setup, please contribute your scripts or changes back to the community to grow a fantastic library of HEPxperiments!
+That's it, You're ready to go!
+
+If you find this powerful feature interesting and use it in your setup, please contribute your scripts or changes back to the community to grow a fantastic library of HEPxperiments!
 
 ----
 
