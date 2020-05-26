@@ -1,4 +1,4 @@
-# HOERM LUA Scripting
+# HOMER LUA Scripting
 
 ## Requirements
 * heplify-version x.xx+
