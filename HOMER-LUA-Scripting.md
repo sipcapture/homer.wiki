@@ -1,11 +1,11 @@
 <img src="https://user-images.githubusercontent.com/1423657/55069501-8348c400-5084-11e9-9931-fefe0f9874a7.png" width=150>
 
 ## HOMER + LuaJIT
-One of hottest features in **HOMER 7** is *lightspeed packet manipulation* in **HEPlify-server** using **LuaJIT** :boom:
+One of hottest features in **HOMER 7** is *lightspeed packet manipulation* using **LuaJIT** :boom:
 
 This feature delivers unprecedented power and flexibility in processing **HEP** messages to extract custom headers, anonymize or encrypt user data, tag traffic based on custom logic and beyond only limited by your imagination and skills - all performing at native speed! 
 
-This idea has been incubating for a few years and @adubovikov now released it to the public for all to enjoy! ❤️ 
+This idea has been incubating for a few years and @adubovikov now released it to heplify-server for all to enjoy! ❤️ 
 
 *So how does this work?*
 
@@ -18,7 +18,7 @@ A few simple steps are required to enable and configure your first HEP Lua scrip
 
 #### Heplify-Server
 ###### TOML
-Enable scripting and configure your entrypoint LuaJIT script, by default inside the `lua` directory. The entrypoint script can also include and use sub-scripts.
+Enable scripting and configure your entrypoint LuaJIT script, by default inside the `lua` directory. 
 ```
 ScriptEnable   = true
 ScriptFile     = "lua/heplify.lua"
@@ -85,7 +85,9 @@ function init()
 
 end
 ```
+Thinking of complex logic and routing? The entrypoint script can also include and use sub-scripts.
 
+### Done
 That's it, You're ready to go! - If you find this powerful feature interesting and use it in your setup, please contribute your scripts or changes back to the community to grow a fantastic library of HEPxperiments!
 
 ----
