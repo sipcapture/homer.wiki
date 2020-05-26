@@ -1,6 +1,6 @@
 <img src="https://user-images.githubusercontent.com/1423657/55069501-8348c400-5084-11e9-9931-fefe0f9874a7.png" width=150>
 
-## HOMER + LuaJIT
+## HOMER + LuaJIT _(HEPjit)_
 One of hottest features in **HOMER 7** is *lightspeed packet manipulation* using **LuaJIT** :boom:
 
 This feature delivers unprecedented power and flexibility in processing **HEP** messages to extract custom headers, anonymize or encrypt user data, tag traffic based on custom logic and beyond only limited by your imagination and skills - all performing at native speed! 
