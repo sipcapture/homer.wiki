@@ -90,6 +90,21 @@ function init()
 end
 ```
 
+### Add Fields to Mapping
+In order to display and search any added field, implement in Mapping for the desired transaction type:
+```
+{
+        "id": "CSeq",
+        "type": "string",
+        "index": "secondary",
+        "name": "CSeq Extraction",
+        "form_type": "input",
+        "position": 99,
+        "sid_type": true,
+        "hide": false
+    }
+```
+
 * Checkout the list of [standard preparsed headers](#standard-header-list)
 * Thinking of complex logic and routing? The entrypoint script can also include and use sub-scripts.
 
