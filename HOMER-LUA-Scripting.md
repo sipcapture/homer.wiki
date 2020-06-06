@@ -32,7 +32,7 @@ The entrypoint LuaJIT script will be called for each matching HEP packet on its 
 -- this function will be executed first
 function init()
 
-	local protoType = HEP.api.getHEPProtoType()
+	local protoType = HEP.getHEPProtoType()
 
 	-- Check if we have SIP payload
 	if protoType ~= 1 then
@@ -40,14 +40,14 @@ function init()
 	end
 
 	-- get All SIP parsed variables FromUser, ToUser, CallID
-	local variables = HEP.api.getParsedVariables()
+	local variables = HEP.getParsedVariables()
 	-- original SIP message Payload
-	local raw = HEP.api.getRawMessage()
+	local raw = HEP.getRawMessage()
 
-	--[[ "applyHeader":        dec.applyHeader,
-		"logData":            dec.logData,
+	--[[
+		"applyHeader":        dec.applyHeader,
 		"setCustomHeaders":   dec.setCustomHeaders,
-		"getParsedVariables": dec.getParsedVariables,
+		"getSIPObject":       dec.getSIPObject,
 		"getHEPProtoType":    dec.getHEPProtoType,
 		"getHEPSrcIP":        dec.getHEPSrcIP,
 		"getHEPSrcPort":      dec.getHEPSrcPort,
@@ -57,11 +57,12 @@ function init()
 		"getHEPTimeUseconds": dec.getHEPTimeUseconds,
 		"getHEPObject":       dec.getHEPObject,
 		"getRawMessage":      dec.getRawMessage,
+		"logData":            dec.logData,
 		"print":              fmt.Println,
 	--]]
 
-	-- HEP.api.logData("ERROR", "check:", raw)
-	-- HEP.api.logData("DEBUG", "data", variables)
+	-- HEP.logData("ERROR", "check:", raw)
+	-- HEP.logData("DEBUG", "data", variables)
 
 	-- Create lua table 
 	local headers = {}
@@ -78,12 +79,12 @@ function init()
 	end
 
         -- attach to HEP message
-	HEP.api.setCustomHeaders(headers)
+	HEP.setCustomHeaders(headers)
 	
 	-- Modify or Anonymize any header and value from Standard Headers List (below)
 	-- Or encrypt or replace the full SIP messsage (RAW) with an entirely different content.
-        -- HEP.api.applyHeader("FromUser", "Anonymized")
-	-- HEP.api.applyHeader("RAW", "SIP 2/0")
+        -- HEP.applyHeader("FromUser", "Anonymized")
+	-- HEP.applyHeader("RAW", "SIP 2/0")
 
 	return 
 
