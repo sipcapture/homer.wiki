@@ -23,7 +23,7 @@ A few simple steps are required to enable and configure your first HEP Lua scrip
 Enable scripting and configure your entrypoint LuaJIT script, by default inside the `lua` directory. 
 ```toml
 ScriptEnable   = true
-ScriptFile     = "lua/heplify.lua"
+ScriptFolder   = "lua/"
 ```
 ### ScriptFile
 The entrypoint LuaJIT script will be called for each matching HEP packet on its way to the core. The following default example provides a few usage examples for *HEP Type 1* (SIP) to extract a custom header using Regex, Add custom tags and Replace existing message fields, all commented -- inline.
