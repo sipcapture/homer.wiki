@@ -178,6 +178,10 @@ If you find this powerful feature interesting and use it in your setup, please r
 
 ----
 
+### Hot reload lua script
+You can reload your lua script without interruption with following command:
+  killall -HUP heplify-server
+
 ### Standard Function List
 The following functions can be used. <br>
 ```
