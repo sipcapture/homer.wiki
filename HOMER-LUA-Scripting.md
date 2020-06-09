@@ -178,27 +178,46 @@ If you find this powerful feature interesting and use it in your setup, please r
 
 ----
 
+### Standard Function List
+The following functions can be used. <br>
+```
+	scriptEngine.GetHEPStruct()
+	scriptEngine.GetSIPStruct()
+	scriptEngine.GetHEPProtoType()
+	scriptEngine.GetHEPSrcIP()
+	scriptEngine.GetHEPSrcPort()
+	scriptEngine.GetHEPDstIP()
+	scriptEngine.GetHEPDstPort()
+	scriptEngine.GetHEPTimeSeconds()
+	scriptEngine.GetHEPTimeUseconds()
+	scriptEngine.GetHEPNodeID()
+	scriptEngine.GetRawMessage()
+	scriptEngine.SetRawMessage(value string)
+	scriptEngine.SetCustomSIPHeader(map luatable)
+	scriptEngine.SetHEPField(field string, value string)
+	scriptEngine.SetSIPHeader(header string, value string)
+	scriptEngine.Logp(level string, message string, data interface{})
+	scriptEngine.Print(text string)
+``
 
 ### Standard Header List
 The following headers can be directly manipulated. <br>
 For custom extractions, use Regex against the RAW header.
 ```
-        case header == "Via":
-	case header == "FromUser":
-	case header == "FromHost":
-	case header == "FromTag":
-	case header == "ToUser":
-	case header == "ToHost":
-	case header == "ToTag":
-	case header == "Call-ID":
-	case header == "X-CID":
-	case header == "ContactUser":
-	case header == "ContactHost":
-	case header == "User-Agent":
-	case header == "Server":
-	case header == "AuthorizationUsername":
-	case header == "Proxy-AuthorizationUsername":
-	case header == "PAIUser":
-	case header == "PAIHost":
-	case header == "RAW":
+	"ViaOne"
+	"FromUser"
+	"FromHost"
+	"FromTag"
+	"ToUser"
+	"ToHost"
+	"ToTag"
+	"CallID"
+	"XCallID"
+	"ContactUser"
+	"ContactHost"
+	"Authorization.Username"
+	"UserAgent"
+	"Server"
+	"PaiUser"
+	"PaiHost"
 ``
