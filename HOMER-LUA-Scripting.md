@@ -30,61 +30,123 @@ The entrypoint LuaJIT script will be called for each matching HEP packet on its 
 
 ```lua
 -- this function will be executed first
-function init()
+function checkRAW()
+	--[[ Following functions can be used:
+		scriptEngine.GetHEPStruct()
+		scriptEngine.GetSIPStruct()
+		scriptEngine.GetHEPProtoType()
+		scriptEngine.GetHEPSrcIP()
+		scriptEngine.GetHEPSrcPort()
+		scriptEngine.GetHEPDstIP()
+		scriptEngine.GetHEPDstPort()
+		scriptEngine.GetHEPTimeSeconds()
+		scriptEngine.GetHEPTimeUseconds()
+		scriptEngine.GetHEPNodeID()
+		scriptEngine.GetRawMessage()
+		scriptEngine.SetRawMessage(value string)
+		scriptEngine.SetCustomSIPHeader(map luatable)
+		scriptEngine.SetHEPField(field string, value string)
+		scriptEngine.SetSIPHeader(header string, value string)
+		scriptEngine.Logp(level string, message string, data interface{})
+		scriptEngine.Print(text string)
+	--]]
+	
+	local protoType = scriptEngine.GetHEPProtoType()
 
-	local protoType = HEP.getHEPProtoType()
-
-	-- Check if we have SIP payload
+	-- Check if we have SIP type 
 	if protoType ~= 1 then
 		return
 	end
 
-	-- get All SIP parsed variables FromUser, ToUser, CallID
-	local variables = HEP.getParsedVariables()
 	-- original SIP message Payload
-	local raw = HEP.getRawMessage()
-
-	--[[
-		"applyHeader":        dec.applyHeader,
-		"setCustomHeaders":   dec.setCustomHeaders,
-		"getSIPObject":       dec.getSIPObject,
-		"getHEPProtoType":    dec.getHEPProtoType,
-		"getHEPSrcIP":        dec.getHEPSrcIP,
-		"getHEPSrcPort":      dec.getHEPSrcPort,
-		"getHEPDstIP":        dec.getHEPDstIP,
-		"getHEPDstPort":      dec.getHEPDstPort,
-		"getHEPTimeSeconds":  dec.getHEPTimeSeconds,
-		"getHEPTimeUseconds": dec.getHEPTimeUseconds,
-		"getHEPObject":       dec.getHEPObject,
-		"getRawMessage":      dec.getRawMessage,
-		"logData":            dec.logData,
-		"print":              fmt.Println,
-	--]]
-
-	-- HEP.logData("ERROR", "check:", raw)
-	-- HEP.logData("DEBUG", "data", variables)
+	local raw = scriptEngine.GetRawMessage()
+	-- scriptEngine.Logp("DEBUG", "raw", raw)
 
 	-- Create lua table 
 	local headers = {}
+	headers["X-test"] = "Super TEST Header"
 
-        -- Attach a custom tag/header
-	headers["X-test"] = "Inject a Tag/Header"
-
-
-	-- Extract CSEQ using regex and store to headers array
+	-- local _, _, name, value = string.find(raw, "(Call-ID:)%s*:%s*(.+)")
 	local name, value = raw:match("(CSeq):%s+(.-)\n")
 
 	if name == "CSeq" then
 		headers[name] = value
 	end
 
-        -- attach to HEP message
-	HEP.setCustomHeaders(headers)
-	
-	-- Modify or Anonymize any header and value from Standard Headers List (below)
-	-- Or encrypt or replace the full SIP messsage (RAW) with an entirely different content.
-        -- HEP.applyHeader("FromUser", "Anonymized")
-	-- HEP.applyHeader("RAW", "SIP 2/0")
+	scriptEngine.SetCustomSIPHeader(headers)
+
+	return 
+
+end
+
+-- this function will be executed second
+function checkSIP()
+	--[[ Following SIP header can be used:
+		"ViaOne"
+		"FromUser"
+		"FromHost"
+		"FromTag"
+		"ToUser"
+		"ToHost"
+		"ToTag"
+		"CallID"
+		"XCallID"
+		"ContactUser"
+		"ContactHost"
+		"Authorization.Username"
+		"UserAgent"
+		"Server"
+		"PaiUser"
+		"PaiHost"
+	--]]
+
+	-- get the parsed SIP struct
+	local sip = scriptEngine.GetSIPStruct()
+
+	-- a struct can be nil so better check it
+	if (sip == nil or sip == '') then
+		return
+	end
+
+	if sip.FromHost == "127.0.0.1" then
+		-- scriptEngine.Logp("ERROR", "found User-Agent:", sip.UserAgent)
+	end
+
+	scriptEngine.SetSIPHeader("FromHost", "1.1.1.1")
+
+	-- Full SIP messsage can be changed
+	-- scriptEngine.SetRawMessage("SIP 2/0")
+
+	return 
+
+end
+
+-- this function will be executed third
+function changeNodeIDtoNameFast()
+
+	-- get only nodeID
+	local nodeID = scriptEngine.GetHEPNodeID()
+	if nodeID == 0 then
+		scriptEngine.SetHEPField("NodeName","TestNode")
+	end
+
+	return 
+
+end
+
+-- this function will be executed fourth
+function changeNodeIDtoNameSlow()
+	-- get the parsed HEP struct
+	local hep = scriptEngine.GetHEPStruct()
+
+	-- a struct can be nil so better check it
+	if (hep == nil or hep == '') then
+		return
+	end
+
+	if hep.NodeID == 0 then
+		hep.NodeName="TestNode"
+	end
 
 	return 
 
