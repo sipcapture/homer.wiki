@@ -31,25 +31,6 @@ The entrypoint LuaJIT script will be called for each matching HEP packet on its 
 ```lua
 -- this function will be executed first
 function checkRAW()
-	--[[ Following functions can be used:
-		scriptEngine.GetHEPStruct()
-		scriptEngine.GetSIPStruct()
-		scriptEngine.GetHEPProtoType()
-		scriptEngine.GetHEPSrcIP()
-		scriptEngine.GetHEPSrcPort()
-		scriptEngine.GetHEPDstIP()
-		scriptEngine.GetHEPDstPort()
-		scriptEngine.GetHEPTimeSeconds()
-		scriptEngine.GetHEPTimeUseconds()
-		scriptEngine.GetHEPNodeID()
-		scriptEngine.GetRawMessage()
-		scriptEngine.SetRawMessage(value string)
-		scriptEngine.SetCustomSIPHeader(map luatable)
-		scriptEngine.SetHEPField(field string, value string)
-		scriptEngine.SetSIPHeader(header string, value string)
-		scriptEngine.Logp(level string, message string, data interface{})
-		scriptEngine.Print(text string)
-	--]]
 	
 	local protoType = scriptEngine.GetHEPProtoType()
 
@@ -81,24 +62,6 @@ end
 
 -- this function will be executed second
 function checkSIP()
-	--[[ Following SIP header can be used:
-		"ViaOne"
-		"FromUser"
-		"FromHost"
-		"FromTag"
-		"ToUser"
-		"ToHost"
-		"ToTag"
-		"CallID"
-		"XCallID"
-		"ContactUser"
-		"ContactHost"
-		"Authorization.Username"
-		"UserAgent"
-		"Server"
-		"PaiUser"
-		"PaiHost"
-	--]]
 
 	-- get the parsed SIP struct
 	local sip = scriptEngine.GetSIPStruct()
@@ -220,6 +183,7 @@ scriptEngine.SetRawMessage(value string)
 scriptEngine.SetCustomSIPHeader(map luatable)
 scriptEngine.SetHEPField(field string, value string)
 scriptEngine.SetSIPHeader(header string, value string)
+scriptEngine.Hash(text string, hashfunc string)
 scriptEngine.Logp(level string, message string, data interface{})
 scriptEngine.Print(text string)
 ```
