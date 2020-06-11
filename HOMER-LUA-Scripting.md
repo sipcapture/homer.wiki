@@ -153,6 +153,24 @@ function changeNodeIDtoNameSlow()
 end
 ```
 
+### ScriptBase64
+For Docker it can be handy to pass only a flag or enviroment variable. To do that you can base64 encode your lua function and set it as ScriptBase64 config option. Let's set ScriptBase64 to following lua function.
+
+```lua
+function md5SumToCID()
+	
+	local sum = scriptEngine.Hash("673187ceafc579fab78cc84cb1077a3f@0.0.0.0", "md5")
+	scriptEngine.SetHEPField("CID", sum)
+
+	return 
+
+end
+```
+
+```toml
+ScriptBase64   = "ZnVuY3Rpb24gbWQ1U3VtVG9DSUQoKQoJCglsb2NhbCBzdW0gPSBzY3JpcHRFbmdpbmUuSGFzaCgiNjczMTg3Y2VhZmM1NzlmYWI3OGNjODRjYjEwNzdhM2ZAMC4wLjAuMCIsICJtZDUiKQoJc2NyaXB0RW5naW5lLlNldEhFUEZpZWxkKCJDSUQiLCBzdW0pCgoJcmV0dXJuIAoKZW5k"
+```
+
 ### Add Fields to Mapping
 In order to display and search any added field, implement in Mapping for the desired transaction type:
 ```
