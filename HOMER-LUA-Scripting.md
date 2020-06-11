@@ -117,7 +117,7 @@ end
 ```
 
 ### ScriptBase64
-For Docker it can be handy to pass only a flag or enviroment variable. To do that you can base64 encode your lua function and set it as ScriptBase64 config option. Let's set ScriptBase64 to following lua function.
+For Docker it can be handy to pass only a flag or enviroment variable. To do that you can base64 encode your lua function and set it as ScriptBase64 config option. Paste following lua function here https://www.base64encode.net/ and set the base64 encoded string as ScriptBase64.
 
 ```lua
 function md5SumToCID()
@@ -131,7 +131,7 @@ end
 ```
 
 ```toml
-ScriptBase64   = "ZnVuY3Rpb24gbWQ1U3VtVG9DSUQoKQoJCglsb2NhbCBzdW0gPSBzY3JpcHRFbmdpbmUuSGFzaCgiNjczMTg3Y2VhZmM1NzlmYWI3OGNjODRjYjEwNzdhM2ZAMC4wLjAuMCIsICJtZDUiKQoJc2NyaXB0RW5naW5lLlNldEhFUEZpZWxkKCJDSUQiLCBzdW0pCgoJcmV0dXJuIAoKZW5k"
+ScriptBase64   = "ZnVuY3Rpb24gbWQ1U3VtVG9DSUQoKQ0KCQ0KCWxvY2FsIHN1bSA9IHNjcmlwdEVuZ2luZS5IYXNoKCI2NzMxODdjZWFmYzU3OWZhYjc4Y2M4NGNiMTA3N2EzZkAwLjAuMC4wIiwgIm1kNSIpDQoJc2NyaXB0RW5naW5lLlNldEhFUEZpZWxkKCJDSUQiLCBzdW0pDQoNCglyZXR1cm4gDQoNCmVuZA=="
 ```
 
 ### Add Fields to Mapping
