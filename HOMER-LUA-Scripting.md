@@ -32,7 +32,7 @@ The entrypoint LuaJIT script will be called for each matching HEP packet on its 
 -- this function will be executed first
 function checkRAW()
 	
-	local protoType = scriptEngine.GetHEPProtoType()
+	local protoType = GetHEPProtoType()
 
 	-- Check if we have SIP type 
 	if protoType ~= 1 then
@@ -40,8 +40,8 @@ function checkRAW()
 	end
 
 	-- original SIP message Payload
-	local raw = scriptEngine.GetRawMessage()
-	-- scriptEngine.Logp("DEBUG", "raw", raw)
+	local raw = GetRawMessage()
+	-- Logp("DEBUG", "raw", raw)
 
 	-- Create lua table 
 	local headers = {}
@@ -54,7 +54,7 @@ function checkRAW()
 		headers[name] = value
 	end
 
-	scriptEngine.SetCustomSIPHeader(headers)
+	SetCustomSIPHeader(headers)
 
 	return 
 
@@ -64,7 +64,7 @@ end
 function checkSIP()
 
 	-- get the parsed SIP struct
-	local sip = scriptEngine.GetSIPStruct()
+	local sip = GetSIPStruct()
 
 	-- a struct can be nil so better check it
 	if (sip == nil or sip == '') then
@@ -72,13 +72,13 @@ function checkSIP()
 	end
 
 	if sip.FromHost == "127.0.0.1" then
-		-- scriptEngine.Logp("ERROR", "found User-Agent:", sip.UserAgent)
+		-- Logp("ERROR", "found User-Agent:", sip.UserAgent)
 	end
 
-	scriptEngine.SetSIPHeader("FromHost", "1.1.1.1")
+	SetSIPHeader("FromHost", "1.1.1.1")
 
 	-- Full SIP messsage can be changed
-	-- scriptEngine.SetRawMessage("SIP 2/0")
+	-- SetRawMessage("SIP 2/0")
 
 	return 
 
@@ -88,9 +88,9 @@ end
 function changeNodeIDtoNameFast()
 
 	-- get only nodeID
-	local nodeID = scriptEngine.GetHEPNodeID()
+	local nodeID = GetHEPNodeID()
 	if nodeID == 0 then
-		scriptEngine.SetHEPField("NodeName","TestNode")
+		SetHEPField("NodeName","TestNode")
 	end
 
 	return 
@@ -100,7 +100,7 @@ end
 -- this function will be executed fourth
 function changeNodeIDtoNameSlow()
 	-- get the parsed HEP struct
-	local hep = scriptEngine.GetHEPStruct()
+	local hep = GetHEPStruct()
 
 	-- a struct can be nil so better check it
 	if (hep == nil or hep == '') then
@@ -122,8 +122,8 @@ For Docker it can be handy to pass only a flag or enviroment variable. To do tha
 ```lua
 function md5SumToCID()
 	
-	local sum = scriptEngine.Hash("673187ceafc579fab78cc84cb1077a3f@0.0.0.0", "md5")
-	scriptEngine.SetHEPField("CID", sum)
+	local sum = Hash("673187ceafc579fab78cc84cb1077a3f@0.0.0.0", "md5")
+	SetHEPField("CID", sum)
 
 	return 
 
@@ -131,7 +131,7 @@ end
 ```
 
 ```toml
-ScriptBase64   = "ZnVuY3Rpb24gbWQ1U3VtVG9DSUQoKQ0KCQ0KCWxvY2FsIHN1bSA9IHNjcmlwdEVuZ2luZS5IYXNoKCI2NzMxODdjZWFmYzU3OWZhYjc4Y2M4NGNiMTA3N2EzZkAwLjAuMC4wIiwgIm1kNSIpDQoJc2NyaXB0RW5naW5lLlNldEhFUEZpZWxkKCJDSUQiLCBzdW0pDQoNCglyZXR1cm4gDQoNCmVuZA=="
+ScriptBase64   = "ZnVuY3Rpb24gbWQ1U3VtVG9DSUQoKQ0KCQ0KCWxvY2FsIHN1bSA9IEhhc2goIjY3MzE4N2NlYWZjNTc5ZmFiNzhjYzg0Y2IxMDc3YTNmQDAuMC4wLjAiLCAibWQ1IikNCglTZXRIRVBGaWVsZCgiQ0lEIiwgc3VtKQ0KDQoJcmV0dXJuIA0KDQplbmQ="
 ```
 
 ### Add Fields to Mapping
@@ -168,24 +168,24 @@ killall -HUP heplify-server
 ### Standard Function List
 The following functions can be used. <br>
 ```
-scriptEngine.GetHEPStruct()
-scriptEngine.GetSIPStruct()
-scriptEngine.GetHEPProtoType()
-scriptEngine.GetHEPSrcIP()
-scriptEngine.GetHEPSrcPort()
-scriptEngine.GetHEPDstIP()
-scriptEngine.GetHEPDstPort()
-scriptEngine.GetHEPTimeSeconds()
-scriptEngine.GetHEPTimeUseconds()
-scriptEngine.GetHEPNodeID()
-scriptEngine.GetRawMessage()
-scriptEngine.SetRawMessage(value string)
-scriptEngine.SetCustomSIPHeader(map luatable)
-scriptEngine.SetHEPField(field string, value string)
-scriptEngine.SetSIPHeader(header string, value string)
-scriptEngine.Hash(text string, hashfunc string)
-scriptEngine.Logp(level string, message string, data interface{})
-scriptEngine.Print(text string)
+GetHEPStruct()
+GetSIPStruct()
+GetHEPProtoType()
+GetHEPSrcIP()
+GetHEPSrcPort()
+GetHEPDstIP()
+GetHEPDstPort()
+GetHEPTimeSeconds()
+GetHEPTimeUseconds()
+GetHEPNodeID()
+GetRawMessage()
+SetRawMessage(value string)
+SetCustomSIPHeader(map luatable)
+SetHEPField(field string, value string)
+SetSIPHeader(header string, value string)
+Hash(text string, hashfunc string)
+Logp(level string, message string, data interface{})
+Print(text string)
 ```
 
 ### Standard Header List
