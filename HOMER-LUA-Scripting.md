@@ -116,24 +116,6 @@ function changeNodeIDtoNameSlow()
 end
 ```
 
-### ScriptBase64
-For Docker it can be handy to pass only a flag or enviroment variable. To do that you can base64 encode your lua function and set it as ScriptBase64 config option. Paste following lua function here https://www.base64encode.net/ and set the base64 encoded string as ScriptBase64.
-
-```lua
-function md5SumToCID()
-	
-	local sum = Hash("673187ceafc579fab78cc84cb1077a3f@0.0.0.0", "md5")
-	SetHEPField("CID", sum)
-
-	return 
-
-end
-```
-
-```toml
-ScriptBase64   = "ZnVuY3Rpb24gbWQ1U3VtVG9DSUQoKQ0KCQ0KCWxvY2FsIHN1bSA9IEhhc2goIjY3MzE4N2NlYWZjNTc5ZmFiNzhjYzg0Y2IxMDc3YTNmQDAuMC4wLjAiLCAibWQ1IikNCglTZXRIRVBGaWVsZCgiQ0lEIiwgc3VtKQ0KDQoJcmV0dXJuIA0KDQplbmQ="
-```
-
 ### Add Fields to Mapping
 In order to display and search any added field, implement in Mapping for the desired transaction type:
 ```
@@ -183,7 +165,7 @@ SetRawMessage(value string)
 SetCustomSIPHeader(map luatable)
 SetHEPField(field string, value string)
 SetSIPHeader(header string, value string)
-Hash(text string, hashfunc string)
+HashString(hashfunc string, text string)
 Logp(level string, message string, data interface{})
 Print(text string)
 ```
