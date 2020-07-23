@@ -4,7 +4,7 @@
 
 ## Description
 HEP Socket is another addition to cool features that Homer 7 offers.
-Using hep socket one would be able to send pcap, logs from the JS plugin.
+Using WSS HEP socket one would be able to send pcap, logs from JS plugins running in the browser.
 
 ### Installation
 To enable Hep socket inside heplify-server one needs to enable [param](https://github.com/sipcapture/heplify-server/blob/master/config/config.go#L11) inside `heplify-server.toml`restart heplify-server.
