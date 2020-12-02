@@ -1,6 +1,6 @@
 
 ![](http://kb.asipto.com/images/kamailio.jpg)
-
+<!--
 ## Kamailio as HOMER Capture server
 
 Homer's sipcapture module allows Kamailio to operate as a robust and scalable SIP sampling/capture server 
@@ -178,7 +178,7 @@ route[RELAY] {
 
 ```
 
-
+-->
 
 
 ### KAMAILIO 4.x Trace Node
