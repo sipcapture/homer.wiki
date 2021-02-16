@@ -254,6 +254,9 @@ modparam("siptrace", "trace_on", 1)
 #!endif
 ```
 
+Finally, use 'sip_trace' in your route {} logic where needed:
+
+
 ```
 #!ifdef WITH_HOMER
         setflag(22);
