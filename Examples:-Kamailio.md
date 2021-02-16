@@ -222,3 +222,59 @@ Finally, use SIPTRACE in your ```route {}``` logic where needed:
         setflag(22);
 #!endif
 ```
+
+### KAMAILIO 5.x Trace Node
+
+##### kamailio.cfg
+First, define WITH_HOMER directive at the head of your script:
+```
+#!define WITH_HOMER
+```
+
+Next, move to the loadparam section of the script, and add a condition for siptrace:
+```
+#!ifdef WITH_HOMER
+loadmodule "siptrace.so"
+#!endif
+```
+
+_NOTE: siptrace module MUST be loaded after loading mysql and tm modules!_
+
+Next, configure the basic parameters for the module:
+```
+#!ifdef WITH_HOMER
+# check IP and port of your capture node
+modparam("siptrace", "duplicate_uri", "sip:10.0.0.1:9060")
+# Send from an IP
+modparam("siptrace", "send_sock_addr", "sip:10.2.0.2:5000")
+modparam("siptrace", "hep_mode_on", 1)
+modparam("siptrace", "trace_to_database", 0)
+modparam("siptrace", "trace_flag", 22)
+modparam("siptrace", "trace_on", 1)
+#!endif
+```
+
+```
+#!ifdef WITH_HOMER
+        setflag(22);
+
+        #start duplication mode: m or M for message; t or T for transaction; d or D for dialog
+        sip_trace_mode("t");
+
+        #start duplicate the SIP message now 
+        sip_trace();
+
+        # Or you can use new syntax, if you want to have multipe copy of your data
+        sip_trace("sip:10.0.0.2:9060");
+
+        # send to 10.0.0.3 and assign a callid as correlation param
+        sip_trace("sip:10.0.0.3:9060", "$ci-abc");
+
+        # or by dialog: trace current dialog; needs to be done on initial INVITE and dialog has to be loaded
+        sip_trace("sip:10.0.0.4:9060", "$ci-abc", "d");
+          
+        #Send HEPLog:
+        hlog("$hdr(P-MyID)", "Another one with a custom correlation ID");
+  
+#!endif
+```
