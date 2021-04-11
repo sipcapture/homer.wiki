@@ -18,8 +18,6 @@ npm install -g hepgen.js
 ### Testing
 Let's run `hepgen.js` against oue HOMER deployment!
 
-Our synthetic HEP session will contain randomly generated IPs and numbers.
-
 ```
 hepgen.js -s HOMER_IP -p HOMER_PORT -c $(npm root -g)/hepgen.js/config/b2bcall_rtcp.js
 ```
@@ -29,6 +27,8 @@ Replace `HOMER_IP` _(127.0.0.1)_ and `HOMER_PORT` _(9060)_ to point at your setu
 
 ### Validation
 Login to your HOMER instance, set the time range to the last 10 minutes, and search. Your HEPgen.js call should appear.
+
+Our synthetic HEP session will contain randomly generated IPs and numbers from SIP user `hepgenjs`
 
 ![image](https://user-images.githubusercontent.com/1423657/114322818-7f305780-9b22-11eb-922f-b03d5ee07024.png)
 
