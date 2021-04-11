@@ -18,13 +18,22 @@ npm install -g hepgen.js
 ### Testing
 Let's run `hepgen.js` against oue HOMER deployment!
 
-Replace `HOMER_IP` _(127.0.0.1)_ and `HOMER_PORT` _(9060)_ to point at your setup. You want to simulate an agent!
+Our synthetic HEP session will contain randomly generated IPs and numbers.
 
 ```
 hepgen.js -s HOMER_IP -p HOMER_PORT -c $(npm root -g)/hepgen.js/config/b2bcall_rtcp.js
 ```
 
+Replace `HOMER_IP` _(127.0.0.1)_ and `HOMER_PORT` _(9060)_ to point at your setup. You want to simulate an agent!
+
+
 ### Validation
 Login to your HOMER instance, set the time range to the last 10 minutes, and search. Your HEPgen.js call should appear.
 
-<img src="https://camo.githubusercontent.com/466c49d7ac60971f57eb553a104066a067058bb5c69bc6ebd45c8358a30b35f4/687474703a2f2f692e696d6775722e636f6d2f5a3378596244682e706e67" />
+![image](https://user-images.githubusercontent.com/1423657/114322818-7f305780-9b22-11eb-922f-b03d5ee07024.png)
+
+
+
+
+
+For more information, please refer to the [hepgen.js](https://github.com/sipcapture/hepgen.js) repository.
