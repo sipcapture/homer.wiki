@@ -11,7 +11,7 @@
 ------------
 
 * [[Using Homer 7|Using-Homer-7]]
-   * [[HEPgen Validation|HEPGEN-Test]]
+   * [[HEP Validation|HEPGEN-Test]]
    * [[LuaJIT Scripting|HOMER-LUA-Scripting]]
    * [[Troubleshooting|Troubleshooting-Homer-7.7]]
 
