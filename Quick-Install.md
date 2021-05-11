@@ -126,7 +126,7 @@ docker-compose up -d
 ```
 #### Access & Usage
   * Homer:9080 _(admin/sipcapture)_
-  * Grafana:3000 _(admin/admin)_
+  * Grafana:9030 _(admin/admin)_
   * Prometheus:9090 _(admin/admin)_
   * Loki:3100 _(admin/admin)_
   * Alertmanager:9093 _(admin/admin)_
