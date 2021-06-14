@@ -1,6 +1,9 @@
 ![](https://static.opentok.com/img/webrtc_logo.gif)
 ![](http://kb.asipto.com/images/kamailio.jpg)
 
+# OBSOLETED
+Do not use this with HOMER 7
+
 ## Troubleshooting webRTC/WS/WSS in Kamailio
 
 #### Kamailio SIP Signaling + WSS Logs w/ Correlation
