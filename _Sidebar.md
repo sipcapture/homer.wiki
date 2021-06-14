@@ -75,7 +75,6 @@ Extra Examples:
   * [[Custom JSON Stats|Example:-CustomStats]]
   * [[RTCP-XR Stats|Example:-RTCPXR]]
   * [[GEO IP Maps|Example:-GeoIP]]
-  * [[Kamailio-webRTC|Examples:-Kamailio-webrtc]]
   * [[Janus/Meetecho-WebRTC|https://github.com/sipcapture/hepipe.js]]
   * [[Cloudshark Export|Examples:-Cloudshark]]
   * [[Encrypted HEP Tunneling|hepstunnel]]
