@@ -87,7 +87,7 @@ systemctl start homer-app
 ```
 
 #### Done!
-You should now be able to access your HOMER instance via HTTP on port `9080` and send HEPv3 traffic to port `9060/UDP` or `9061/TCP` _(note ports can be modified by the docker-compose configuration)_
+You should now be able to access your HOMER instance via HTTP on port `9080` and send HEPv3 traffic to port `9060/UDP` or `9061/TCP` _(note ports can be modified by the configuration)_
 
 ![image](https://user-images.githubusercontent.com/1423657/73536888-5513dd80-4427-11ea-82aa-b2ce53192a63.png)
 
@@ -132,7 +132,7 @@ docker-compose up -d
   * Alertmanager:9093 _(admin/admin)_
 
 #### Done!
-You should now be able to access your HOMER instance on port `9080` and send HEPv3 traffic to port `9060`
+You should now be able to access your HOMER instance via HTTP on port `9080` and send HEPv3 traffic to port `9060/UDP` or `9061/TCP` _(note ports can be modified by the docker-compose configuration)_
 
 ![image](https://user-images.githubusercontent.com/1423657/73536888-5513dd80-4427-11ea-82aa-b2ce53192a63.png)
 
