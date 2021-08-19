@@ -54,6 +54,8 @@ To correlate B2BUA legs set the following before bridging the second leg:
       <action application="set" data="sip_h_X-cid=${sip_call_id}"/>
 ```
 
+Next, configure `heplify-server` to extract correlation from the newly created `X-cid` header _(TODO: link)_
+
 ### ESL Integration (beta)
 
 [hepipe.js](https://github.com/sipcapture/hepipe.js/blob/master/esl) provides **experimental** support for FreeSWITCH ESL integration for call quality reports feeding to HOMER 5, effectively providing external HEP3/EEP features with correlation support.
