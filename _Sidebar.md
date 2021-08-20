@@ -14,6 +14,7 @@
    * [[HEP Validation|HEPGEN-Test]]
    * [[LuaJIT Scripting|HOMER-LUA-Scripting]]
    * [[Troubleshooting|Troubleshooting-Homer-7.7]]
+   * [[Custom-Header-Searching-and-Correlation|Custom Headers & Correlation]]
 
 <!--
 * [[Using Homer 5|Using-Homer-5]]
