@@ -2,13 +2,18 @@ This article describes the process and steps required to extract custom SIP `X-h
 
 # 1. Add Custom Header in heplify-server 
 
+`X-Headers` are extracted at the capture layer by `heplify-server` which in turn encodes the additional parameters in HEP header fields.
+
+- *Correlation Only* Headers which do not require search should be _"normalized"_ to `correlation_id` headers using `AlegIDs`
+- *Search + Correlation* Headers which require full indexing should be extracted using `CustomHeader` 
+
 Edit `/etc/heplify-server.toml`
 
 add custom header information 
 ```
-AlegIDs               = ["XCallID"] # For Correlation
+AlegIDs               = ["XCallID"] # Custom Header(s) will be used as Correlation ID (first match)
 ForceALegID           = true
-CustomHeader          = ["X-CID","XCallID"] # Custom Header
+CustomHeader          = ["X-CID","XCallID"] # Custom Headers will be Indexed for Header search
 ```
 if you are running a docker container, add custom headers by setting an environment variable
 ```
