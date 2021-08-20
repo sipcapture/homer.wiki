@@ -70,3 +70,8 @@ Move X-CID and XCallID to active list.
 
 ![](https://i.imgur.com/YcbD3on.jpg)
 
+# 4. Search with Custom Header
+
+now you will be able to search with custom Header field.
+
+![](https://i.imgur.com/6Vy6jYX.jpg) 
