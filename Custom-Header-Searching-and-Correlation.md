@@ -21,7 +21,12 @@ systemctl restart heplify-server.service
 
 # 2. Add Mappings in homer-app
 
-Go to `settings` in homer UI and click on `mappings`, Edit **profile** 'call' with **HEP ID** '1'. Add the following at end of `Field Mapping`
+Go to `settings` in homer UI and click on `mappings`, Edit **profile** 'call' with **HEP ID** '1'. 
+
+![](https://i.imgur.com/w8DvAXQ.jpg)
+
+Add the following at end of `Field Mapping`
+
 ```
 .
 .
@@ -51,8 +56,17 @@ Go to `settings` in homer UI and click on `mappings`, Edit **profile** 'call' wi
     }
 ]
 ```
+Like this
+
+![](https://i.imgur.com/9Xvtcts.jpg)
 
 # 3. Call SIP Search Widget Settings
 
-Go to `Home` screen of homer. Eidt settings of `Call SIP Search` widget. Move X-CID and XCallID to active list. 
+Go to `Home` screen of homer. Eidt settings of `Call SIP Search` widget. 
+
+![](https://i.imgur.com/y1t6x4I.jpg)
+
+Move X-CID and XCallID to active list. 
+
+![](https://i.imgur.com/YcbD3on.jpg)
 
