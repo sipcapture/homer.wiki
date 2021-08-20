@@ -73,3 +73,5 @@ Move X-CID and XCallID to active list.
 now you will be able to search with custom Header field.
 
 ![](https://i.imgur.com/6Vy6jYX.jpg) 
+
+Note: Custom Header search will work new calls only. 
