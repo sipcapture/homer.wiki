@@ -40,8 +40,7 @@ Add the following at end of `Field Mapping`
         "form_type": "input",
         "position": 25,
         "skip": false,
-        "hide": true,
-        "sid_type": true
+        "hide": true
     },
     {
         "id": "data_header.XCallID",
@@ -51,8 +50,7 @@ Add the following at end of `Field Mapping`
         "form_type": "input",
         "position": 26,
         "skip": false,
-        "hide": true,
-        "sid_type": true
+        "hide": true
     }
 ]
 ```
