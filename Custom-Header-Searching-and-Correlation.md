@@ -1,4 +1,4 @@
-Sometimes we need custom headers for custom requirements. and we need to correlate calls with customer header. In this wiki we will add customer headers in homer UI. 
+This article describes the process and steps requires to extract custom SIP `X-headers` for search and correlation purposes.
 
 # 1. Add Custom Header in heplify-server 
 
