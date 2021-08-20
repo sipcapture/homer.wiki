@@ -1,4 +1,4 @@
-This article describes the process and steps requires to extract custom SIP `X-headers` for search and correlation purposes.
+This article describes the process and steps required to extract custom SIP `X-headers` for search and correlation purposes.
 
 # 1. Add Custom Header in heplify-server 
 
