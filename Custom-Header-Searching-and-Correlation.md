@@ -33,10 +33,6 @@ Go to `settings` in homer UI and click on `mappings`, Edit **profile** 'call' wi
 Add the following at end of `Field Mapping`
 
 ```
-.
-.
-.
-    },
     {
         "id": "data_header.X-CID",
         "name": "X-CID",
@@ -57,7 +53,6 @@ Add the following at end of `Field Mapping`
         "skip": false,
         "hide": true
     }
-]
 ```
 Like this
 
