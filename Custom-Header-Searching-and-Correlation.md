@@ -20,6 +20,9 @@ restart heplify-server
 ```
 systemctl restart heplify-server.service
 ```
+Now you will be able to see the custom `X-headers` in Packet details. Click on INVITE packet and then go to Details
+
+![](https://i.imgur.com/ajngs6K.jpg)
 
 # 2. Add Mappings in homer-app
 
