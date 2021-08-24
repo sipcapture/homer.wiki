@@ -12,13 +12,10 @@ Edit `/etc/heplify-server.toml`
 add custom header information 
 ```
 AlegIDs               = ["XCallID"] # Custom Header(s) will be used as Correlation ID (first match)
-ForceALegID           = true
+ForceALegID           = true        # Enable search for A Leg Headers. default is false
 CustomHeader          = ["X-CID","XCallID"] # Custom Headers will be Indexed for Header search
 ```
-if you are running a docker container, add custom headers by setting an environment variable
-```
-"HEPLIFYSERVER_CUSTOMHEADER=X-CID,XCallID"
-``` 
+
 restart heplify-server
 ```
 systemctl restart heplify-server.service
@@ -26,11 +23,21 @@ systemctl restart heplify-server.service
 
 # 2. Add Mappings in homer-app
 
-Go to `settings` in homer UI and click on `mappings`, Edit **profile** 'call' with **HEP ID** '1'. 
+Each header in SIP is mapped to a name in the schema to view/search in Homer UI, which is referred to as `Mapping`. For each custom header, we have to add new mapping accordingly.
+  
+Go to `Settings` in homer UI and click on `Mapping`, Edit **profile** 'call' with **HEP ID** '1'. 
 
 ![](https://i.imgur.com/w8DvAXQ.jpg)
 
-Add the following at end of `Field Mapping`
+There will be two kinds of `Mapping` 
+1. **Correlation Mapping:** Defines any cross-protocol correlation mechanism
+2. **Fields Mapping:** Defines schema and mapping for protocol fields
+
+Go to `Fields Mapping`
+
+![](https://i.imgur.com/9Xvtcts.jpg)
+
+Add the following at end of `Fields Mapping`
 
 ```
     {
@@ -54,9 +61,6 @@ Add the following at end of `Field Mapping`
         "hide": true
     }
 ```
-Like this
-
-![](https://i.imgur.com/9Xvtcts.jpg)
 
 # 3. Call SIP Search Widget Settings
 
@@ -70,8 +74,8 @@ Move X-CID and XCallID to active list.
 
 # 4. Search with Custom Header
 
-now you will be able to search with custom Header field.
+now you will be able to search with a custom Header field.
 
 ![](https://i.imgur.com/6Vy6jYX.jpg) 
 
-Note: Custom Header search will work new calls only. 
+Note: Custom Header search will work with new calls only. 
