@@ -22,7 +22,7 @@ _Found an problem with this guide? Please open an [issue](https://github.com/sip
 Homer and its components can easily be installed manually in just minutes.
 
 ### Debian
-Install the `sipcapture `repository for Debian Stretch:
+Install the `sipcapture `repository for Debian/Ubuntu:
 ```
 curl -s https://packagecloud.io/install/repositories/qxip/sipcapture/script.deb.sh | sudo bash
 ```
