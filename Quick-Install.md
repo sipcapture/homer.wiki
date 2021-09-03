@@ -98,7 +98,7 @@ You should now be able to access your HOMER instance via HTTP on port `9080` and
 A script is provided to deploy the baseline elements with minimal interaction on a vanilla server:
 [https://github.com/sipcapture/homer-installer](https://github.com/sipcapture/homer-installer)
 
-Quick install currently supports `debian 9` and `centos 7` based operating systems.
+Quick install currently supports modern `debian` and `centos` based operating systems.
 
 ### Instructions
 Make sure the script is executed as `root` on a `netinstall` vanilla server:
