@@ -102,6 +102,16 @@ Quick install currently supports modern `debian` and `centos` based operating sy
 
 ### Instructions
 Make sure the script is executed as `root` on a `netinstall` vanilla server:
+
+for Debian
+```
+apt-get install libluajit-5.1-common libluajit-5.1-dev lsb-release wget curl git
+```
+For CentOS
+```
+yum install redhat-lsb-core wget curl git
+```
+then Download Homer Installer script
 ```
 wget https://github.com/sipcapture/homer-installer/raw/master/homer_installer.sh
 chmod +x homer_installer.sh
