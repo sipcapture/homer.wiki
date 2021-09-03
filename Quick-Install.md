@@ -177,7 +177,7 @@ Import the [HOMER Preset Dashboards & Widgets](https://grafana.com/grafana/dashb
 
 Made with ❤️ by Humans
 
-*(C) 2008-2020 [QXIP BV](http://qxip.net)*
+*(C) 2008-2021 [QXIP BV](http://qxip.net)*
 
 ----------
 
