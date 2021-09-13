@@ -12,16 +12,17 @@ To enable HEP capturing, open sofia.conf.xml and set capture-server param
 <param name="capture-server" value="udp:192.168.0.1:9060"/>
 ```
 
-Freeswitch 1.7 (master git) has support for HEPv2 and HEPv3. The new syntax is:
+Freeswitch >= 1.7 has support for HEPv2 and HEPv3. The new syntax is:
 
 ```
 <param name="capture-server" value="udp:192.168.0.1:9060;hep=3;capture_id=100"/>
 ```
-open internal.xml and change sip-capture param to "yes"
+open internal.xml and external.xml and change sip-capture param to "yes". Also please do it on each profile in your sip_profiles/internal and sip_profiles/external (/etc/freeswitch/sip_profiles)
+
 ```
 <param name="sip-capture" value="yes"/>
 ```
-*note: the ip address and port must be same as the listen param in your kamailio.cfg*
+*note: the ip address and port must be same as the listen param in your kamailio.cfg or in heplify-server *
 
 ----
 
