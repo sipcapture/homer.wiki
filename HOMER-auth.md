@@ -16,7 +16,7 @@ The following example contains an LDAP integration template for generic services
 "auth_settings": {
     "token_expire": 1200,
     "type": "ldap"
-  },
+},
 "ldap_config": {
     "admingroup": "admin",
     "adminmode": true,
@@ -51,11 +51,11 @@ Authentication can be delegated to an external API using the HTTP AUTH type and 
 "auth_settings": {
     "token_expire": 1200,
     "type": "http_auth"
-  },
+},
 "http_auth": {
     "skipverify": true,
     "url": "http://localhost:1323"
-  },
+},
 ```
 
 
@@ -74,5 +74,5 @@ The following example contains an OAuth2 integration with a generic service. Thi
     "profile_uri": "https://www.googleapis.com/oauth2/v1/userinfo",
     "provider_name": "google",
     "provider_image": ""
-  }
+}
 ```
