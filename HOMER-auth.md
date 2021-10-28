@@ -45,8 +45,8 @@ The following example contains an LDAP integration template for generic services
   },
 ```
 
-### HTTP AUTH
-Authentication can be delegated to an external API using the HTTP AUTH type and JSON User objects
+### HTTP/S AUTH
+Authentication can be delegated to an external API using the HTTP/S AUTH type and JSON User objects
 ```
 "auth_settings": {
     "token_expire": 1200,
@@ -56,6 +56,26 @@ Authentication can be delegated to an external API using the HTTP AUTH type and 
     "skipverify": true,
     "url": "http://localhost:1323"
 },
+```
+
+##### Request
+```
+{
+   "username": "httpuser",
+   "password": sha1(password),
+}
+```
+##### Response
+```
+   "id": 122345
+   "username": "httpuser",
+   "partid": 10,
+   "email": "homer@rocks",
+   "firstname": "Homer",
+   "lastname": "SIP",
+   "department": "Beer",
+   "usergroup": "family",
+   "guid": UUID
 ```
 
 
