@@ -2,7 +2,7 @@
 
 ## Local _(default)_
 By default, HOMER uses its internal database for users and permissions:
-```
+```javascript
  "auth_settings": {
     "_comment": "The type param can be internal, ldap, http_auth",
     "token_expire": 1200,
@@ -12,7 +12,7 @@ By default, HOMER uses its internal database for users and permissions:
 
 ## LDAP
 The following example contains an LDAP integration template for generic services:
-```
+```javascript
 "auth_settings": {
     "token_expire": 1200,
     "type": "ldap"
@@ -47,7 +47,7 @@ The following example contains an LDAP integration template for generic services
 
 ## OAuth2
 The following example contains an OAuth2 integration with a generic service. This works in parallel to other methods.
-```
+```javascript
 "oauth2": {
     "enable": true,
     "client_id": "XXXXXXXXXXXX-xxxxxxxxxxxxxxxxxxxxxxxxxxxxx.apps.googleusercontent.com",
