@@ -1,11 +1,52 @@
 # HOMER Authentication
 
-## Local
+## Local _(default)_
+By default, HOMER uses its internal database for users and permissions:
+```
+ "auth_settings": {
+    "_comment": "The type param can be internal, ldap, http_auth",
+    "token_expire": 1200,
+    "type": "internal"
+  }
+```
 
 ## LDAP
+The following example contains an LDAP integration template for generic services:
+```
+"auth_settings": {
+    "token_expire": 1200,
+    "type": "ldap"
+  }
+"ldap_config": {
+    "admingroup": "admin",
+    "adminmode": true,
+    "anonymous": false,
+    "attributes": [
+      "dn",
+      "givenName",
+      "sn",
+      "mail",
+      "uid"
+    ],
+    "base": "dc=example,dc=com",
+    "binddn": "uid=readonlysuer,ou=People,dc=example,dc=com",
+    "bindpassword": "readonlypassword",
+    "groupattribute": "cn",
+    "groupfilter": "(memberUid=%s)",
+    "host": "ldap.example.com",
+    "port": 389,
+    "skiptls": true,
+    "skipverify": true,
+    "userdn": "uid=%s,ou=People,dc=example,dc=com",
+    "userfilter": "(uid=%s)",
+    "usergroup": "HOMER_user",
+    "usermode": true,
+    "usessl": false
+  },
+```
 
 ## OAuth2
-The following example outlines an OAuth2 integration with a generic service:
+The following example contains an OAuth2 integration with a generic service. This works in parallel to other methods.
 ```
 "oauth2": {
     "enable": true,
