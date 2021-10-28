@@ -16,6 +16,7 @@ The following example outlines an OAuth2 integration with a generic service:
     "token_uri": "https://oauth2.googleapis.com/token",
     "auth_provider_x509_cert_url":  "https://www.googleapis.com/oauth2/v1/certs",
     "redirect_uri": "http://YOUR_HOMER_URL/api/v3/oauth2/auth",
+    "profile_uri": "https://www.googleapis.com/oauth2/v1/userinfo",
     "provider_name": "google",
     "provider_image": ""
   }
