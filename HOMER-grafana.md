@@ -5,6 +5,7 @@ When using Grafana on a different domain, HOMER offers an integrated proxy to br
     "help": "Settings for Grafana",
     "host": "http://127.0.0.1:3000",
     "path": "/grafana",
+    "proxy_control": false,
     "token": ""
 }
 ```
