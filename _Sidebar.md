@@ -12,6 +12,7 @@
 
 * [[Using Homer 7|Using-Homer-7]]
    * [[Local/OAuth2 Options|HOMER-auth]]
+   * [[Grafana Options|HOMER-grafana]]
    * [[HEP Validation|HEPGEN-Test]]
    * [[LuaJIT Scripting|HOMER-LUA-Scripting]]
    * [[Troubleshooting|Troubleshooting-Homer-7.7]]
