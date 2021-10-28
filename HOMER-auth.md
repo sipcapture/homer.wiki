@@ -10,13 +10,13 @@ By default, HOMER uses its internal database for users and permissions:
   }
 ```
 
-## LDAP
+### LDAP
 The following example contains an LDAP integration template for generic services:
 ```javascript
 "auth_settings": {
     "token_expire": 1200,
     "type": "ldap"
-  }
+  },
 "ldap_config": {
     "admingroup": "admin",
     "adminmode": true,
@@ -44,6 +44,20 @@ The following example contains an LDAP integration template for generic services
     "usessl": false
   },
 ```
+
+### HTTP AUTH
+Authentication can be delegated to an external API using the HTTP AUTH type and JSON User objects
+```
+"auth_settings": {
+    "token_expire": 1200,
+    "type": "http_auth"
+  },
+"http_auth": {
+    "skipverify": true,
+    "url": "http://localhost:1323"
+  },
+```
+
 
 ## OAuth2
 The following example contains an OAuth2 integration with a generic service. This works in parallel to other methods.
