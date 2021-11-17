@@ -167,7 +167,7 @@ HOMER can collect, index and correlate non-packet events such as Logs, RTC stats
 ## 📈 Grafana Integration
 Deploying HOMER alongside Grafana? 
 
-Import the [HOMER Preset Dashboards & Widgets](https://grafana.com/grafana/dashboards?direction=asc&orderBy=name&search=homers) to get started with standard KPIs in seconds.
+Import the [HOMER Preset Dashboards & Widgets](https://grafana.com/grafana/dashboards?direction=asc&orderBy=name&search=homer) to get started with standard KPIs in seconds.
 
 <img src="https://user-images.githubusercontent.com/20154956/39880524-57838c04-547e-11e8-8dec-262184192742.png">
 
