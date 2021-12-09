@@ -2,6 +2,7 @@
 
 The HOMER 7 API is documented using swagger and available directly within the ADMIN UI
 
+-------------
 
 # HOMER 5 API (OUTDATED!)
 
