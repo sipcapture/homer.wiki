@@ -82,3 +82,56 @@ now you will be able to search with a custom Header field.
 ![](https://i.imgur.com/6Vy6jYX.jpg) 
 
 Note: Custom Header search will work with new calls only. 
+
+----------
+
+# Full Example for 2-way correlation
+
+#### Mapping
+```
+[
+    {
+       "source_field": "data_header.callid",
+        "lookup_id": 1,
+        "lookup_profile": "call",
+        "append_sid": true,
+        "lookup_field": "data_header->>'X-CID'",
+        "lookup_range": [
+            -300,
+            200
+        ]
+    },
+    {
+        "source_field": "data_header.X-CID",
+        "lookup_id": 1,
+        "lookup_profile": "call",
+        "append_sid": true,
+        "lookup_field": "data_header->>'X-CID'",
+        "lookup_range": [
+            -300,
+            200
+        ]
+    },
+    {
+        "source_field": "data_header.X-CID",
+        "lookup_id": 1,
+        "lookup_profile": "call",
+        "append_sid": true,
+        "lookup_field": "data_header->>'callid'",
+        "lookup_range": [
+            -300,
+            200
+        ]
+    },
+    {
+        "source_field": "data_header.callid",
+        "lookup_id": 1,
+        "lookup_profile": "call",
+        "lookup_field": "sid",
+        "lookup_range": [
+            -300,
+            200
+        ]
+    }
+]
+```
