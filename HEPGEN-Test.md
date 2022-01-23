@@ -7,7 +7,7 @@ Not sure if your HOMER setup is operational? No problem!
 [hepgen.js](https://github.com/sipcapture/hepgen.js) simulates a HEP capture agent and allows you to quick validate your system. Think of it as a SIPP for HEP packets you can use to simulate various scenarios and features.
 
 ### Requirements
-* [NodeJS 14.x](https://nodejs.org/en/download/package-manager)
+* [NodeJS 14.x](https://nodejs.org/en/download/package-manager) or higher
 
 ### Installation
 Install `hepgen.js` globally using npm
