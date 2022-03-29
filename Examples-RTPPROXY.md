@@ -1,0 +1,15 @@
+# RTPPROXY + HEP
+
+[RTPProxy](https://www.rtpproxy.org/) can natively send HEP RTCP Reports _(HEP type 5)_ for relayed streams
+
+### Module Configuration Parameters:
+
+```
+acct_rtcp_hep {
+       load = ../modules/acct_rtcp_hep/.libs/rtpp_acct_rtcp_hep_debug.so
+       capt_host  = HEP_SERVER_IP
+       capt_port  = 9060
+       capt_ptype = udp
+       capt_id = 101
+}
+```
