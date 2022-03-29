@@ -14,4 +14,7 @@ acct_rtcp_hep {
 }
 ```
 
+Include the configuration using the config parameter:
+`RTPPROXY_ARGS="--config path/to/acct_rtcp_hep.conf"`
+
 Further examples can be found in the [RTPProxy test coverage](https://github.com/sippy/rtpproxy/blob/master/tests/acct_rtcp_hep/basic.conf)
