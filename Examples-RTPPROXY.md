@@ -13,3 +13,5 @@ acct_rtcp_hep {
        capt_id = 101
 }
 ```
+
+Further examples can be found in the [RTPProxy test coverage](https://github.com/sippy/rtpproxy/blob/master/tests/acct_rtcp_hep/basic.conf)
