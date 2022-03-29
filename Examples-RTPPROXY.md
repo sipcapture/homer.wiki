@@ -3,7 +3,7 @@
 [RTPProxy](https://www.rtpproxy.org/) can natively send HEP RTCP Reports _(HEP type 5)_ for relayed streams
 
 ### Module Configuration Parameters:
-
+Create (or extend) an optional configuration file containing the required settings:
 ```
 acct_rtcp_hep {
        load = ../modules/acct_rtcp_hep/.libs/rtpp_acct_rtcp_hep_debug.so
@@ -14,7 +14,7 @@ acct_rtcp_hep {
 }
 ```
 
-Include the configuration using the config parameter:
+Include the saved configuration in your RTPProxy cmd using the config parameter:
 `RTPPROXY_ARGS="--config path/to/acct_rtcp_hep.conf"`
 
 Further examples can be found in the [RTPProxy test coverage](https://github.com/sippy/rtpproxy/blob/master/tests/acct_rtcp_hep/basic.conf)
