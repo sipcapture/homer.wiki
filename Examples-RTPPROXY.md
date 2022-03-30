@@ -1,5 +1,7 @@
 # RTPPROXY + HEP
 
+> RTPproxy is a high-performance software proxy for RTP streams that can work together with Sippy B2BUA, Kamailio, OpenSIPS and SER.
+
 [RTPProxy](https://www.rtpproxy.org/) can natively send HEP RTCP Reports _(HEP type 5)_ for relayed streams
 
 ### Module Configuration Parameters:
