@@ -5,18 +5,20 @@
 ### Module Configuration Parameters:
 Create _(or extend)_ the optional configuration file containing the required settings:
 ```
-acct_rtcp_hep {
-       load = ../modules/acct_rtcp_hep/.libs/rtpp_acct_rtcp_hep_debug.so
+modules {
+   rtpp_acct_rtcp_hep {
+       load = ../modules/acct_rtcp_hep/.libs/rtpp_acct_rtcp_hep.so
        capt_host  = HEP_SERVER_IP
        capt_port  = 9060
        capt_ptype = udp
        capt_id = 101
+   }
 }
 ```
 
 Include the saved configuration in your RTPProxy arguments using the config parameter:
 ```
-RTPPROXY_ARGS="--config path/to/acct_rtcp_hep.conf"
+RTPPROXY_ARGS="--config path/to/rtpp_acct_rtcp_hep.conf"
 ```
 
 Further examples can be found in the [RTPProxy test coverage](https://github.com/sippy/rtpproxy/blob/master/tests/acct_rtcp_hep/basic.conf)
