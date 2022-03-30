@@ -1,6 +1,6 @@
 # RTPPROXY + HEP
 
-> RTPproxy is a high-performance software proxy for RTP streams used with Kamailio, OpenSIPS and SER
+<img src="https://opengraph.githubassets.com/96bbc25bfaf9f9c4228742862d8d672f90113dc54d064cfbc593e4154b393a21/sippy/rtpproxy" width=600 />
 
 [RTPProxy](https://www.rtpproxy.org/) can natively send HEP RTCP Reports _(HEP type 5)_ for relayed streams
 
