@@ -2,8 +2,10 @@
 
 <p align="center">
 
-<img src="http://sipcapture.org/data/images/H.png">
 <br>
+
+<!--
+
 <b>FREQUENTLY ASKED QUESTIONS</b>
 
 <br><br>
@@ -361,3 +363,4 @@ If your `rtcp_capture` table use a non-rotating table please set the following i
 define('RTCP_TABLE_PARTITION', 0);
 ```
 
+-->
