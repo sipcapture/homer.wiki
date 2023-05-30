@@ -47,12 +47,12 @@ The maximum number of log entries that can be buffered before sending to Loki.
 ```
 LokiBuffer            = 100000
 ```
-##### TBD
+##### Loki HEP Filter
 A list of HEP filter values to specify which types of HEP messages should be sent to Loki.
 ```
 LokiHEPFilter         = []
 ```
-##### TBD
+##### Loki HEP Payload
 A list of HEP payload types to force their inclusion in the HEP messages.
 ```
 LokiHEPPayload         = []
