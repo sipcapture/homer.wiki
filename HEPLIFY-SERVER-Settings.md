@@ -198,7 +198,7 @@ This param specifies the path to the configuration file for the server.
 Config                = "./heplify-server.toml"
 ```
 ##### Configuration Web Editor URL
+This param determines the HTTP address for the configuration server. 
 ```
 ConfigHTTPAddr        = "0.0.0.0:9876"
-This param determines the HTTP address for the configuration server. 
 ```
