@@ -11,6 +11,7 @@
 ------------
 
 * [[Using Homer 7|Using-Homer-7]]
+   * [[Server Configuration|heplify-server-settings]]
    * [[Local/OAuth2 Options|HOMER-auth]]
    * [[Grafana Integration|HOMER-grafana]]
    * [[HEP Validation|HEPGEN-Test]]
