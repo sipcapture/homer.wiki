@@ -155,10 +155,10 @@ DBDropDaysRegister    = 0
 This param indicate the number of days after which registration-related data will be dropped from the database.
 
 DBDropDaysDefault     = 0
-This param specifies the number of days after which all data in the database (except logs) will be deleted automatically. 
+This param specifies the number of days after which any other data that is not related to the above categories will be dropped from the database.
 
 DBDropOnStart         = false
-This param specifies the number of days after which all data in the database (except logs) will be deleted automatically. Users must use this action with caution as it is irreversible once it changes. 
+This param specifies the number of days after which all data in the database (except logs) will be deleted automatically. Users must use this action carefully as it is irreversible. 
 ```
 ##### Enable Packet De-Duplication
 This param enables or disables deduplication of packets in the database.
