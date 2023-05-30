@@ -7,19 +7,19 @@ HEPAddr               = "0.0.0.0:9060"
 ##### HEP Socket for TCP Traffic
 The TCP address for the HEP server. (For now its empty, indicating it is not being used)
 ```
-HEPTCPAddr            = ""
+HEPTCPAddr            = "0.0.0.0:9062"
 ```
 
 ##### HEP Socket for TLS Traffic
 The TLS address for the HEP server to listen on for secure HEP traffic.
 ```
-HEPTLSAddr            = "0.0.0.0:9060"
+HEPTLSAddr            = "0.0.0.0:9063"
 ```
 
 ##### Elasticsearch Endpoint Address
 The address for Elasticsearch.
 ```
-ESAddr                = ""
+ESAddr                = "http://127.0.0.1:9200"
 ```
 ##### Elasticsearch Endpoint discovery
 A boolean value indicating whether Elasticsearch discovery is enabled or not.
@@ -30,7 +30,7 @@ ESDiscovery           = true
 ##### Loki Endpoint Address
 The URL for Loki, a log aggregation system.
 ```
-LokiURL               = ""
+LokiURL               = "http://localhost:3100/api/prom/push"
 ```
 ##### Loki Bulk Max Size
 The number of log entries to send to Loki in bulk.
@@ -50,27 +50,27 @@ LokiBuffer            = 100000
 ##### Loki HEP Filter
 A list of HEP filter values to specify which types of HEP messages should be sent to Loki.
 ```
-LokiHEPFilter         = []
+LokiHEPFilter         = [1,5,100]
 ```
 ##### Loki HEP Payload
 A list of HEP payload types to force their inclusion in the HEP messages.
 ```
-LokiHEPPayload         = []
+ForceHEPPayload         = []
 ```
 ##### Prometheus Endpoint Address
 The address for Prometheus.
 ```
-PromAddr              = ""
+PromAddr              = "0.0.0.0:8899"
 ```
 ##### Prometheus Target IP
 The IP address for the Prometheus target.
 ```
-PromTargetIP          = ""
+PromTargetIP          = "10.1.2.111,10.1.2.4,10.1.2.5,10.1.2.6,10.12.44.222"
 ```
 ##### Prometheus Target Name
 The name of the Prometheus target.
 ```
-PromTargetName        = ""
+PromTargetName        = "sbc_access,sbc_core,kamailio,asterisk,pstn_gateway"
 ```
 ##### Database Schema (homer7, homer5)
 The database schema to use.
@@ -168,19 +168,19 @@ Dedup                 = false
 ##### Discard Methods (array)
 This param specifies the methods for discarding data that is not captured by the server. 
 ```
-DiscardMethod         = []
+DiscardMethod         = ["OPTIONS","NOTIFY"]
 ```
 ##### Custom Headers
 ```
-AlegIDs               = []
+AlegIDs               = ["X-CID","P-Charging-Vector,icid-value=\"?(.*?)(?:\"|;|$)","X-BroadWorks-Correlation-Info"]
 This param allows you to specify A-leg IDs to filter the captured data. Only data related to the specified A-leg IDs will be stored in the database.
 
-CustomHeader          = []
+CustomHeader          = ["X-CustomerIP","X-Billing"]
  This param is used to define custom headers.
 ```
 ##### Logger Settings
 ```
-LogDbg                = ""
+LogDbg                = "hep,sql,loki"
 This param controls the debug log configuration.
 
 LogLvl                = "info"
@@ -199,6 +199,6 @@ Config                = "./heplify-server.toml"
 ```
 ##### Configuration Web Editor URL
 ```
-ConfigHTTPAddr        = ""
+ConfigHTTPAddr        = "0.0.0.0:9876"
 This param determines the HTTP address for the configuration server. 
 ```
