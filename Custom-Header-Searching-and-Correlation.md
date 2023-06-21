@@ -121,7 +121,8 @@ Note: Custom Header search will work with new calls only.
         "lookup_range": [
             -300,
             200
-        ]
+        ],
+        "input_function_js": "var returnData=[]; for (var i = 0; i < data.length; i++) { returnData.push(data[i]+'_b2b-1'); }; returnData;"
     },
     {
         "source_field": "data_header.callid",
