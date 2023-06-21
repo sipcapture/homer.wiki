@@ -135,3 +135,23 @@ Note: Custom Header search will work with new calls only.
     }
 ]
 ```
+
+
+### Field Modification
+Fields can be modified and extended using the `input_function_js` functionality. The following example extends an extracted callid with `_b2b-1`
+
+```
+ {
+        "source_field": "data_header.callid",
+        "lookup_id": 1,
+        "lookup_profile": "call",
+        "lookup_field": "sid",
+        "input_function_js": "var returnData=[]; for (var i = 0; i < data.length; i++) { returnData.push(data[i]+'_b2b-1'); }; returnData;"
+        "lookup_range": [
+            -300,
+            200
+        ]
+    }
+
+
+```
