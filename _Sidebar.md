@@ -11,7 +11,7 @@
 ------------
 
 * [[Homer 10|https://github.com/sipcapture/homer]]
-   * [[Docker Setup|https://github.com/sipcapture/homer-docker]]
+   * [[Docker Setup|https://github.com/sipcapture/homer-docker/tree/main/all-in-one]]
    * [[HEP Validation|HEPGEN-Test]]
    * [[LuaJIT Scripting|HOMER-LUA-Scripting]]
 
