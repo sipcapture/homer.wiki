@@ -9,8 +9,9 @@
 <!-- * [[How-to Update (5.x only)|Manual-Update]] -->
 
 ------------
-
-* [[Using Homer 7|Using-Homer-7]]
+* [[Homer 10|https://github.com/sipcapture/homer]]
+   * [[Docker Setup|https://github.com/sipcapture/homer-docker]]
+* [[Homer 7|Using-Homer-7]]
    * [[Server Configuration|heplify-server-settings]]
    * [[Local/OAuth2 Options|HOMER-auth]]
    * [[Grafana Integration|HOMER-grafana]]
