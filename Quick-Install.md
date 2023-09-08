@@ -3,13 +3,14 @@
 # __HOMER__ Setup
 This document provides guidance, packages and details to get HOMER installed & running
 
+### HOMER 10 _(beta)_
+* 🐋 [Docker Install](https://github.com/sipcapture/homer-docker) _(easiest)_
+
+
 ### HOMER 7
 * 🎁 [Manual Install](#-manual-install) _(easy)_
 * 📑 [Quick Install](#-quick-install) _(easier)_
 * 🐋 [Docker Install](#-docker-install) _(easiest)_
-
-### HOMER 10 _(beta)_
-* 🐋 [Docker Install](https://github.com/sipcapture/homer-docker) _(easiest)_
 
 
 #### Clients & Integrations
