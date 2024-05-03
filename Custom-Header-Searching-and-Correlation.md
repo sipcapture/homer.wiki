@@ -42,7 +42,7 @@ Go to `Fields Mapping`
 
 Add the following at end of `Fields Mapping`
 
-```
+```json
     {
         "id": "data_header.X-CID",
         "name": "X-CID",
@@ -88,7 +88,7 @@ Note: Custom Header search will work with new calls only.
 # Full Example for 2-way correlation
 
 #### Mapping
-```
+```json
 [
     {
        "source_field": "data_header.callid",
@@ -140,7 +140,7 @@ Note: Custom Header search will work with new calls only.
 ### Field Modification
 Fields can be modified and extended using the `input_function_js` functionality. The following example extends an extracted callid with `_b2b-1`
 
-```
+```json
  {
         "source_field": "data_header.callid",
         "lookup_id": 1,
@@ -158,7 +158,7 @@ Fields can be modified and extended using the `input_function_js` functionality.
 
 Or multiple prefixes and suffixes `SBC-` , `_PBX-1`
 
-```
+```json
  {
         "source_field": "data_header.callid",
         "lookup_id": 1,
