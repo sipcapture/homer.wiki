@@ -29,7 +29,7 @@ Homer and its components can easily be installed manually in just minutes.
 ### Debian
 Install the `sipcapture `repository for Debian/Ubuntu:
 ```
-curl -s https://packagecloud.io/install/repositories/qxip/sipcapture/script.deb.sh | sudo bash
+curl -s https://packagecloud.io/install/repositories/qxip/sipcapture/script.deb.sh?any=true | sudo bash
 ```
 Install the latest package
 ###### HOMER/HEP Agent
@@ -42,7 +42,7 @@ Install the latest package
 ### CentOS
 Install the `sipcapture `repository for CentOS/EL 7:
 ```
-curl -s https://packagecloud.io/install/repositories/qxip/sipcapture/script.rpm.sh | sudo bash
+curl -s https://packagecloud.io/install/repositories/qxip/sipcapture/script.rpm.sh?any=true | sudo bash
 ```
 
 ###### HOMER/HEP Agent
