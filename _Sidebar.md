@@ -49,7 +49,7 @@
 
 * [[Using Homer API|Using-Homer-API]]
 * [[Using DB Nodes|Using-DB-Nodes]]
-* [[FAQ & Troubleshooting|FAQ]]
+<!-- * [[FAQ & Troubleshooting|FAQ]] -->
 * [[Mailing-List|http://groups.google.com/group/homer-discuss]]
 ------------
 ![](https://camo.githubusercontent.com/4c11a8ce3d35b471526781bf90d7a636a5e53488/687474703a2f2f692e696d6775722e636f6d2f5253556c4652612e676966)
