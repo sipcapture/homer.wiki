@@ -62,8 +62,10 @@ Now apply the `patch.yaml` file
 kubectl patch deployment sipp-demo --patch-file /absolute/path/to/patchFile/patch.yaml
 ```
 
-- a new SIPP pod will start, the old pod is terminated
+- a new SIPP pod should start and the old pod should be automatically terminated
 - the new pod have eventually 2/2 running containers
+
+In some cases you might need to manually delete the old pod. Check with `kubectl get pod -n <Namespace>` which pods are running and delete the original one configured with a single container.  
 
 ### Analyse the traffic
 
